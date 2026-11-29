@@ -24,6 +24,7 @@
     "images/118-texto-enriquecido-admin.webp",
     "images/124-texto-enriquecido-titulos-y-chat.webp",
     "images/125-mensajes-directos-personajes.webp",
+    "images/129-chat-nube-web.webp",
     "images/126-texto-enriquecido-objetos.webp",
     "images/127-f3q-en-el-chat.webp",
     "images/65-chat-tooltip-logro.webp",
@@ -108,6 +109,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.34.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.34.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-29",
+      "changelog": "- **Nube en lugar de «(web)»:** los mensajes que un jugador escribe desde el mapa web llevan ahora una nubecita pixelada junto a su nombre (en el chat, en el resumen sobre la barra, en el historial de mensajes directos y en los avisos), con «Escrito desde el mapa web» al pasar el ratón.\n- Addon actualizado: Mochos Mapa Web 0.6.0 (seguir a un jugador, versión para móvil y dirección pública).",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.34.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.34.0",

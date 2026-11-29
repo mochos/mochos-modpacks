@@ -3,10 +3,10 @@
 ### Qué se ve
 
 - **Estilo Diorama** (o desde arriba): texturas de los bloques, sol, sombras y relieve. Los bloques de mods usan las texturas de sus jars. Lo que se construye aparece sin esperar al autoguardado. El agua, la hierba y las hojas mezclan su color entre biomas, sin cuadros. Las zonas sin explorar se cubren de nubes, con el tono de cada dimensión, y el Nether se ve bajo su techo de bedrock.
-- **Jugadores con su skin**: la subida con Mochos Apariencia, la skin de Mochos (la de Mochos Cédula), la de su cuenta o la skin por defecto. Solo salen quienes **comparten su posición en el mapa** (cada jugador lo elige en Configuración); los espectadores nunca.
+- **Jugadores con su skin**: la subida con Mochos Apariencia, la skin de Mochos (la de Mochos Cédula), la de su cuenta o la skin por defecto. Puedes **seguir** a cualquiera para que el mapa lo mantenga en el centro (también con `?seguir=Nombre` en el enlace). Solo salen quienes **comparten su posición en el mapa** (cada jugador lo elige en Configuración); los espectadores nunca.
 - **Waypoints públicos** del mapa de Mochos Esenciales, los de la dimensión que se ve, con buscador y clic para ir. Los waypoints de grupos nunca se publican.
 - Al **cambiar de dimensión**, si en la vista no hay nada explorado, el mapa se mueve solo al terreno descubierto más cercano.
-- **Warps del servidor** con el icono que tienen en el juego, su nombre y su descripción, y una lista para buscarlos y centrar el mapa en ellos.
+- **Warps del servidor** con el icono que tienen en el juego, en 3D como en el inventario, su nombre y su descripción, y una lista para buscarlos y centrar el mapa en ellos.
 - **Terrenos** con su nombre y dueño (nunca miembros ni permisos).
 - **Niebla de guerra:** los terrenos cuyo dueño la activa en Mochos Esenciales se ven tapados por nubes oscuras, con unos chunks de margen. El servidor nunca envía lo que hay debajo, ni a los jugadores que están dentro.
 - **Chat global** (opcional, solo lectura) con entradas y salidas, y **lista de conectados**. Si el servidor usa el texto enriquecido de Mochos Esenciales, el chat, los terrenos y los waypoints salen limpios, sin etiquetas.
@@ -15,13 +15,13 @@ La página tiene el aspecto de Mochos Esenciales, con una fuente normal para lee
 
 ### Entrar con tu cuenta
 
-Un jugador escribe `/mapaweb login` (o pulsa **Ajustes → Mapa web → «Abrir el mapa web»**) y recibe un enlace de un solo uso. Al abrirlo, el navegador queda con su cuenta y **«Mi cuenta»** le deja **leer y escribir** el chat global, sus chats de grupo y sus mensajes directos (también los de personajes), con los mensajes nuevos al momento. También ve sus **sesiones abiertas**, las cierra y crea un enlace para entrar desde otro navegador. Lo que escribe desde la web aparece en el juego marcado «(web)».
+Un jugador escribe `/mapaweb login` (o pulsa **Ajustes → Mapa web → «Abrir el mapa web»**) y recibe un enlace de un solo uso. Al abrirlo, el navegador queda con su cuenta y **«Mi cuenta»** le deja **leer y escribir** el chat global, sus chats de grupo y sus mensajes directos (también los de personajes), con los mensajes nuevos al momento. También ve sus **sesiones abiertas**, las cierra y crea un enlace para entrar desde otro navegador. Lo que escribe desde la web aparece en el juego con una **nubecita** junto a su nombre. En el **móvil**, la cuenta y los chats ocupan toda la pantalla, como una app de mensajería.
 
 ### Para el administrador
 
 Todo se configura en **Administración → Mapa web**, sin tocar archivos:
 
-- La **dirección** del mapa, con botones para abrirla y copiarla.
+- La **dirección** del mapa, con botones para abrirla y copiarla, y una **dirección pública** para cuando lo publicas con un túnel (Cloudflare, playit, ngrok…) o tu propio dominio.
 - **Servidor web**: encendido, puerto y dirección en la que escucha (se reinicia solo al cambiarlos).
 - **Página**: título (por defecto el MOTD), icono e idioma.
 - **Capas**: jugadores, lista de conectados, waypoints públicos, warps, terrenos y chat.
@@ -43,7 +43,7 @@ Todo se configura en **Administración → Mapa web**, sin tocar archivos:
 | Servidor | **Obligatorio** |
 | Cliente | Opcional: solo los admins, para la sección de Administración. Los jugadores no lo necesitan. |
 
-Requiere **Mochos Esenciales 0.34.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.34.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 Sustituye a **Diorama Addons: Web Map**: si están los dos instalados, Mochos Mapa Web avisa y no arranca su servidor web. La primera vez descarga de Mojang el jar del cliente de Minecraft (unos 27 MB) para leer las texturas. Abre el puerto del mapa (por defecto **8123**) en el firewall o en el panel de tu hosting.
 

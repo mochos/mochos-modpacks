@@ -23,6 +23,9 @@
     "images/277-mapaweb-conversacion.webp",
     "images/278-mapaweb-sesiones.webp",
     "images/279-mapaweb-ajustes-entrar.webp",
+    "images/280-mapaweb-seguir-jugador.webp",
+    "images/281-mapaweb-movil-chats.webp",
+    "images/282-mapaweb-admin-direccion-publica.webp",
     "images/158-mapaweb-admin.webp",
     "images/159-mapaweb-admin-capas.webp",
     "images/160-mapaweb-admin-dibujado.webp"
@@ -32,6 +35,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_mapaweb-0.6.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.6.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-29",
+      "changelog": "Necesita Mochos Esenciales 0.34.1 o posterior.\n\n- **Seguir a un jugador:** botón de seguir en la lista de jugadores y en la ventanita de su marcador; con la cuenta abierta, «Seguirme». El mapa lo mantiene en el centro, también si cambia de dimensión. Arrastrar el mapa deja de seguir. También con un enlace: `?seguir=Nombre`.\n- **En el móvil, como una app de mensajería:** «Mi cuenta» y el chat ocupan toda la pantalla, con caras grandes, burbujas y la caja para escribir abajo.\n- **Dirección pública** en Administración → Mapa web → Dirección, para publicar el mapa con un túnel (Cloudflare, playit, ngrok…) o un dominio propio. La usan la dirección que se muestra, «Abrir», «Copiar» y los enlaces de entrada. Con `https://`, la cookie de la sesión se marca segura.\n- **Warps con su icono en 3D**, como en el inventario, también los bloques de mods, camas, cabezas, cofres y cajas de shulker.\n- Iconos nuevos en la página. Con la cuenta abierta ya no sale la pestaña Chat: el chat global de «Mi cuenta» trae también los avisos de quién entra y sale.\n- Los mensajes escritos desde la web llevan una nubecita junto al nombre en el juego (Mochos Esenciales 0.34.1).\n- Corregido: el enlace de entrada servía una sola vez; ahora sirve durante sus 10 minutos en todos los navegadores que quieras, cada uno con su sesión.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.34.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_mapaweb-0.5.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.5.0",
