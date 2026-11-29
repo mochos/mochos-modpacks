@@ -1,5 +1,5 @@
 {
-  "version": "2.9.1",
+  "version": "3.0.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -257,7 +257,7 @@
       "name": "mochos_constructor-0.1.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_esenciales-0.34.1-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_esenciales-0.35.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_forja-0.6.0-MC1.21.1-neoforge21.1.265"
@@ -266,13 +266,13 @@
       "name": "mochos_mapaweb-0.6.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_misiones-0.8.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_misiones-0.8.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_npcs-0.10.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_npcs-0.10.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_permisos-0.1.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_permisos-0.1.1-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_ranking-0.3.0-MC1.21.1-neoforge21.1.265"
@@ -284,7 +284,7 @@
       "name": "mochos_scripts-0.7.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_tablist-0.2.2-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_tablist-0.2.3-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_tareas-0.3.0-MC1.21.1-neoforge21.1.265"

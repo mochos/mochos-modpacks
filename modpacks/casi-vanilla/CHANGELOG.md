@@ -1,3 +1,12 @@
+## 3.0.0
+
+- Actualizado **Mochos Esenciales** a 0.35.0: **portales a un lugar aleatorio seguro** (RTP), portales en el suelo y en el techo, con precio y espera, y **nuevas variables** del jugador (muertes, dinero, logros, misiones, tiempo jugado…) para la lista de jugadores y los prefijos.
+- **Nametag nuevo** sobre los jugadores, con su prefijo, nombre, vida y ping (Mochos Tablist 0.2.3), y la **rueda de acciones rápidas** viene preparada con mapa, viajes, hogares, banco, terrenos, jugadores y tienda.
+- Actualizados **Mochos NPCs** a 0.10.1 (las poses se mantienen con Fresh Animations), **Mochos Misiones** a 0.8.1 y **Mochos Permisos** a 0.1.1.
+- Las mochilas de **Traveler's Backpack** pueden llevar las mejoras de yunque y cortapiedras.
+- Actualizados **Entity Model Features** a 3.3.14 y **Entity Texture Features** a 7.2.8.
+- Siguen siendo 99 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 2.9.1
 
 - Actualizado **Mochos Esenciales** a 0.34.1: los mensajes que escribes desde el mapa web salen en el juego con una nubecita junto a tu nombre.
