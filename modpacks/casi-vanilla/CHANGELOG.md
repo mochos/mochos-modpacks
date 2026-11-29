@@ -1,3 +1,10 @@
+## 2.9.1
+
+- Actualizado **Mochos Esenciales** a 0.34.1: los mensajes que escribes desde el mapa web salen en el juego con una nubecita junto a tu nombre.
+- Actualizado **Mochos Mapa Web** a 0.6.0: **seguir a un jugador** en el mapa, el chat en el **móvil** como una app de mensajería y los warps con su icono en 3D.
+- Actualizados **Controlling** a 19.0.7 y **Traveler's Backpack** a 10.1.42.
+- Siguen siendo 99 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 2.9.0
 
 - Actualizado **Mochos Esenciales** a 0.34.0: **reglas de zona** en los terrenos del servidor (sin monstruos, sin daño, sin hambre, vuelo, modo de juego, hora y clima propios…), **texto enriquecido** en los nombres de los objetos, hogares, warps y terrenos, una opción para apagar sus animaciones, y F3+Q vuelve a salir en el chat.
