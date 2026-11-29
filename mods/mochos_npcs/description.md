@@ -17,7 +17,7 @@ Con el objeto **Generar comerciante** (se fabrica, se compra en la tienda o lo d
 
 ### Equipo y poses
 
-En la pestaña **Apariencia** cada NPC lleva **equipo**: cabeza, pecho, piernas, pies y las dos manos. Haz clic con cualquier objeto (armaduras, armas, herramientas, prendas de Mochos Forja…) y el NPC se pone una copia, sin gastar el tuyo; clic derecho para quitarla. Y elige su **pose**: de pie, sentado, agachado, acostado, tumbado bocabajo, cabeza abajo, saludando, brazos en alto, apuntando con arco, bloqueando con escudo o atacando. Los jugadores también pueden vestir y posar a sus comerciantes si el admin lo permite.
+En la pestaña **Apariencia** cada NPC lleva **equipo**: cabeza, pecho, piernas, pies y las dos manos. Haz clic con cualquier objeto (armaduras, armas, herramientas, prendas de Mochos Forja…) y el NPC se pone una copia, sin gastar el tuyo; clic derecho para quitarla. Y elige su **pose**: de pie, sentado, agachado, acostado, tumbado bocabajo, cabeza abajo, saludando, brazos en alto, apuntando con arco, bloqueando con escudo o atacando. Los jugadores también pueden vestir y posar a sus comerciantes si el admin lo permite. Las poses se mantienen también con Entity Model Features y Fresh Animations.
 
 ### Banqueros y comerciantes de experiencia
 
@@ -64,7 +64,7 @@ En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.31.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.35.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 ### Otros addons de Mochos Esenciales
 

@@ -26,6 +26,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_tablist-0.2.3-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.2.3",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-29",
+      "changelog": "Necesita Mochos Esenciales 0.35.0 o posterior.\n\n- El **nametag diseñable** ya no aparece sobre los NPCs con aspecto de jugador (Mochos NPCs): solo en jugadores reales.\n- Nuevas variables: `{muertes}`, `{dinero}`, `{logros}`, `{misiones}`, `{misiones%}`, `{tiempo_jugado}`, `{mkills}`, `{pkills}` y `{grupo}` (y sus nombres en inglés) en filas, cabecera y nametag.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.35.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_tablist-0.2.2-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.2.2",
       "minecraft": ["1.21.1"],

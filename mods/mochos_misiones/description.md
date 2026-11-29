@@ -30,6 +30,8 @@ Para quien quiera más: enciende **Administración → Misiones → «Edición a
 
 Las misiones pueden impedir **craftear** un item, **usar** un item, **entrar a una dimensión** o **alejarse** del punto de aparición hasta completarlas. Vienen **apagados**: la campaña trae algunos sugeridos (el Nether hasta tener armadura de hierro, el End hasta los ojos de ender) y el admin los activa con un interruptor. Los jugadores en creativo no se bloquean.
 
+Las variables `{misiones}` y `{misiones%}` muestran las misiones completadas de cada jugador en el Tablist y en los prefijos del chat.
+
 ### Para el administrador
 
 - **Editor en el juego:** el botón **Editar** de la pestaña Misiones permite crear, editar, ordenar y borrar capítulos y misiones (historia en Markdown con el editor y el botón **Insertar** de las páginas de ayuda, icono —un objeto o una imagen subida desde el PC, en una galería compartida—, posición en el árbol, requisitos, objetivos, recompensas y bloqueos), con selectores de items, criaturas, bloques, dimensiones, biomas, estadísticas, logros y trabajos.
@@ -48,7 +50,7 @@ Si **Mochos Trabajos** 0.2.0 o superior está instalado, las misiones pueden ped
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.30.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: Mochos Trabajos 0.2.0 o posterior.
+Requiere **Mochos Esenciales 0.35.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: Mochos Trabajos 0.2.0 o posterior.
 
 ### Otros addons de Mochos Esenciales
 

@@ -13,7 +13,7 @@ Un servidor nuevo empieza con un ejemplo: chips OWNER, ADMIN, MOD, HELPER, BUILD
 
 ### Prefijos y sufijos
 
-Texto con colores `&`, chips (`{chip:admin}`), iconos de objetos (`{icono:diamond}`) e iconos propios (`{img:corona}`). Se ven en el **chat** de Mochos Esenciales, en la **lista de jugadores** y en el **nametag** de Mochos Tablist.
+Texto con colores `&`, chips (`{chip:admin}`), iconos de objetos (`{icono:diamond}`) e iconos propios (`{img:corona}`). Se ven en el **chat** de Mochos Esenciales, en la **lista de jugadores** y en el **nametag** de Mochos Tablist. La variable `{grupo}` muestra el grupo de más peso de cada jugador.
 
 ### El gestor de permisos de NeoForge
 
@@ -34,7 +34,7 @@ Con **LuckPerms** instalado se aparta: LuckPerms decide permisos y prefijos, y a
 | Servidor | **Obligatorio** (guarda los permisos y decide quién puede qué) |
 | Cliente | **Obligatorio** (editor y chips) |
 
-Requiere **Mochos Esenciales 0.28.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Combina muy bien con **Mochos Tablist**, que muestra los chips en la lista de jugadores y en el nametag.
+Requiere **Mochos Esenciales 0.35.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Combina muy bien con **Mochos Tablist**, que muestra los chips en la lista de jugadores y en el nametag.
 
 - Datos: `config/mochos_permisos/permisos.json` en el servidor (se edita desde Administración → Permisos).
 

@@ -57,6 +57,8 @@
     "images/72-admin-viajes-portales.webp",
     "images/82-admin-viajes-entidades.webp",
     "images/112-portal-no-se-abre.webp",
+    "images/130-portal-rtp-editor.webp",
+    "images/131-portal-suelo-amethyst.webp",
     "images/70-portal-bloque.webp",
     "images/71-portal-editor.webp",
     "images/74-portal-shaders-bloque.webp",
@@ -109,6 +111,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.35.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.35.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-29",
+      "changelog": "- **Portales RTP:** los portales de administración tienen un nuevo destino, «Lugar aleatorio (RTP)». Cada jugador que cruza llega a un lugar seguro al azar entre una distancia mínima y una máxima, medida desde el portal, el spawn o unas coordenadas, en cualquier dimensión. Siempre es un bloque sólido sin agua, lava ni fuego cerca, lejos de ríos y océanos, dentro del borde y (opcional) fuera de los claims de otros y de las zonas que prohíben la entrada. Si no encuentra sitio, avisa y no cobra.\n- **Precio y espera** por jugador en cada portal de administración.\n- **Portales en el suelo y en el techo:** «Orientación» elige de pie, en el suelo (se cruza al pisarlo o caer en él) o en el techo.\n- **Shader Amethyst:** con Iris y un shader que dibuja su propio efecto de end gateway, los portales usan ese efecto animado.\n- **Nuevas variables de jugador** para el Tablist y los prefijos del chat, en español y en inglés: `{muertes}`, `{dinero}`, `{logros}`, `{misiones}`, `{misiones%}`, `{tiempo_jugado}`, `{mkills}`, `{pkills}` y `{grupo}`.\n- Para addons: registrar y rellenar variables de jugador.\n- Addons actualizados: Mochos NPCs 0.10.1, Mochos Tablist 0.2.3, Mochos Misiones 0.8.1 y Mochos Permisos 0.1.1.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.34.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.34.1",

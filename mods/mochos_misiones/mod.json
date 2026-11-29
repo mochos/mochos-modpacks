@@ -41,6 +41,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_misiones-0.8.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.8.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-29",
+      "changelog": "Necesita Mochos Esenciales 0.35.0 o posterior.\n\n- Variables `{misiones}` (misiones completadas) y `{misiones%}` (porcentaje de las que el jugador puede ver; los árboles ocultos cuentan cuando los descubre) para el Tablist y los prefijos.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.35.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_misiones-0.8.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.8.0",
       "minecraft": ["1.21.1"],
