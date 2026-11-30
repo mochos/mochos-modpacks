@@ -1,3 +1,11 @@
+## 3.1.0
+
+- Actualizado **Mochos Esenciales** a 0.36.0: **salas del chat general** (por idioma, para el staff, con permiso o para algunos jugadores) como pestañas debajo de Global, y **portales con forma** de círculo, óvalo, grieta, rombo, arco o hexágono, cada uno con su animación.
+- Actualizado **Mochos Forja** a 0.7.0: los administradores suben **discos de música** (OGG, MP3, WAV, MIDI…) que suenan en cualquier tocadiscos y **cuadros** con imágenes y GIF animados, que pueden salir al colgar cuadros normales.
+- Actualizado **Mochos Mapa Web** a 0.7.0: nombres para cada dimensión, dimensiones ocultas o sin mapear, spawn desactivable y las salas del chat en la web.
+- Actualizado **Mochos Permisos** a 0.1.2: permisos de las salas del chat por grupo.
+- Siguen siendo 99 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 3.0.1
 
 - Actualizado **Mochos Esenciales** a 0.35.1: con el shader Amethyst, los portales de viaje de los jugadores (casas, warps, tpa) también se ven con su end gateway animado.

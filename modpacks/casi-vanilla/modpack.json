@@ -5,7 +5,7 @@
   "summary": "El Minecraft de siempre, más bonito y fluido, con el Aether, mejores estructuras, aviones, mochilas y chat de voz para jugar entre amigos.",
   "description": "description.md",
   "changelog": "CHANGELOG.md",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "minecraft": "1.21.1",
   "loader": { "type": "neoforge", "version": "21.1.265" },
   "icon": "icon.gif",
@@ -17,14 +17,14 @@
   "recommendedRamMb": 6144,
   "source": {
     "type": "mrpack",
-    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-3.0.1/Casi-Vanilla-1.21.1-v3.0.1.mrpack",
-    "sha1": "7f8783d9ed24489bb8a1cc1bab18583c65d0642b",
-    "size": 14384620
+    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-3.1.0/Casi-Vanilla-1.21.1-v3.1.0.mrpack",
+    "sha1": "81bb8c96424fe521a14c41b956c9511ecf44c173",
+    "size": 15053824
   },
   "chuspa": {
-    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-3.0.1/Casi-Vanilla-1.21.1-v3.0.1.chuspa",
-    "sha1": "5e99abbb2a992aa867b50a13fcde8d10f892151e",
-    "size": 14667334
+    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-3.1.0/Casi-Vanilla-1.21.1-v3.1.0.chuspa",
+    "sha1": "9cfe159855c643d3fe83b4175d0e022fe8a2034f",
+    "size": 15336532
   },
   "server": {
     "enabled": true,
