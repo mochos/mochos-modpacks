@@ -112,6 +112,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.35.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.35.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-29",
+      "changelog": "- **Corregido:** con Iris y un shader que dibuja su propio end gateway (como Amethyst), los portales de viaje que abren los jugadores (casas, warps, tpa o la Piedra de Retorno) ahora también usan ese efecto animado, igual que los portales de administración.\n- **Corregido:** la variable de dinero en inglés se llamaba `{celites}`; ahora es `{ceitiles}` (en español sigue siendo `{dinero}`).",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.35.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.35.0",
       "minecraft": ["1.21.1"],
