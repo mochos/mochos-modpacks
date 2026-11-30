@@ -20,6 +20,8 @@
     "images/198-forja-modelos-ajustes.webp",
     "images/199-forja-vestuario.webp",
     "images/200-forja-objetos.webp",
+    "images/136-forja-discos.webp",
+    "images/135-forja-cuadros.webp",
     "images/227-forja-modelos-corregidos.webp",
     "images/93-forja-biblioteca.webp",
     "images/211-forja-recetas.webp",
@@ -41,6 +43,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.7.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.7.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-30",
+      "changelog": "Necesita Mochos Esenciales 0.36.0 o posterior.\n\n- **Discos de música:** «Importar disco» sube una canción en OGG, MP3, WAV, MIDI, AIFF o AU (hasta 15 minutos); el servidor la convierte una vez y cada jugador la descarga como los modelos. Se mete en un tocadiscos con clic derecho y suena como un disco vanilla (volumen «Tocadiscos/bloques musicales», se oye hasta 64 bloques, y quien llega más tarde la oye desde donde va). Cada disco tiene el aspecto de un disco vanilla a elegir o una imagen PNG propia.\n- **Cuadros:** «Importar cuadro» sube una imagen PNG, JPG, GIF animado o PNG animado, con su velocidad. Cada cuadro tiene un tamaño en bloques y un modo: **sale de cuadros vanilla** (entra en el sorteo al colgar un cuadro normal, con la probabilidad que elijas, y al romperlo devuelve el cuadro vanilla) o **solo con su ítem** «Cuadro de Forja». Los cuadros y discos salen en la pestaña creativa de Forja.\n- Los paquetes de contenido llevan también las canciones y las imágenes de los cuadros.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.36.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.6.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.6.0",

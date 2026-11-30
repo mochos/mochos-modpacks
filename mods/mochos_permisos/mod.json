@@ -19,6 +19,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_permisos-0.1.2-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.1.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-30",
+      "changelog": "Necesita Mochos Esenciales 0.36.0 o posterior.\n\n- Los permisos de las salas del chat (`mochos.chat.<sala>`, Mochos Esenciales 0.36.0) se dan por grupo o por jugador como cualquier otro permiso.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.36.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_permisos-0.1.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.1.1",
       "minecraft": ["1.21.1"],

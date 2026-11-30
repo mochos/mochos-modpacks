@@ -15,6 +15,8 @@
     "images/05-chat-global.webp",
     "images/06-chat-grupo.webp",
     "images/07-chat-directos.webp",
+    "images/132-chat-salas.webp",
+    "images/133-chat-salas-admin.webp",
     "images/60-chat-campana-notificaciones.webp",
     "images/62-chat-campana-contador.webp",
     "images/55-chat-chips.webp",
@@ -59,6 +61,7 @@
     "images/112-portal-no-se-abre.webp",
     "images/130-portal-rtp-editor.webp",
     "images/131-portal-suelo-amethyst.webp",
+    "images/134-portales-formas.webp",
     "images/70-portal-bloque.webp",
     "images/71-portal-editor.webp",
     "images/74-portal-shaders-bloque.webp",
@@ -111,6 +114,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.36.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.36.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-30",
+      "changelog": "- **Salas del chat general:** los administradores crean chats generales alternativos en Administración → Chat → «Salas del chat general» (por ejemplo, uno por idioma o uno para el staff). Salen como pestañas pequeñas debajo de Global, con su color y sus mensajes sin leer; la caja de texto dice en qué sala escribes. Cada sala es para todos o restringida: «Solo staff», «Con permiso» (`mochos.chat.<sala>`, por grupo con Mochos Permisos o LuckPerms) y una lista de jugadores. Los administradores siempre entran y las pestañas se actualizan solas si cambian los permisos. Hasta 16 salas, con nombre, color y orden; el silencio del chat global vale también en las salas.\n- **Formas de portal:** rectángulo (el de siempre), círculo, óvalo, grieta, rombo, arco o hexágono, cada una con su animación al abrirse. Cada portal de administración elige su forma en su editor; los portales de viaje de los jugadores usan la que elija el administrador en Administración → Viajes. También con shaders (Iris, Amethyst).\n- Para addons: las salas que puede usar un jugador, escribir y recibir mensajes de una sala, y permisos con nombre hecho en el momento.\n- Addons actualizados: Mochos Forja 0.7.0 (discos de música y cuadros), Mochos Mapa Web 0.7.0 (dimensiones, spawn y salas del chat) y Mochos Permisos 0.1.2 (permisos de las salas).",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.35.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.35.1",

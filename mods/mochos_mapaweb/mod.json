@@ -16,6 +16,7 @@
     "images/252-mapaweb-agua-antes-y-despues.webp",
     "images/162-mapaweb-nether.webp",
     "images/213-mapaweb-cambio-de-dimension.webp",
+    "images/138-mapaweb-nombres.webp",
     "images/164-mapaweb-skin-mochos.webp",
     "images/161-mapaweb-waypoint-publico.webp",
     "images/275-mapaweb-warps.webp",
@@ -28,6 +29,7 @@
     "images/282-mapaweb-admin-direccion-publica.webp",
     "images/158-mapaweb-admin.webp",
     "images/159-mapaweb-admin-capas.webp",
+    "images/137-mapaweb-dimensiones.webp",
     "images/160-mapaweb-admin-dibujado.webp"
   ],
   "tags": ["Addon", "Mapas", "Servidores"],
@@ -35,6 +37,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_mapaweb-0.7.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.7.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-11-30",
+      "changelog": "Necesita Mochos Esenciales 0.36.0 o posterior.\n\n- **Spawn desactivable:** Administración → Mapa web → «Punto de aparición (Spawn)» quita el marcador y el botón del spawn de la página.\n- **Dimensiones:** cada dimensión tiene un nombre para la página (por ejemplo «Mundo principal» o «El Aether») y un estado: visible, **oculta** (se sigue dibujando pero no se publica nada de ella) o **sin mapear** (no se dibuja).\n- **Salas del chat** (Mochos Esenciales 0.36.0): las cuentas de la web ven las salas a las que tienen acceso junto al chat global, con su historial, y escriben en ellas.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.36.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_mapaweb-0.6.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.6.0",

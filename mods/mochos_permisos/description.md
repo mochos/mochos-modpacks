@@ -4,6 +4,7 @@
 
 - **Grupos:** nombre visible, peso, herencia (sin bucles) y el grupo `default` en el que están todos. Se ve lo que hereda cada grupo o jugador y de dónde.
 - **Nodos de cualquier mod:** el editor lista todos los nodos registrados en NeoForge, por mod y con buscador. Cada uno se **permite**, se **deniega** o se deja **sin definir** (decide el mod, normalmente ser operador). Comodines `mod.*` y `*`.
+- **Salas del chat:** el permiso `mochos.chat.<sala>` deja entrar a un grupo o jugador en una sala restringida del chat de Mochos Esenciales.
 - **Comandos por grupo:** cada comando tiene su nodo `command.<nombre>`: un grupo puede usar `/tp` sin ser operador, o no poder usar un comando que sí podría. El árbol de comandos se reenvía al momento.
 - **Jugadores:** sus grupos, sus permisos propios y su prefijo y sufijo propios.
 - **Chips:** diseñador de etiquetas tipo rango: texto, colores con degradado, borde, forma redondeada, cuadrada, píldora o sin borde, contorno de las letras, negrita e icono, con vista previa grande y en el chat. Se usan en prefijos y sufijos con `{chip:id}`.
@@ -34,7 +35,7 @@ Con **LuckPerms** instalado se aparta: LuckPerms decide permisos y prefijos, y a
 | Servidor | **Obligatorio** (guarda los permisos y decide quién puede qué) |
 | Cliente | **Obligatorio** (editor y chips) |
 
-Requiere **Mochos Esenciales 0.35.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Combina muy bien con **Mochos Tablist**, que muestra los chips en la lista de jugadores y en el nametag.
+Requiere **Mochos Esenciales 0.36.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Combina muy bien con **Mochos Tablist**, que muestra los chips en la lista de jugadores y en el nametag.
 
 - Datos: `config/mochos_permisos/permisos.json` en el servidor (se edita desde Administración → Permisos).
 
