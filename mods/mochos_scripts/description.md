@@ -25,6 +25,7 @@ comando /curar [<jugador>]:
 - **Romper bloques como una herramienta**, soltando lo que daría con Fortuna o Toque de seda, y comprobar si un jugador **puede romper** en un sitio según los terrenos.
 - **Mochos Esenciales:** pagar y cobrar con su dinero, saldo, notificaciones, banco, grupos y terrenos reclamados. Los scripts también viajan en los **paquetes de contenido**.
 - **Mochos Forja:** dar, quitar y reconocer sus **objetos guardados** por su marca invisible (aunque se gasten, se renombren o se encanten) y poner sus **modelos** a los ítems (uno de arma o herramienta convierte el ítem en esa herramienta).
+- **Mochos Trabajos:** nivel y experiencia de un jugador en cada trabajo, sus trabajos, dar o quitar experiencia (también a desconectados) y el evento `al subir de nivel de trabajo "minero"`.
 
 Más de 150 elementos, todos documentados con ejemplos.
 
@@ -102,7 +103,7 @@ Trae **once scripts de ejemplo** (deshabilitados) en `config/mochos_scripts/scri
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** (para la pestaña Scripts; los jugadores sin el addon ven igual los menús y mensajes) |
 
-Requiere **Mochos Esenciales 0.33.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos.
+Requiere **Mochos Esenciales 0.37.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos, y **Mochos Trabajos 0.7.0 o posterior** para sus niveles y experiencia.
 
 - Scripts: `config/mochos_scripts/scripts/**/*.msk` (un `-` delante del nombre lo deshabilita).
 - Editor web: puerto **8124** (`config/mochos_scripts-common.toml`); cada enlace lleva un token que caduca.

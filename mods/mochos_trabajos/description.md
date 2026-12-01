@@ -4,7 +4,7 @@
 
 ### Trabajos
 
-Minero, Leñador, Agricultor, Cazador, Pescador, Constructor, Herrero y Encantador vienen listos para usar; Explorador (paga por cada chunk nuevo que pisas, más en biomas raros) viene desactivado. El administrador puede activarlos, cambiarlos o crear los suyos.
+Minero, Leñador, Agricultor, Cazador, Pescador, Constructor, Herrero y Encantador vienen listos para usar; Explorador (paga por cada chunk nuevo que pisas, más en biomas raros) viene desactivado. El administrador puede activarlos, cambiarlos o crear los suyos, también con bloques, objetos, criaturas y biomas de **otros mods** (escribe `aether` en el buscador del editor para ver los de The Aether).
 
 ### La pestaña Trabajos
 
@@ -26,7 +26,9 @@ No se paga por romper bloques colocados por jugadores, por criaturas de generado
 - **Administración → Trabajos:** editor de cada trabajo (nombre, icono, color, acciones con su XP y pago, misiones y ventajas).
 - **Eventos** de pago o XP x2 para todos durante un tiempo; al empezar y terminar se avisa a todos.
 - Los trabajos se guardan en `config/mochos_trabajos/jobs.json` (también se pueden editar a mano y recargar), y se guardan, cargan y comparten como JSON desde **Administración → Configuraciones** de Mochos Esenciales.
+- **Paquetes de contenido** (Mochos Esenciales 0.37.0): comparte tus trabajos con «Crear paquete» o instala los de otros desde Administración → Paquetes de contenido. Los mods que usan pasan a ser requisitos del paquete y, si a un servidor le falta alguno, el resumen lo avisa. Al desinstalar un paquete, los jugadores conservan su experiencia. Prueba el paquete de ejemplo **Trabajos del Aether**.
 - Con **Mochos Misiones**, las misiones pueden pedir nivel en un trabajo y dar XP de trabajo.
+- Con **Mochos Scripts**, tus scripts leen niveles y experiencia, dan experiencia de un trabajo y reaccionan cuando alguien sube de nivel.
 - Con **Mochos Ranking**, rankings de cada trabajo («Top mineros», «Top leñadores»…).
 - Comandos: `/trabajos` (o `/jobs`) `unirse` · `dejar`, y para admins `admin xp|nivel|unir|misiones|dia|evento|recargar`.
 
@@ -37,7 +39,7 @@ No se paga por romper bloques colocados por jugadores, por criaturas de generado
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.33.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.37.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 ### Otros addons de Mochos Esenciales
 

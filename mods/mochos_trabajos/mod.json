@@ -17,13 +17,26 @@
     "images/11-picando.webp",
     "images/26-adm-trabajos.webp",
     "images/27-evento.webp",
-    "images/28-editor-trabajos.webp"
+    "images/28-editor-trabajos.webp",
+    "images/287-trabajos-aether-que-paga.webp",
+    "images/288-trabajos-crear-paquete.webp"
   ],
   "tags": ["Addon", "Economía", "Servidores"],
   "authors": ["lorspi"],
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_trabajos-0.7.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.7.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-01",
+      "changelog": "Necesita Mochos Esenciales 0.37.0 o posterior.\n\n- **Trabajos en los paquetes de contenido:** Administración → Paquetes de contenido → «Crear paquete» incluye los trabajos que elijas, con sus acciones, misiones y ventajas, e «Importar» los instala. Un trabajo con el mismo id se reemplaza y vuelve al desinstalar el paquete. Al desinstalar, los jugadores dejan ese trabajo pero conservan su experiencia: si el paquete se vuelve a instalar, recuperan su nivel. Los ajustes globales (nivel máximo, curva de XP, límites) no viajan en los paquetes.\n- **Trabajos de otros mods:** un trabajo puede pagar por bloques, objetos, criaturas y biomas de cualquier mod (el buscador del editor los encuentra escribiendo el nombre del mod, como `aether`). Al crear un paquete, esos mods pasan a ser sus requisitos; si a un servidor le falta alguno, el resumen avisa de los ids que faltan y deja instalarlo igual.\n- Un árbol de misiones que pide un nivel de trabajo añade ese trabajo al crear el paquete.\n- Con **Mochos Scripts 0.8.0**, los scripts leen niveles y experiencia, dan experiencia y reaccionan a las subidas de nivel.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.37.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_trabajos-0.6.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.6.0",

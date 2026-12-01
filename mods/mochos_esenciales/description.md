@@ -22,7 +22,7 @@ Abre el inventario y aparece una columna de pestañas a la izquierda. Todas las 
 
 ### Paquetes de contenido
 
-Instala de una vez aventuras, herramientas y mecánicas hechas con los mods de Mochos: un solo `.zip` con objetos, modelos y recetas de Mochos Forja, scripts, NPC, árboles de misiones y datapacks, desde **Administración → Paquetes de contenido**. Antes de instalar ves qué trae, qué reemplaza de lo tuyo (y puedes conservarlo) y si falta algún mod; los NPC aparecen delante de ti y los objetos muestran su modelo desde la mesa de crafteo. Desinstalar devuelve lo que había. ¿Hiciste algo genial? **Crea tu propio paquete**: eliges qué compartir, el mod añade lo que eso necesita y genera un `LEEME.txt` con los mods y las instrucciones.
+Instala de una vez aventuras, herramientas y mecánicas hechas con los mods de Mochos: un solo `.zip` con objetos, modelos y recetas de Mochos Forja, scripts, NPC, árboles de misiones, trabajos y datapacks, desde **Administración → Paquetes de contenido**. Antes de instalar ves qué trae, qué reemplaza de lo tuyo (y puedes conservarlo) y si falta algún mod; los NPC aparecen delante de ti y los objetos muestran su modelo desde la mesa de crafteo. Desinstalar devuelve lo que había. ¿Hiciste algo genial? **Crea tu propio paquete**: eliges qué compartir, el mod añade lo que eso necesita y genera un `LEEME.txt` con los mods y las instrucciones. Los paquetes pueden ser **para otros mods** (trabajos de The Aether, por ejemplo): ese mod se añade solo a los requisitos y, si falta en un servidor, el resumen avisa de lo que no hará nada hasta instalarlo.
 
 ### Texto enriquecido (opcional)
 
@@ -92,7 +92,7 @@ Idiomas: **español** e **inglés**.
 
 ### Addons
 
-Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.36.0 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
+Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.37.0 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
 
 - **Mochos Tablist:** editor de la lista de jugadores (Tab) en Administración → Tablist, con vista previa en vivo: fondo, borde, imagen, cabecera y pie con variables, cómo se ve cada jugador (con su prefijo y sufijo) y un **nametag** diseñable sobre la cabeza.
 - **Mochos Permisos:** permisos y grupos al estilo LuckPerms con un editor en el juego: nodos de cualquier mod, comandos por grupo y prefijos y sufijos con **chips** diseñados en el chat, la lista de jugadores y el nametag.

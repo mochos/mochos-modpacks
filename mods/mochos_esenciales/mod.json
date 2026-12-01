@@ -88,6 +88,7 @@
     "images/109-paquetes-de-contenido.webp",
     "images/108-paquetes-importar-resumen.webp",
     "images/110-paquetes-crear-revisar.webp",
+    "images/289-paquetes-ids-que-faltan.webp",
     "images/111-paquetes-modelo-en-la-mesa.webp",
     "images/114-martillo-suelta-al-suelo.webp",
     "images/113-muestras-entregar.webp",
@@ -114,6 +115,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.37.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.37.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-01",
+      "changelog": "- **Trabajos en los paquetes de contenido:** con Mochos Trabajos 0.7.0, Administración → Paquetes de contenido importa y crea paquetes con trabajos, cada uno con sus acciones, pagos, misiones diarias y ventajas. Un trabajo con el mismo id se reemplaza (y vuelve al desinstalar el paquete); al desinstalar, los jugadores conservan su experiencia y recuperan su nivel si el paquete se vuelve a instalar.\n- **Paquetes basados en otros mods:** «Crear paquete» añade a los requisitos los mods cuyos bloques, objetos, criaturas o biomas usa lo que eliges (por ejemplo, The Aether para un trabajo de minero del Aether). Al importar, el resumen avisa de los ids que el servidor no tiene y deja instalar igual: esas partes no hacen nada hasta que se instale el mod.\n- Paquete de ejemplo **Trabajos del Aether**: cuatro trabajos para The Aether, con premios por nivel y el panel `/oficios`.\n- Para addons: los mods que usa un contenido, los ids que faltan, y los trabajos, sus niveles y las subidas de nivel.\n- Addons actualizados: Mochos Trabajos 0.7.0, Mochos Scripts 0.8.0 y Mochos Forja 0.7.1.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.36.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.36.0",

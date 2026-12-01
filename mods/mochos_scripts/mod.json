@@ -23,6 +23,7 @@
     "images/270-scripts-mensaje-directo.webp",
     "images/271-scripts-panel-resonancia.webp",
     "images/272-scripts-panel-ficha.webp",
+    "images/290-scripts-panel-oficios.webp",
     "images/274-scripts-mensaje-grande-opciones.webp"
   ],
   "tags": ["Addon", "Administración", "Servidores"],
@@ -30,6 +31,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_scripts-0.8.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.8.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-01",
+      "changelog": "Necesita Mochos Esenciales 0.37.0 o posterior.\n\n- **Mochos Trabajos** (categoría nueva, con Mochos Trabajos 0.7.0):\n  - `nivel del trabajo \"minero\" de jugador`, `xp del trabajo \"minero\" de jugador`, `trabajos de jugador`, `todos los trabajos` y `nombre del trabajo \"minero\"`.\n  - Condición `jugador tiene el trabajo \"minero\"`.\n  - `dar 50 de experiencia del trabajo \"minero\" a jugador` y `quitar 5 xp del trabajo \"minero\" a jugador`, también a jugadores desconectados.\n  - Evento `al subir de nivel de trabajo \"minero\"` con `trabajo del evento`, `nuevo nivel` y `nivel anterior`.\n  - Los trabajos se dan por id o por nombre, y los editores los sugieren.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.37.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_scripts-0.7.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.7.0",
