@@ -58,3 +58,4 @@ Requiere **Mochos Esenciales 0.31.0 o posterior**: al instalar el addon desde el
 - **Mochos Scripts:** scripts en español para comandos, eventos y menús, con editor de bloques.
 - **Mochos Constructor:** WorldEdit sin comandos, con vista previa de esquemas.
 - **Mochos Permisos:** permisos, grupos y prefijos con chips.
+- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.

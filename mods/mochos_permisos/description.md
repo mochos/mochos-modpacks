@@ -57,3 +57,4 @@ Requiere **Mochos Esenciales 0.36.0 o posterior**: al instalar el addon desde el
 - **Mochos Carteles:** carteles con texto, imágenes y modelos en el mundo.
 - **Mochos Scripts:** scripts en español para comandos, eventos y menús, con editor de bloques.
 - **Mochos Constructor:** WorldEdit sin comandos, con vista previa de esquemas.
+- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.

@@ -127,3 +127,4 @@ Requiere **Mochos Esenciales 0.37.0 o posterior**: al instalar el addon desde el
 - **Mochos Carteles:** carteles con texto, imágenes y modelos en el mundo.
 - **Mochos Constructor:** WorldEdit sin comandos, con vista previa de esquemas.
 - **Mochos Permisos:** permisos, grupos y prefijos con chips.
+- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.

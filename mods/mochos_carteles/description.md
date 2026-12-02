@@ -31,7 +31,7 @@ Consigue el bloque **Cartel** en el inventario creativo (bloques funcionales u o
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.33.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.38.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 Los carteles se guardan con el mundo, y los archivos subidos en `<mundo>/mochos_carteles/media`.
 
@@ -53,3 +53,4 @@ Los carteles se guardan con el mundo, y los archivos subidos en `<mundo>/mochos_
 - **Mochos Scripts:** scripts en español para comandos, eventos y menús, con editor de bloques.
 - **Mochos Constructor:** WorldEdit sin comandos, con vista previa de esquemas.
 - **Mochos Permisos:** permisos, grupos y prefijos con chips.
+- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.

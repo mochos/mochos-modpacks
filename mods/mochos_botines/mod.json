@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/contenido.schema.json",
+  "id": "mochos_botines",
+  "name": "Mochos Botines",
+  "summary": "Addon de Mochos Esenciales: cofres de botín con modelos de Blockbench, llaves de colores, premios por rareza y animaciones de apertura (ruleta, rueda, cartas), cofres de un uso por jugador y un botín de bienvenida para los nuevos.",
+  "description": "description.md",
+  "icon": "icon.png",
+  "ogImage": "og-image.jpg",
+  "gallery": [
+    "images/291-botines-cofres.webp",
+    "images/292-botines-ruleta.webp",
+    "images/293-botines-ruleta-vertical.webp",
+    "images/294-botines-rueda.webp",
+    "images/295-botines-cartas.webp",
+    "images/296-botines-revelar.webp",
+    "images/297-botines-premio.webp",
+    "images/298-botines-vista-previa.webp",
+    "images/299-botines-abierto.webp",
+    "images/300-botines-admin.webp",
+    "images/301-botines-editor.webp",
+    "images/302-botines-premio-editar.webp",
+    "images/303-botines-bienvenida-admin.webp",
+    "images/304-botines-bienvenida-kit.webp",
+    "images/305-botines-bienvenida.webp",
+    "images/306-botines-paquete.webp"
+  ],
+  "tags": ["Addon", "Economía", "Servidores"],
+  "authors": ["lorspi"],
+  "links": { "website": "https://mochos.xyz" },
+  "offer": false,
+  "builds": [
+    {
+      "file": "builds/mochos_botines-0.1.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.1.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-02",
+      "changelog": "Primera versión. Necesita Mochos Esenciales 0.38.0 o posterior.\n\n- **Cofres de botín** que colocan los admins, cada tipo con su **aspecto** (un bloque del juego o un modelo de Blockbench subido desde el PC, con texturas animadas), su **llave** (propia, teñida del color que elijas, o cualquier objeto) y sus **premios** con peso y **rareza** (común, poco común, raro, épico y legendario): objetos, también de la Forja, dinero, niveles de experiencia o comandos.\n- **Animaciones de apertura:** ruleta, ruleta vertical, rueda, cartas, revelar o ninguna. El premio lo decide el servidor antes de empezar: si cierras la pantalla, te desconectas o el servidor se reinicia, lo recibes igual (nunca dos veces).\n- **Cofres de un solo uso por jugador**, sin llave, que después se ven abiertos solo para quien los abrió.\n- **Partículas**, **títulos flotantes** sobre el cofre, **mensaje público** a partir de una rareza y **vista previa** de los premios con su probabilidad (clic izquierdo).\n- **Botín de bienvenida** (apagado por defecto): cada jugador nuevo lo tiene en la mano y con clic derecho recibe el kit. Kit editable, lista de a quién se le entregó y «Reiniciar».\n- **Administración → Botines** con editor y vista previa en vivo, «Tomar cofre», «Tomar llaves» y «Probar apertura».\n- Comandos `/botines` (permiso `mochos_botines.comandos`) y placeholder `{llaves_<tipo>}`.\n- Tipo de contenido **Botines** para los paquetes de contenido y paquete de ejemplo **Botines de ejemplo**.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.38.0", "name": "Mochos Esenciales" }
+      ]
+    }
+  ]
+}

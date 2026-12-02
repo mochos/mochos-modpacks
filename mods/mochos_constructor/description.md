@@ -60,3 +60,4 @@ Requiere **Mochos Esenciales 0.23.0 o posterior** y **WorldEdit 7.3**: al instal
 - **Mochos Carteles:** carteles con texto, imágenes y modelos en el mundo.
 - **Mochos Scripts:** scripts en español para comandos, eventos y menús, con editor de bloques.
 - **Mochos Permisos:** permisos, grupos y prefijos con chips.
+- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.

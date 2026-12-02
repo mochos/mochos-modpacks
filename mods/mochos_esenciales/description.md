@@ -92,7 +92,7 @@ Idiomas: **español** e **inglés**.
 
 ### Addons
 
-Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.37.0 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
+Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.38.0 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
 
 - **Mochos Tablist:** editor de la lista de jugadores (Tab) en Administración → Tablist, con vista previa en vivo: fondo, borde, imagen, cabecera y pie con variables, cómo se ve cada jugador (con su prefijo y sufijo) y un **nametag** diseñable sobre la cabeza.
 - **Mochos Permisos:** permisos y grupos al estilo LuckPerms con un editor en el juego: nodos de cualquier mod, comandos por grupo y prefijos y sufijos con **chips** diseñados en el chat, la lista de jugadores y el nametag.
@@ -111,6 +111,7 @@ Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan M
 - **Mochos Carteles:** carteles en el mundo con texto Markdown, imágenes y modelos (también de Blockbench), fijos, girando o mirando al jugador, que al hacer clic ejecutan un comando, abren una ventana o un enlace.
 - **Mochos Scripts:** scripts al estilo de Skript en español para crear comandos, eventos, tareas, menús y jefes sin escribir Java, con una pestaña para gestionarlos y un editor web con bloques.
 - **Mochos Constructor:** una interfaz para WorldEdit sin comandos: selección dibujada en el mundo, herramientas en un panel, formas, pincel, esquemas con vista previa translúcida, materiales y deshacer, con ediciones repartidas por ticks (necesita WorldEdit en el servidor).
+- **Mochos Botines:** cofres de botín con un bloque o un modelo de Blockbench, llaves de colores, premios por rareza y animaciones de apertura (ruleta, rueda, cartas…), cofres de un solo uso por jugador y un botín de bienvenida para los nuevos.
 
 ### Combina muy bien con
 

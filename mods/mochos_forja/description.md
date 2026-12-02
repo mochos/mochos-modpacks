@@ -94,3 +94,4 @@ Solo los administradores (op con el modo admin) pueden usar la Forja; el Vestuar
 - **Mochos Scripts:** scripts en español para comandos, eventos y menús, con editor de bloques.
 - **Mochos Constructor:** WorldEdit sin comandos, con vista previa de esquemas.
 - **Mochos Permisos:** permisos, grupos y prefijos con chips.
+- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.
