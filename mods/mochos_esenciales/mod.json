@@ -116,6 +116,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.38.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.38.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-03",
+      "changelog": "- **Imágenes propias de los prefijos más anchas:** las imágenes de Mochos Permisos (`{img:id}`) pueden medir hasta 128 píxeles de ancho (antes 64) y se dibujan con todo su ancho a la altura de una letra (antes se cortaban), así un chip entero dibujado por el admin se ve bien en el chat, la lista de jugadores y el nametag.\n- Para addons: el ancho máximo de las imágenes y el ancho de cada una.\n- Addons actualizados: Mochos Permisos 0.2.0 y Mochos Tablist 0.3.0.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.38.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.38.0",
       "minecraft": ["1.21.1"],

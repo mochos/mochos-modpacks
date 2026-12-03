@@ -10,7 +10,10 @@
     "images/253-permisos-grupos.webp",
     "images/254-permisos-comandos-por-grupo.webp",
     "images/255-permisos-chips.webp",
+    "images/309-permisos-chip-con-imagen.webp",
+    "images/308-permisos-editor-prefijo-efectos.webp",
     "images/260-permisos-iconos-propios.webp",
+    "images/307-permisos-imagenes-chips.webp",
     "images/256-permisos-administracion.webp"
   ],
   "tags": ["Addon", "Administración", "Servidores"],
@@ -18,6 +21,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_permisos-0.2.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.2.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-03",
+      "changelog": "Necesita Mochos Esenciales 0.38.1 o posterior.\n\n- **Imágenes propias: iconos y chips.** La pestaña «Iconos» se llama ahora **Imágenes**: además de iconos se pueden subir chips enteros dibujados por ti (un rango con su marco, por ejemplo). Hasta 128 píxeles de ancho (antes 64), 64 de alto y 16 KB; con 16 píxeles de alto quedan nítidos.\n- Las listas de imágenes se adaptan al ancho de cada una, en la pestaña Imágenes, en el editor de prefijos y en el icono de un chip.\n- **Texto enriquecido en prefijos y sufijos:** el editor tiene botones para los efectos de Ember's Text API (arcoíris, ola, degradado, temblor) y para los objetos de Inline, y avisa si el texto enriquecido está apagado (Administración → Chat).\n- Corregido: después de abrir otra ventana desde el editor, al guardar seguía «Cambios sin guardar» y al guardar de nuevo salía un error.\n- Corregido: una imagen rechazada (demasiado grande o en un formato no válido) ya no deja seleccionada una imagen vacía.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.38.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_permisos-0.1.2-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.1.2",
