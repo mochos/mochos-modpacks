@@ -1,3 +1,15 @@
+## 3.2.0
+
+- Añadido **Mochos Botines**: cofres de botín que se abren con llaves y dan premios por rareza con una animación (ruleta, rueda, cartas…), cofres de un solo uso por jugador y un botín de bienvenida para los nuevos.
+- Actualizado **Mochos Esenciales** a 0.38.0: los addons pueden usar modelos de Blockbench, y sus archivos se ordenan en `config/mochos_esenciales/` (se mueven solos al arrancar).
+- Actualizado **Mochos Trabajos** a 0.7.0: los trabajos viajan en los **paquetes de contenido** y pueden pagar por bloques, objetos y criaturas de otros mods, como The Aether.
+- Actualizado **Mochos Scripts** a 0.8.0: los scripts leen y dan experiencia de los trabajos y reaccionan cuando alguien sube de nivel.
+- Actualizados **Mochos Carteles** a 0.3.1 y **Mochos Forja** a 0.7.1 (el buscador del inventario creativo vuelve a funcionar).
+- **Mochos Mapa Web** trae ya las opciones nuevas de spawn y de dimensiones en su configuración.
+- **Jade** deja de mostrar los fluidos al apuntarlos.
+- Actualizados **GeckoLib** a 4.9.6, **Jacaranda** a 1.0.8 y el shader **Blocky** a 0.7.
+- Ahora son 100 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 3.1.0
 
 - Actualizado **Mochos Esenciales** a 0.36.0: **salas del chat general** (por idioma, para el staff, con permiso o para algunos jugadores) como pestañas debajo de Global, y **portales con forma** de círculo, óvalo, grieta, rombo, arco o hexágono, cada uno con su animación.
