@@ -2,19 +2,24 @@
   "$schema": "../../schema/contenido.schema.json",
   "id": "mochos_apariencia",
   "name": "Mochos Apariencia",
-  "summary": "Addon de Mochos Esenciales: una pestaña Apariencia para subir tus skins SD y HD desde un archivo o una URL y elegir la que llevas. El servidor las guarda y todos las ven.",
+  "summary": "Addon de Mochos Esenciales: el sistema de skins y capas del servidor, independiente del launcher. Sube skins SD y HD y capas desde un archivo o una URL y elige las que llevas; todos las ven. Compatible con Mochos Cédula.",
   "description": "description.md",
   "icon": "icon.png",
   "ogImage": "og-image.jpg",
   "gallery": [
     "images/60-apariencia-skins-de-mochos.webp",
     "images/61-apariencia-skin-adicional.webp",
+    "images/312-apariencia-vista-capas.webp",
+    "images/314-apariencia-capa-subida-mundo.webp",
+    "images/317-elitro-con-capa.webp",
     "images/150-apariencia-cedula-recargar.webp",
     "images/35-ap-tester.webp",
     "images/18-tras-subida.webp",
     "images/37-amigo-ve.webp",
+    "images/320-cabezas-skin-propia.webp",
     "images/42-skin-cambiada.webp",
     "images/25-adm-apariencia.webp",
+    "images/319-apariencia-admin-capas.webp",
     "images/40-rueda-cambiar-skin.webp"
   ],
   "tags": ["Addon", "Skins", "Servidores"],
@@ -22,6 +27,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_apariencia-0.6.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.6.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-04",
+      "changelog": "Necesita Mochos Esenciales 0.38.1 o posterior.\n\n- **Capas:** la pestaña Apariencia tiene dos vistas, **Skins** y **Capas**. Sube capas PNG (64×32, HD hasta 1024×512 según la resolución máxima, o el formato antiguo 22×17) desde un archivo, una URL o arrastrándolas, y elige **Sin capa**, **La de tu cuenta** o una de las tuyas. Todos la ven, también en el élitro. Cuentan aparte de las skins, con el mismo máximo por jugador. Comandos `/apariencia capa archivo <ruta>` y `/apariencia capa url <url>`.\n- **Con Mochos Cédula 1.1.0:** tus capas de Mochos (las de mochos.xyz, también las importadas de tu cuenta de Microsoft) salen en la vista Capas junto a las subidas; elegir una la cambia también en Cédula. Si usas Cédula, actualízalo a 1.1.0 o posterior.\n- **Administración → Apariencia:** cada jugador muestra la capa que lleva y cuántas tiene, con un botón **Quitar capa**.\n- **Sable Ragdolls:** el jugador ya no pierde la skin en modo ragdoll, y las cabezas de jugador también usan la skin subida.\n- **Carpetas:** los ajustes pasan de `config/mochos_apariencia-server.json` a `config/mochos_apariencia/ajustes.json` y la caché del cliente a `config/mochos_apariencia/cliente/cache/`. Se mueven solos la primera vez; **para volver a una versión anterior**, muévelos a mano a su sitio viejo.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.38.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_apariencia-0.5.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.5.0",

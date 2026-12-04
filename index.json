@@ -243,9 +243,23 @@
     {
       "id": "mochoscedula",
       "name": "Mochos Cédula",
-      "summary": "Skins de Mochos (también HD) para todos los jugadores, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
+      "summary": "El mod compañero del Mochos Launcher: carga las skins (también HD) y capas configuradas en el launcher para todos los jugadores, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
       "icon": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/icon.png",
       "builds": [
+        {
+          "version": "1.1.0",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.248"
+          },
+          "fileName": "mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248.jar",
+          "sha1": "df33bac715fe0d0c751cd6a80f96b6bb082dca9a",
+          "size": 117476
+        },
         {
           "version": "1.0.2",
           "minecraft": [
@@ -1957,18 +1971,23 @@
       "id": "mochos_apariencia",
       "kind": "mod",
       "name": "Mochos Apariencia",
-      "summary": "Addon de Mochos Esenciales: una pestaña Apariencia para subir tus skins SD y HD desde un archivo o una URL y elegir la que llevas. El servidor las guarda y todos las ven.",
-      "description": "**Mochos Apariencia** es un addon de [Mochos Esenciales](https://mochos.xyz) que añade la pestaña **Apariencia**: sube tus skins, guárdalas en tu biblioteca y ponte la que quieras con un clic. El servidor las guarda y **todos los jugadores las ven**, sin cuentas ni webs externas.\n\n### Características\n\n- **Sube skins SD y HD:** 64×64, 64×32 clásicas y HD hasta 1024×1024, en PNG.\n- **Desde donde quieras:** un archivo de tu equipo, una URL o arrastrando la imagen a la ventana del juego.\n- **Brazos clásicos o delgados** para cada skin.\n- **Tu biblioteca:** todas tus skins con su vista previa; un clic para ponerte otra, o volver a tu skin de Minecraft.\n- **Tus skins de Mochos:** con **Mochos Cédula** instalado, las skins de tu cuenta de Mochos vienen precargadas. Se usan pero no se modifican (se gestionan desde el launcher, y Cédula solo deja elegirlas a las cuentas verificadas con Microsoft o Discord). Tus skins adicionales se suben y editan como siempre y tienen prioridad. El botón **recargar** trae al momento las skins nuevas o cambiadas de mochos.xyz.\n- **También fuera del juego:** tu skin subida se ve en las caras de los jugadores desconectados (grupos, rankings…) y, con **Mochos Mapa Web**, en el mapa web.\n- **Cambio rápido:** con **Mochos Acciones Rápidas**, cambia de skin desde la rueda sin abrir ninguna pantalla.\n- Comando en el cliente: `/apariencia abrir`, `/apariencia archivo <ruta>` o `/apariencia url <url>`.\n\n### Para el administrador\n\nEn **Administración → Apariencia**: cuántas skins puede tener cada jugador, la resolución y el tamaño máximos del archivo, si se puede subir desde una URL, y la lista de jugadores con skins para **quitar una inapropiada** (el jugador vuelve a su skin de Minecraft).\n\n### Instalación\n\n| Dónde | ¿Necesario? |\n|---|---|\n| Servidor | **Obligatorio** |\n| Cliente | **Obligatorio** |\n\nRequiere **Mochos Esenciales 0.18.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.\n\n### Otros addons de Mochos Esenciales\n\n- **Mochos Tablist:** diseña la lista de jugadores del servidor.\n- **Mochos Acciones Rápidas:** rueda de acciones con una tecla.\n- **Mochos Trabajos:** trabajos con niveles, pago en Ceitiles y misiones diarias.\n- **Mochos Tareas:** listas de tareas para tus grupos de amigos.\n- **Mochos Tiempo:** límite de tiempo de juego por día.\n- **Mochos Anuncios:** tablón de anuncios de los jugadores.\n- **Mochos Misiones:** una campaña de misiones hasta el Dragón del End.\n- **Mochos Recursos:** paquetes de recursos del servidor desde el juego.\n- **Mochos Forja:** editor de items para administradores.\n- **Mochos NPCs:** comerciantes, banqueros y editor de entidades.\n- **Mochos Ranking:** rankings de jugadores, con tablones y podios en el mundo.\n- **Mochos Mapa Web:** el mapa del servidor en el navegador.\n- **Mochos Carteles:** carteles con texto, imágenes y modelos en el mundo.\n- **Mochos Scripts:** scripts en español para comandos, eventos y menús, con editor de bloques.\n- **Mochos Constructor:** WorldEdit sin comandos, con vista previa de esquemas.\n- **Mochos Permisos:** permisos, grupos y prefijos con chips.\n- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.\n",
+      "summary": "Addon de Mochos Esenciales: el sistema de skins y capas del servidor, independiente del launcher. Sube skins SD y HD y capas desde un archivo o una URL y elige las que llevas; todos las ven. Compatible con Mochos Cédula.",
+      "description": "**Mochos Apariencia** es un addon de [Mochos Esenciales](https://mochos.xyz) que añade la pestaña **Apariencia**: sube tus skins y capas, guárdalas en tu biblioteca y ponte las que quieras con un clic. El servidor las guarda y **todos los jugadores las ven**, sin cuentas ni webs externas.\n\nEs el **sistema de skins y capas del servidor, independiente del launcher**: no necesita el Mochos Launcher ni una cuenta de Mochos. Es compatible con **Mochos Cédula**, pero no lo necesita para funcionar.\n\n### Características\n\n- **Sube skins SD y HD:** 64×64, 64×32 clásicas y HD hasta 1024×1024, en PNG.\n- **Desde donde quieras:** un archivo de tu equipo, una URL o arrastrando la imagen a la ventana del juego.\n- **Brazos clásicos o delgados** para cada skin.\n- **Capas:** sube capas de 64×32, HD hasta 1024×512 o el formato antiguo de 22×17, y elige **Sin capa**, **La de tu cuenta** o una de las tuyas. Se ven en la espalda y en el élitro.\n- **Tu biblioteca:** todas tus skins con su vista previa; un clic para ponerte otra, o volver a tu skin de Minecraft.\n- **Tus skins de Mochos:** con **Mochos Cédula** instalado, las skins de tu cuenta de Mochos vienen precargadas. Se usan pero no se modifican (se gestionan desde el launcher, y Cédula solo deja elegirlas a las cuentas verificadas con Microsoft o Discord). Tus skins adicionales se suben y editan como siempre y tienen prioridad. El botón **recargar** trae al momento las skins nuevas o cambiadas de mochos.xyz. Con **Cédula 1.1.0 o posterior**, tus **capas de Mochos** también salen en la vista Capas y elegir una la cambia también en Cédula.\n- **También fuera del juego:** tu skin subida se ve en las cabezas de jugador, en las caras de los jugadores desconectados (grupos, rankings…) y, con **Mochos Mapa Web**, en el mapa web.\n- **Cambio rápido:** con **Mochos Acciones Rápidas**, cambia de skin desde la rueda sin abrir ninguna pantalla.\n- Compatible con **Sable Ragdolls**: el jugador conserva su skin en modo ragdoll.\n- Comando en el cliente: `/apariencia abrir`, `/apariencia archivo <ruta>` o `/apariencia url <url>`, y para capas `/apariencia capa archivo <ruta>` o `/apariencia capa url <url>`.\n\n### Para el administrador\n\nEn **Administración → Apariencia**: cuántas skins (y capas) puede tener cada jugador, la resolución y el tamaño máximos del archivo, si se puede subir desde una URL, y la lista de jugadores con skins o capas para **quitar una inapropiada** (el jugador vuelve a la de su cuenta).\n\n### Instalación\n\n| Dónde | ¿Necesario? |\n|---|---|\n| Servidor | **Obligatorio** |\n| Cliente | **Obligatorio** |\n\nRequiere **Mochos Esenciales 0.38.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.\n\n### Otros addons de Mochos Esenciales\n\n- **Mochos Tablist:** diseña la lista de jugadores del servidor.\n- **Mochos Acciones Rápidas:** rueda de acciones con una tecla.\n- **Mochos Trabajos:** trabajos con niveles, pago en Ceitiles y misiones diarias.\n- **Mochos Tareas:** listas de tareas para tus grupos de amigos.\n- **Mochos Tiempo:** límite de tiempo de juego por día.\n- **Mochos Anuncios:** tablón de anuncios de los jugadores.\n- **Mochos Misiones:** una campaña de misiones hasta el Dragón del End.\n- **Mochos Recursos:** paquetes de recursos del servidor desde el juego.\n- **Mochos Forja:** editor de items para administradores.\n- **Mochos NPCs:** comerciantes, banqueros y editor de entidades.\n- **Mochos Ranking:** rankings de jugadores, con tablones y podios en el mundo.\n- **Mochos Mapa Web:** el mapa del servidor en el navegador.\n- **Mochos Carteles:** carteles con texto, imágenes y modelos en el mundo.\n- **Mochos Scripts:** scripts en español para comandos, eventos y menús, con editor de bloques.\n- **Mochos Constructor:** WorldEdit sin comandos, con vista previa de esquemas.\n- **Mochos Permisos:** permisos, grupos y prefijos con chips.\n- **Mochos Botines:** cofres de botín con llaves, premios y animaciones de apertura.\n",
       "icon": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/icon.png",
       "gallery": [
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/60-apariencia-skins-de-mochos.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/61-apariencia-skin-adicional.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/312-apariencia-vista-capas.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/314-apariencia-capa-subida-mundo.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/317-elitro-con-capa.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/150-apariencia-cedula-recargar.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/35-ap-tester.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/18-tras-subida.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/37-amigo-ve.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/320-cabezas-skin-propia.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/42-skin-cambiada.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/25-adm-apariencia.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/319-apariencia-admin-capas.webp",
         "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/images/40-rueda-cambiar-skin.webp"
       ],
       "ogImage": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/og-image.jpg",
@@ -1985,9 +2004,33 @@
       },
       "featured": false,
       "dev": false,
-      "updatedAt": "2026-11-11",
+      "updatedAt": "2026-12-04",
       "offer": false,
       "builds": [
+        {
+          "version": "0.6.0",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.265"
+          },
+          "fileName": "mochos_apariencia-0.6.0-MC1.21.1-neoforge21.1.265.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/builds/mochos_apariencia-0.6.0-MC1.21.1-neoforge21.1.265.jar",
+          "sha1": "10402ce3f760792a3029d552a2fa4239e506384c",
+          "size": 126880,
+          "date": "2026-12-04",
+          "changelog": "Necesita Mochos Esenciales 0.38.1 o posterior.\n\n- **Capas:** la pestaña Apariencia tiene dos vistas, **Skins** y **Capas**. Sube capas PNG (64×32, HD hasta 1024×512 según la resolución máxima, o el formato antiguo 22×17) desde un archivo, una URL o arrastrándolas, y elige **Sin capa**, **La de tu cuenta** o una de las tuyas. Todos la ven, también en el élitro. Cuentan aparte de las skins, con el mismo máximo por jugador. Comandos `/apariencia capa archivo <ruta>` y `/apariencia capa url <url>`.\n- **Con Mochos Cédula 1.1.0:** tus capas de Mochos (las de mochos.xyz, también las importadas de tu cuenta de Microsoft) salen en la vista Capas junto a las subidas; elegir una la cambia también en Cédula. Si usas Cédula, actualízalo a 1.1.0 o posterior.\n- **Administración → Apariencia:** cada jugador muestra la capa que lleva y cuántas tiene, con un botón **Quitar capa**.\n- **Sable Ragdolls:** el jugador ya no pierde la skin en modo ragdoll, y las cabezas de jugador también usan la skin subida.\n- **Carpetas:** los ajustes pasan de `config/mochos_apariencia-server.json` a `config/mochos_apariencia/ajustes.json` y la caché del cliente a `config/mochos_apariencia/cliente/cache/`. Se mueven solos la primera vez; **para volver a una versión anterior**, muévelos a mano a su sitio viejo.",
+          "dependencies": [
+            {
+              "source": "mochos",
+              "project": "mochos_esenciales",
+              "version": "0.38.1",
+              "name": "Mochos Esenciales"
+            }
+          ]
+        },
         {
           "version": "0.5.0",
           "minecraft": [
@@ -2312,10 +2355,16 @@
       "id": "mochoscedula",
       "kind": "mod",
       "name": "Mochos Cédula",
-      "summary": "Skins de Mochos (también HD) para todos los jugadores, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
-      "description": "**Mochos Cédula** lleva al juego las skins de [mochos.xyz](https://mochos.xyz) y las cuentas del Mochos Launcher. Va en el cliente y en el servidor.\n\n### ¿Qué hace?\n\n- **Skins de Mochos para todos:** cada jugador ve las skins de los demás según su nombre, tengan cuenta en Mochos o vengan de la galería de la comunidad. Las skins HD (hasta 1024×1024) se ven en el mundo y en la lista de jugadores.\n- **Selector de skins:** con la tecla **K** o el botón **Skins** de la pantalla de título. La skin elegida la ven todos los jugadores del servidor. Tus skins se gestionan en la sección **Apariencia** del launcher.\n- **Cambio de cuenta en el juego:** el botón **Cuentas** cambia a otra cuenta del launcher sin cerrar el juego.\n- **Servidores verificados:** el servidor puede admitir a cualquiera o solo a jugadores verificados con su cuenta de **Microsoft** o **Discord** en el launcher.\n- **`/skin <nombre|URL>`** para los jugadores sin cuenta verificada.\n",
+      "summary": "El mod compañero del Mochos Launcher: carga las skins (también HD) y capas configuradas en el launcher para todos los jugadores, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
+      "description": "**Mochos Cédula** es el **mod compañero del Mochos Launcher**: carga en el juego las skins y capas configuradas en el launcher de Mochos (y en [mochos.xyz](https://mochos.xyz)) y lleva las cuentas del launcher al juego. Va en el cliente y en el servidor.\n\nFunciona de forma **independiente de cualquier otro mod de Mochos**: no necesita Mochos Esenciales ni ningún addon.\n\n### ¿Qué hace?\n\n- **Skins de Mochos para todos:** cada jugador ve las skins de los demás según su nombre, tengan cuenta en Mochos o vengan de la galería de la comunidad. Las skins HD (hasta 1024×1024) se ven en el mundo y en la lista de jugadores.\n- **Capas de Mochos:** cada jugador lleva la capa activa de su cuenta, también en el élitro, con capas HD. El launcher importa las capas de tu cuenta de Microsoft.\n- **Selector de skins y capas:** con la tecla **K** o el botón **Skins** de la pantalla de título, con las pestañas **Skins** y **Capas** (o **Sin capa**). Lo que eliges lo ven todos los jugadores del servidor. Tus skins y capas se gestionan en la sección **Apariencia** del launcher.\n- **Cambio de cuenta en el juego:** el botón **Cuentas** cambia a otra cuenta del launcher sin cerrar el juego.\n- **Servidores verificados:** el servidor puede admitir a cualquiera o solo a jugadores verificados con su cuenta de **Microsoft** o **Discord** en el launcher. Si la sesión de una cuenta de Microsoft caducó, se renueva sola; con Discord, el juego explica cómo volver a entrar.\n- **`/skin <nombre|URL>`** para los jugadores sin cuenta verificada.\n- Compatible con **Sable Ragdolls**: el jugador conserva su skin en modo ragdoll.\n\n### Con Mochos Apariencia\n\nSi el servidor usa **Mochos Apariencia** (el sistema de skins y capas del servidor, independiente del launcher), tus skins y capas de Mochos salen en su pestaña junto a las que subes en el juego, y elegir una la cambia también en Cédula. Mochos Apariencia 0.6.0 o posterior necesita Cédula **1.1.0 o posterior**.\n",
       "icon": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/icon.png",
-      "gallery": [],
+      "gallery": [
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/images/313-cedula-selector-capas.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/images/316-capa-hd-mundo.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/images/315-cedula-capa-con-skin-subida.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/images/318-sin-capa.webp",
+        "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/images/321-sesion-caducada.webp"
+      ],
       "ogImage": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/og-image.jpg",
       "tags": [
         "Skins",
@@ -2330,8 +2379,24 @@
       },
       "featured": false,
       "dev": false,
-      "updatedAt": "2026-11-01",
+      "updatedAt": "2026-12-04",
       "builds": [
+        {
+          "version": "1.1.0",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.248"
+          },
+          "fileName": "mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248.jar",
+          "sha1": "df33bac715fe0d0c751cd6a80f96b6bb082dca9a",
+          "size": 117476,
+          "date": "2026-12-04",
+          "changelog": "- **Capas:** cada jugador lleva la capa activa de su cuenta de mochos.xyz (también en el élitro). El selector tiene las pestañas **Skins** y **Capas**: elige otra capa, **Sin capa** o la de tu cuenta, y todos la ven. Las capas se suben en la sección Apariencia del launcher o en mochos.xyz, y el launcher importa las de tu cuenta de Microsoft.\n- **Con Mochos Apariencia 0.6.0:** tus capas de Mochos salen en su vista Capas, junto a las que subes en el juego.\n- **Sesión caducada:** si la sesión de mochos.xyz de una cuenta de Microsoft caducó, se pide otra sola y se reintenta. Con Discord, la pantalla de desconexión explica que hay que volver a iniciar sesión en el launcher.\n- **Sable Ragdolls:** el jugador ya no pierde su skin de Mochos en modo ragdoll; las cabezas de jugador también la usan.\n- **Carpetas:** la elección de skin pasa a `config/mochoscedula/cliente/seleccion.json` (ahora con la capa) y la caché a `config/mochoscedula/cliente/cache/`. Se mueven solas la primera vez.\n- Compatible con clientes y servidores 1.0.x: sin la versión nueva en los dos lados no se ven las capas, pero las skins siguen igual."
+        },
         {
           "version": "1.0.2",
           "minecraft": [

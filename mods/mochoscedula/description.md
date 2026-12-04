@@ -1,9 +1,17 @@
-**Mochos Cédula** lleva al juego las skins de [mochos.xyz](https://mochos.xyz) y las cuentas del Mochos Launcher. Va en el cliente y en el servidor.
+**Mochos Cédula** es el **mod compañero del Mochos Launcher**: carga en el juego las skins y capas configuradas en el launcher de Mochos (y en [mochos.xyz](https://mochos.xyz)) y lleva las cuentas del launcher al juego. Va en el cliente y en el servidor.
+
+Funciona de forma **independiente de cualquier otro mod de Mochos**: no necesita Mochos Esenciales ni ningún addon.
 
 ### ¿Qué hace?
 
 - **Skins de Mochos para todos:** cada jugador ve las skins de los demás según su nombre, tengan cuenta en Mochos o vengan de la galería de la comunidad. Las skins HD (hasta 1024×1024) se ven en el mundo y en la lista de jugadores.
-- **Selector de skins:** con la tecla **K** o el botón **Skins** de la pantalla de título. La skin elegida la ven todos los jugadores del servidor. Tus skins se gestionan en la sección **Apariencia** del launcher.
+- **Capas de Mochos:** cada jugador lleva la capa activa de su cuenta, también en el élitro, con capas HD. El launcher importa las capas de tu cuenta de Microsoft.
+- **Selector de skins y capas:** con la tecla **K** o el botón **Skins** de la pantalla de título, con las pestañas **Skins** y **Capas** (o **Sin capa**). Lo que eliges lo ven todos los jugadores del servidor. Tus skins y capas se gestionan en la sección **Apariencia** del launcher.
 - **Cambio de cuenta en el juego:** el botón **Cuentas** cambia a otra cuenta del launcher sin cerrar el juego.
-- **Servidores verificados:** el servidor puede admitir a cualquiera o solo a jugadores verificados con su cuenta de **Microsoft** o **Discord** en el launcher.
+- **Servidores verificados:** el servidor puede admitir a cualquiera o solo a jugadores verificados con su cuenta de **Microsoft** o **Discord** en el launcher. Si la sesión de una cuenta de Microsoft caducó, se renueva sola; con Discord, el juego explica cómo volver a entrar.
 - **`/skin <nombre|URL>`** para los jugadores sin cuenta verificada.
+- Compatible con **Sable Ragdolls**: el jugador conserva su skin en modo ragdoll.
+
+### Con Mochos Apariencia
+
+Si el servidor usa **Mochos Apariencia** (el sistema de skins y capas del servidor, independiente del launcher), tus skins y capas de Mochos salen en su pestaña junto a las que subes en el juego, y elegir una la cambia también en Cédula. Mochos Apariencia 0.6.0 o posterior necesita Cédula **1.1.0 o posterior**.

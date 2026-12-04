@@ -2,14 +2,29 @@
   "$schema": "../../schema/contenido.schema.json",
   "id": "mochoscedula",
   "name": "Mochos Cédula",
-  "summary": "Skins de Mochos (también HD) para todos los jugadores, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
+  "summary": "El mod compañero del Mochos Launcher: carga las skins (también HD) y capas configuradas en el launcher para todos los jugadores, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
   "description": "description.md",
   "icon": "icon.png",
   "ogImage": "og-image.jpg",
+  "gallery": [
+    "images/313-cedula-selector-capas.webp",
+    "images/316-capa-hd-mundo.webp",
+    "images/315-cedula-capa-con-skin-subida.webp",
+    "images/318-sin-capa.webp",
+    "images/321-sesion-caducada.webp"
+  ],
   "tags": ["Skins", "Cuentas", "Servidores"],
   "authors": ["lorspi"],
   "links": { "website": "https://mochos.xyz" },
   "builds": [
+    {
+      "file": "builds/mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.1.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.248" },
+      "date": "2026-12-04",
+      "changelog": "- **Capas:** cada jugador lleva la capa activa de su cuenta de mochos.xyz (también en el élitro). El selector tiene las pestañas **Skins** y **Capas**: elige otra capa, **Sin capa** o la de tu cuenta, y todos la ven. Las capas se suben en la sección Apariencia del launcher o en mochos.xyz, y el launcher importa las de tu cuenta de Microsoft.\n- **Con Mochos Apariencia 0.6.0:** tus capas de Mochos salen en su vista Capas, junto a las que subes en el juego.\n- **Sesión caducada:** si la sesión de mochos.xyz de una cuenta de Microsoft caducó, se pide otra sola y se reintenta. Con Discord, la pantalla de desconexión explica que hay que volver a iniciar sesión en el launcher.\n- **Sable Ragdolls:** el jugador ya no pierde su skin de Mochos en modo ragdoll; las cabezas de jugador también la usan.\n- **Carpetas:** la elección de skin pasa a `config/mochoscedula/cliente/seleccion.json` (ahora con la capa) y la caché a `config/mochoscedula/cliente/cache/`. Se mueven solas la primera vez.\n- Compatible con clientes y servidores 1.0.x: sin la versión nueva en los dos lados no se ven las capas, pero las skins siguen igual."
+    },
     {
       "file": "builds/mochoscedula-1.0.2-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.0.2",
