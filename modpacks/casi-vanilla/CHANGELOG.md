@@ -1,3 +1,13 @@
+## 4.0.0
+
+- **Capas:** con **Mochos Cédula** 1.1.0 llevas la capa de tu cuenta de Mochos (también en el élitro) y la eliges en el selector, junto a las skins. Las capas se suben en la sección Apariencia del launcher o en mochos.xyz.
+- Actualizado **Mochos Apariencia** a 0.6.0: sube tus propias **capas** en el juego y elige cuál llevas; todos la ven.
+- Añadidos **Sable** y **Sable: Ragdolls**: los jugadores caen como muñecos de trapo con física, y conservan su skin y su capa.
+- Actualizado **Mochos Esenciales** a 0.38.1 y **Mochos Permisos** a 0.2.0: prefijos con **chips dibujados a mano** de hasta 128 píxeles de ancho y efectos de texto (arcoíris, ola…).
+- Actualizado **Mochos Tablist** a 0.3.0: la cabecera y el pie de la lista de jugadores muestran tus propios datos, como tu rango con su chip.
+- Actualizados **Distant Horizons** a 3.4.0 y **Fusion** a 1.3.17.
+- Ahora son 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 3.2.0
 
 - Añadido **Mochos Botines**: cofres de botín que se abren con llaves y dan premios por rareza con una animación (ruleta, rueda, cartas…), cofres de un solo uso por jugador y un botín de bienvenida para los nuevos.

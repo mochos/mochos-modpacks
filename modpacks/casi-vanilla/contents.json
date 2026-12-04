@@ -1,5 +1,5 @@
 {
-  "version": "3.2.0",
+  "version": "4.0.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -248,7 +248,7 @@
       "name": "mochos_anuncios-0.6.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_apariencia-0.5.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_apariencia-0.6.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_botines-0.1.0-MC1.21.1-neoforge21.1.265"
@@ -260,7 +260,7 @@
       "name": "mochos_constructor-0.1.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_esenciales-0.38.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_esenciales-0.38.1-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_forja-0.7.1-MC1.21.1-neoforge21.1.265"
@@ -275,7 +275,7 @@
       "name": "mochos_npcs-0.10.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_permisos-0.1.2-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_permisos-0.2.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_ranking-0.3.0-MC1.21.1-neoforge21.1.265"
@@ -287,7 +287,7 @@
       "name": "mochos_scripts-0.8.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_tablist-0.2.3-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_tablist-0.3.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_tareas-0.3.0-MC1.21.1-neoforge21.1.265"
@@ -299,7 +299,7 @@
       "name": "mochos_trabajos-0.7.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochoscedula-1.0.2-MC1.21.1-neoforge21.1.248"
+      "name": "mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248"
     },
     {
       "name": "Modern Apple Cows",
@@ -347,6 +347,18 @@
       "name": "Roughly Enough Items (REI)",
       "url": "https://modrinth.com/mod/rei",
       "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+      "platform": "modrinth"
+    },
+    {
+      "name": "Sable",
+      "url": "https://modrinth.com/mod/sable",
+      "icon": "https://cdn.modrinth.com/data/T9PomCSv/8c0a8c64c9a5a8d446d0aa23d244cb9b52314a1d.png",
+      "platform": "modrinth"
+    },
+    {
+      "name": "Sable: Ragdolls",
+      "url": "https://modrinth.com/mod/sable-ragdolls",
+      "icon": "https://cdn.modrinth.com/data/I3mWDgfy/e90021993c2642bbd40ae3e9c9e994a77f3c6d7f_96.webp",
       "platform": "modrinth"
     },
     {
