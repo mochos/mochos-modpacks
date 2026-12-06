@@ -26,6 +26,8 @@
     "images/279-mapaweb-ajustes-entrar.webp",
     "images/280-mapaweb-seguir-jugador.webp",
     "images/281-mapaweb-movil-chats.webp",
+    "images/322-mapaweb-no-leidos-y-sonidos.webp",
+    "images/323-mapaweb-mensaje-directo-desde-el-juego.webp",
     "images/282-mapaweb-admin-direccion-publica.webp",
     "images/158-mapaweb-admin.webp",
     "images/159-mapaweb-admin-capas.webp",
@@ -37,6 +39,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_mapaweb-0.8.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.8.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-06",
+      "changelog": "Necesita Mochos Esenciales 0.39.0 o posterior.\n\n- **Mensajes sin leer:** cada grupo, sala y mensaje directo muestra una burbuja con los que no has leído. Se guardan en el servidor (`<mundo>/mochos_mapaweb/leidos.json`), así que valen en todos tus navegadores.\n- **Sonidos del chat**, con un botón de altavoz para silenciarlos.\n- **Mensajes directos desde el juego** a los jugadores que solo están en la web, también si están desconectados.\n- **Instalable como app** (PWA) en el móvil o el ordenador. Si ya la tenías añadida a la pantalla de inicio, quítala y vuelve a añadirla.\n- Corregido: mensajes que salían repetidos.\n- **Carpetas:** la caché pasa de `<juego>/mochos_mapaweb/` a `config/mochos_mapaweb/cache/`.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.39.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_mapaweb-0.7.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.7.0",

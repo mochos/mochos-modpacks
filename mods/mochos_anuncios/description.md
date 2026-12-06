@@ -5,6 +5,7 @@
 - **El tablón:** todos los anuncios publicados, los **destacados** primero (en dorado) y luego los más nuevos. Cada anuncio muestra su icono, título, autor, tiempo restante y texto. Con buscador.
 - **Publicar:** título y texto de varias líneas **con formato** (`**negrita**`, `*cursiva*`, `~~tachado~~` y colores `&a`, `&#FF8800`…, con la ayuda debajo del texto), **icono opcional** (cualquier item de Minecraft, buscado por nombre) y **duración** (de horas a semanas). Una vista previa muestra cómo quedará, con el precio de cada opción y el total en Ceitiles.
 - **Imagen:** súbela **desde tu PC** (PNG, JPG, GIF o BMP) o **desde una URL**. Con título o texto, la imagen sale a la izquierda y la información a la derecha; sin ellos, el anuncio es **solo la imagen**. También en los tablones del mundo. El servidor la reduce a los límites del admin y la reparte a los jugadores.
+- **Encuestas:** añade a tu anuncio una encuesta de 2 a 8 respuestas, de una o varias opciones, que se cierra con el anuncio o cuando elijas (de 1 hora a 7 días). Puede ser **anónima** y mostrar los resultados solo después de votar; cada jugador puede cambiar su voto y el autor y los admins ven quién votó. También se vota en los tablones del mundo.
 - **Destacado:** sale arriba del todo y resaltado; hay pocos sitios y cuesta más por hora.
 - **Aviso a todos:** al publicarse, todos los jugadores conectados reciben una notificación con tu anuncio (extra de pago).
 - **Botón de viaje:** guarda tu ubicación; quien lea el anuncio pulsa el botón y viaja allí con el precio y la espera de los viajes del servidor. Cuenta las visitas (extra de pago).
@@ -38,7 +39,7 @@ Los ajustes se guardan, cargan y comparten como JSON desde **Administración →
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.31.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.39.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 ### Otros addons de Mochos Esenciales
 

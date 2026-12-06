@@ -116,6 +116,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.39.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.39.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-06",
+      "changelog": "- **Mensajes directos a jugadores de la web:** desde el juego puedes escribir a quien solo está conectado en el mapa web (sale con una nubecita en la lista de mensajes directos).\n- **Animaciones de Blockbench** en la API de modelos: los addons pueden reproducir las animaciones de los proyectos `.bbmodel`. Mochos Carteles 0.4.0 la usa.\n- Para addons: `EsAddons.setChatAway`, para marcar a un jugador como ausente en el chat.\n- Addons actualizados: Mochos Mapa Web 0.8.0, Mochos Carteles 0.4.0, Mochos Anuncios 0.7.0, Mochos Tareas 0.3.1, Mochos Tiempo 0.2.1 y Mochos Trabajos 0.7.1.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.38.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.38.1",
       "minecraft": ["1.21.1"],

@@ -19,6 +19,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_tareas-0.3.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.3.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-06",
+      "changelog": "Necesita Mochos Esenciales 0.39.0 o posterior.\n\n- **Carpetas:** las preferencias del cliente pasan de `config/mochos_tareas-client.json` a `config/mochos_tareas/cliente/ajustes.json`. Se mueven solas la primera vez; **para volver a una versión anterior**, muévelas a mano a su sitio viejo.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.39.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_tareas-0.3.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.3.0",
       "minecraft": ["1.21.1"],

@@ -15,7 +15,7 @@ La página tiene el aspecto de Mochos Esenciales, con una fuente normal para lee
 
 ### Entrar con tu cuenta
 
-Un jugador escribe `/mapaweb login` (o pulsa **Ajustes → Mapa web → «Abrir el mapa web»**) y recibe un enlace de un solo uso. Al abrirlo, el navegador queda con su cuenta y **«Mi cuenta»** le deja **leer y escribir** el chat global y sus **salas**, sus chats de grupo y sus mensajes directos (también los de personajes), con los mensajes nuevos al momento. También ve sus **sesiones abiertas**, las cierra y crea un enlace para entrar desde otro navegador. Lo que escribe desde la web aparece en el juego con una **nubecita** junto a su nombre. En el **móvil**, la cuenta y los chats ocupan toda la pantalla, como una app de mensajería.
+Un jugador escribe `/mapaweb login` (o pulsa **Ajustes → Mapa web → «Abrir el mapa web»**) y recibe un enlace de un solo uso. Al abrirlo, el navegador queda con su cuenta y **«Mi cuenta»** le deja **leer y escribir** el chat global y sus **salas**, sus chats de grupo y sus mensajes directos (también los de personajes), con los mensajes nuevos al momento, una **burbuja con los no leídos** en cada chat (guardados en el servidor, valen en todos tus navegadores) y **sonidos** que se silencian con el altavoz. Desde el juego también se puede escribir a quien solo está en la web. También ve sus **sesiones abiertas**, las cierra y crea un enlace para entrar desde otro navegador. Lo que escribe desde la web aparece en el juego con una **nubecita** junto a su nombre. En el **móvil**, la cuenta y los chats ocupan toda la pantalla, como una app de mensajería, y el mapa se puede **instalar como app** (PWA).
 
 ### Para el administrador
 
@@ -44,7 +44,7 @@ Todo se configura en **Administración → Mapa web**, sin tocar archivos:
 | Servidor | **Obligatorio** |
 | Cliente | Opcional: solo los admins, para la sección de Administración. Los jugadores no lo necesitan. |
 
-Requiere **Mochos Esenciales 0.36.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.39.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 Sustituye a **Diorama Addons: Web Map**: si están los dos instalados, Mochos Mapa Web avisa y no arranca su servidor web. La primera vez descarga de Mojang el jar del cliente de Minecraft (unos 27 MB) para leer las texturas. Abre el puerto del mapa (por defecto **8123**) en el firewall o en el panel de tu hosting.
 

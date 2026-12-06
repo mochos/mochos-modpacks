@@ -12,10 +12,13 @@
     "images/243-anuncios-imagenes-en-el-tablon.webp",
     "images/244-anuncios-publicar-imagen-y-formato.webp",
     "images/245-anuncios-imagen-desde-url.webp",
+    "images/327-anuncios-publicar-encuesta.webp",
+    "images/328-anuncios-encuesta-votada.webp",
     "images/64-anuncios-icono.webp",
     "images/67-anuncios-tablon-en-el-mundo.webp",
     "images/246-anuncios-imagenes-en-el-mundo.webp",
     "images/247-anuncios-solo-imagen-en-el-mundo.webp",
+    "images/329-anuncios-encuesta-en-el-tablon.webp",
     "images/107-anuncios-clic-en-todo-el-tablon.webp",
     "images/165-anuncios-destacado-solido.webp",
     "images/68-anuncios-editor-del-bloque.webp",
@@ -39,6 +42,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_anuncios-0.7.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.7.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-06",
+      "changelog": "Necesita Mochos Esenciales 0.39.0 o posterior.\n\n- **Encuestas:** un anuncio puede llevar una encuesta de 2 a 8 respuestas, de una o varias opciones. Se cierra con el anuncio o a la hora que elijas (de 1 hora a 7 días), puede ser anónima y mostrar los resultados solo después de votar. Se puede cambiar el voto; el autor y los admins ven quién votó.\n- Las encuestas salen también en los tablones del mundo y cuestan lo mismo que un anuncio.\n- Al editar un anuncio, los votos se conservan si la encuesta no cambia.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.39.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_anuncios-0.6.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.6.0",

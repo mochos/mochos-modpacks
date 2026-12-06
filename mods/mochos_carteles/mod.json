@@ -11,14 +11,28 @@
     "images/195-carteles-texto-flotante.webp",
     "images/194-carteles-modelos.webp",
     "images/201-carteles-modelo-animado.webp",
+    "images/324-carteles-gif-video-y-criaturas.webp",
+    "images/325-carteles-animacion-blockbench.webp",
     "images/193-carteles-editor.webp",
-    "images/196-carteles-administracion.webp"
+    "images/196-carteles-administracion.webp",
+    "images/326-carteles-admin-videos.webp"
   ],
   "tags": ["Addon", "Decoración", "Servidores"],
   "authors": ["lorspi"],
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_carteles-0.4.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.4.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-06",
+      "changelog": "Necesita Mochos Esenciales 0.39.0 o posterior.\n\n- **Imágenes animadas:** GIF y APNG animados, con velocidad del 25 al 400 %.\n- **Vídeos MP4** (H.264, sin sonido) en bucle. El admin pone los límites: tamaño (8 MB por defecto, hasta 32), duración (30 s, hasta 300) y resolución (854 px, hasta 1280).\n- **Criaturas animadas:** quieta, caminar, correr, atacar, nadar, saltar, dormir, agacharse o sentarse, con velocidad, pausa y repeticiones. Funciona con EMF y Fresh Animations.\n- **Animaciones de Blockbench:** los modelos `.bbmodel` reproducen sus animaciones.\n- Ajustes del servidor en `config/mochos_carteles/ajustes.json`.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.39.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_carteles-0.3.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.3.1",

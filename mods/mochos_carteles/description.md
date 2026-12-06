@@ -3,8 +3,10 @@
 ### Qué muestra
 
 - **Texto con Markdown:** títulos, negrita, cursiva, listas, casillas, citas, código, tablas e imágenes de enlaces. Alineación, tamaño, color, sombra y un alto que se ajusta solo. Con o **sin fondo ni borde**, para textos flotantes. Con el texto enriquecido de Mochos Esenciales, también **efectos animados** (`<rainbow>`, `<wave>`, degradados…).
-- **Imágenes:** súbelas desde tu ordenador (PNG, JPG, GIF o BMP) o usa un enlace web. Enteras, rellenando el marco o estiradas.
-- **Modelos:** cualquier objeto o bloque de Minecraft, criaturas, o tus proyectos de **Blockbench** (`.bbmodel`, cubos y mallas con sus grupos y rotaciones), sin paquete de recursos. Las **texturas animadas** se animan como en Blockbench, a la velocidad que elijas.
+- **Imágenes:** súbelas desde tu ordenador (PNG, JPG, GIF o BMP) o usa un enlace web. Enteras, rellenando el marco o estiradas. Los **GIF y APNG animados** se mueven, a la velocidad que elijas.
+- **Vídeos MP4** (H.264, sin sonido) en bucle, con los límites de tamaño, duración y resolución que ponga el admin.
+- **Modelos:** cualquier objeto o bloque de Minecraft, criaturas, o tus proyectos de **Blockbench** (`.bbmodel`, cubos y mallas con sus grupos y rotaciones), sin paquete de recursos. Las **texturas animadas** y las **animaciones** se reproducen como en Blockbench, a la velocidad que elijas.
+- **Criaturas animadas:** quieta, caminando, corriendo, atacando, nadando, saltando, durmiendo, agachada o sentada, con velocidad, pausa y repeticiones (también con EMF y Fresh Animations).
 
 ### Cómo se ve
 
@@ -22,7 +24,7 @@ El servidor vuelve a comprobar cada clic. Bajo la cruz se ve lo que hace el cart
 
 ### Para el administrador
 
-Consigue el bloque **Cartel** en el inventario creativo (bloques funcionales u operador), colócalo y haz **clic derecho en creativo**: el editor se abre a un lado y el cartel cambia en vivo, con vista previa del Markdown. Agáchate y haz clic para probar su acción. En **Administración → Carteles** subes imágenes y modelos y borras los que ya no uses; cada jugador los descarga del servidor cuando ve un cartel que los usa. Solo los admins colocan y editan carteles.
+Consigue el bloque **Cartel** en el inventario creativo (bloques funcionales u operador), colócalo y haz **clic derecho en creativo**: el editor se abre a un lado y el cartel cambia en vivo, con vista previa del Markdown. Agáchate y haz clic para probar su acción. En **Administración → Carteles** subes imágenes, vídeos y modelos y borras los que ya no uses, y pones los límites de los vídeos; cada jugador los descarga del servidor cuando ve un cartel que los usa. Solo los admins colocan y editan carteles.
 
 ### Instalación
 
@@ -31,9 +33,9 @@ Consigue el bloque **Cartel** en el inventario creativo (bloques funcionales u o
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.38.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.39.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
-Los carteles se guardan con el mundo, y los archivos subidos en `<mundo>/mochos_carteles/media`.
+Los carteles se guardan con el mundo, y los archivos subidos en `<mundo>/mochos_carteles/media`. Ajustes del servidor: `config/mochos_carteles/ajustes.json`.
 
 ### Otros addons de Mochos Esenciales
 
