@@ -50,6 +50,8 @@
     "images/85-ayuda-criaturas.webp",
     "images/87-ayuda-insertar-receta.webp",
     "images/105-ayuda-enlaces-y-botones.webp",
+    "images/331-guia-de-mochos-indice.webp",
+    "images/332-guia-llave-de-terreno.webp",
     "images/115-texto-enriquecido-ayuda.webp",
     "images/119-texto-enriquecido-sin-mods.webp",
     "images/21-configuracion.webp",
@@ -89,6 +91,7 @@
     "images/108-paquetes-importar-resumen.webp",
     "images/110-paquetes-crear-revisar.webp",
     "images/289-paquetes-ids-que-faltan.webp",
+    "images/330-paquete-guia-del-servidor.webp",
     "images/111-paquetes-modelo-en-la-mesa.webp",
     "images/114-martillo-suelta-al-suelo.webp",
     "images/113-muestras-entregar.webp",
@@ -115,6 +118,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.40.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.40.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-06",
+      "changelog": "- **Páginas de ayuda en los paquetes de contenido:** Administración → Paquetes de contenido instala, exporta y desinstala **categorías de la pestaña Ayuda** con sus páginas, subcategorías y las imágenes subidas que usan. Al desinstalar vuelve lo que había y se borran las imágenes que trajo y nadie más usa. Los jugadores conectados ven el índice nuevo al momento.\n- **Paquete «Guía del servidor»:** la **Guía de Mochos** en la Ayuda, con una página por tema del mod base (terrenos y llave de terreno, economía, viajes y portales, chat, mapa, brújula, dormir…) y una categoría por addon, con las recetas reales; y la NPC **Guía del servidor**, que resume cada tema y abre esas páginas.\n- Para addons: `EsAddons.playerWaypoints` (los waypoints que solo ve un jugador: los suyos y los de sus grupos) y `MarkdownPanel.openHelpPage` (abre la Ayuda en una página).\n- Addons actualizados: Mochos Mapa Web 0.9.0 y Mochos NPCs 0.11.0.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.39.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.39.0",

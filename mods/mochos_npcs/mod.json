@@ -32,6 +32,7 @@
     "images/184-npcs-elegir-accion.webp",
     "images/185-npcs-elegir-pestana.webp",
     "images/188-npcs-dialogo-capacidades.webp",
+    "images/333-npc-guia-del-servidor.webp",
     "images/264-npcs-dialogo-enriquecido.webp",
     "images/265-npcs-nombre-enriquecido.webp",
     "images/169-npcs-misiones-aleatorias.webp",
@@ -57,6 +58,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_npcs-0.11.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.11.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-06",
+      "changelog": "Necesita Mochos Esenciales 0.40.0 o posterior.\n\n- **Botón «Abrir página de ayuda»** en los diálogos: abre la pestaña Ayuda en la página que digas (por ejemplo `80-guia-de-mochos/01-indice`).\n- El NPC de ejemplo **Guía del servidor** se rehízo con todo lo que tiene el servidor ahora: llave de terreno, portales y RTP, salas de chat y mensajes directos, brújula, dormir y una página por cada addon. Si ya tenías la plantilla se conserva: para la nueva, borra `guia-del-servidor.json` de la carpeta de plantillas o instala el paquete «Guía del servidor».",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.40.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_npcs-0.10.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.10.1",
