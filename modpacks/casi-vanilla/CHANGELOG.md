@@ -1,3 +1,10 @@
+## 4.2.0
+
+- Actualizado **Mochos Esenciales** a 0.40.0: los paquetes de contenido traen **páginas de ayuda**, y el paquete «Guía del servidor» trae la **Guía de Mochos**, con una página por cada tema y cada addon.
+- Actualizado **Mochos Mapa Web** a 0.9.0: con la sesión iniciada ves **tus waypoints y los de tus grupos**; mejor chat en el móvil con el teclado abierto.
+- Actualizado **Mochos NPCs** a 0.11.0: los diálogos pueden **abrir una página de la Ayuda**, y la Guía del servidor está rehecha con todo lo nuevo.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.1.0
 
 - Actualizado **Mochos Esenciales** a 0.39.0: desde el juego puedes escribir mensajes directos a quien solo está en el mapa web.
