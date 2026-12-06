@@ -1,3 +1,13 @@
+## 4.1.0
+
+- Actualizado **Mochos Esenciales** a 0.39.0: desde el juego puedes escribir mensajes directos a quien solo está en el mapa web.
+- Actualizado **Mochos Carteles** a 0.4.0: carteles con **GIF y APNG animados**, **vídeos MP4**, **criaturas animadas** (caminando, durmiendo, sentadas…) y animaciones de Blockbench.
+- Actualizado **Mochos Anuncios** a 0.7.0: los anuncios pueden llevar **encuestas**, también en los tablones del mundo.
+- Actualizado **Mochos Mapa Web** a 0.8.0: mensajes sin leer en cada chat, sonidos y la web se puede **instalar como app**.
+- Actualizados **Mochos Tareas** a 0.3.1, **Mochos Tiempo** a 0.2.1 y **Mochos Trabajos** a 0.7.1.
+- La tecla **H** activa ahora el **ragdoll** de Sable; Accessories se abre desde el inventario.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.0.0
 
 - **Capas:** con **Mochos Cédula** 1.1.0 llevas la capa de tu cuenta de Mochos (también en el élitro) y la eliges en el selector, junto a las skins. Las capas se suben en la sección Apariencia del launcher o en mochos.xyz.

@@ -1,5 +1,5 @@
 {
-  "version": "4.0.0",
+  "version": "4.1.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -245,7 +245,7 @@
       "name": "mochos_acciones-0.4.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_anuncios-0.6.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_anuncios-0.7.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_apariencia-0.6.0-MC1.21.1-neoforge21.1.265"
@@ -254,19 +254,19 @@
       "name": "mochos_botines-0.1.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_carteles-0.3.1-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_carteles-0.4.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_constructor-0.1.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_esenciales-0.38.1-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_esenciales-0.39.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_forja-0.7.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_mapaweb-0.7.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_mapaweb-0.8.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_misiones-0.8.1-MC1.21.1-neoforge21.1.265"
@@ -290,13 +290,13 @@
       "name": "mochos_tablist-0.3.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_tareas-0.3.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_tareas-0.3.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_tiempo-0.2.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_tiempo-0.2.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_trabajos-0.7.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_trabajos-0.7.1-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248"
