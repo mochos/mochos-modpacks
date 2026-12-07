@@ -1,3 +1,12 @@
+## 4.3.0
+
+- Añadido **MineVegas Casino**: blackjack, ruleta, tragaperras y más, apostando con objetos del juego, con decoración de casino.
+- Actualizado **Mochos Esenciales** a 0.41.0: las opciones con varios valores se eligen en una **lista desplegable** y los números se pueden **escribir** con un clic.
+- Actualizado **Mochos Constructor** a 0.2.0: **esquinas en el aire** con Ctrl, sin necesitar un bloque.
+- Actualizados **Mochos NPCs** a 0.12.0 y **Mochos Acciones Rápidas** a 0.4.1.
+- Actualizado **Jacaranda** a 1.0.9.
+- Ahora son 103 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.2.0
 
 - Actualizado **Mochos Esenciales** a 0.40.0: los paquetes de contenido traen **páginas de ayuda**, y el paquete «Guía del servidor» trae la **Guía de Mochos**, con una página por cada tema y cada addon.
