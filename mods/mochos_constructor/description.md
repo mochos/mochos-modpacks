@@ -2,7 +2,7 @@
 
 ### Seleccionar
 
-- **Selector:** clic izquierdo y derecho marcan las esquinas; **Ctrl + rueda** agranda o encoge la cara hacia la que miras (de 5 en 5 con Mayús). Clic derecho al aire abre las herramientas.
+- **Selector:** clic izquierdo y derecho marcan las esquinas; **Ctrl + rueda** agranda o encoge la cara hacia la que miras (de 5 en 5 con Mayús). Clic derecho al aire abre las herramientas. **Esquinas en el aire:** con **Ctrl** pulsado se ve un cubo a lo largo de la mira y **Ctrl + clic** pone ahí la esquina, aunque no haya bloque; **Ctrl + Alt + rueda** cambia la distancia (de 1 a 64 bloques).
 - **La selección se ve en el mundo:** contorno, caras suaves y esquinas en color, también a través de los bloques, con su tamaño y número de bloques encima de la barra rápida.
 - Va a la par con WorldEdit: `//wand`, `//pos1` o `//expand` se ven aquí, y lo que copias sirve para `//paste`.
 
@@ -11,7 +11,7 @@
 Clic derecho al aire con el Selector abre un panel a un lado, sin tapar el mundo:
 
 - **Copiar, cortar, mover y apilar:** mover, apilar, vaciar, cortar y las formas dibujan en el mundo lo que van a cambiar antes de aplicarlo.
-- **Rellenar, reemplazar, paredes, contorno y vaciar** con **paletas de bloques** y porcentajes (de la lista, de la mano o el bloque que miras).
+- **Rellenar, reemplazar, paredes, contorno y vaciar** con **paletas de bloques** y porcentajes (el peso de cada bloque se escribe con un clic) (de la lista, de la mano o el bloque que miras).
 - **Formas:** cubo, esfera, cúpula, cilindro, cono y pirámide, macizas o huecas, donde miras, donde estás o en la selección.
 - **Lista de materiales:** cuántos bloques de cada tipo hacen falta, en pilas y cajas de shulker.
 - **Deshacer y rehacer** con historial (Ctrl + Z / Ctrl + Y o desde la pestaña), hasta la edición que elijas.
@@ -37,7 +37,7 @@ Los operadores siempre pueden usarlo. En **Administración → Constructor** das
 | Servidor | **Obligatorio**, con **WorldEdit 7.3** |
 | Cliente | **Obligatorio** (WorldEdit solo hace falta para jugar en un mundo propio) |
 
-Requiere **Mochos Esenciales 0.23.0 o posterior** y **WorldEdit 7.3**: al instalar el addon desde el launcher también se instalan, si no los tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.41.0 o posterior** y **WorldEdit 7.3**: al instalar el addon desde el launcher también se instalan, si no los tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 - Esquemas: la carpeta de WorldEdit (`config/worldedit/schematics`).
 - Ajustes: `config/mochos_constructor/ajustes.json`.

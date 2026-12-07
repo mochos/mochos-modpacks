@@ -37,7 +37,7 @@ Con Ember's Text API o Inline y el texto enriquecido de Mochos Esenciales encend
 
 ### Misiones aleatorias
 
-Un NPC con **misiones aleatorias** ofrece a cada jugador un tablero que se renueva cada 30 minutos, con misiones de rareza **gris, verde, azul, morada o dorada** y **tiempo límite**: matar jugadores o **cazar a uno conectado** (se le avisa), matar criaturas, entregar objetos, ordeñar una champivaca, hacer crecer azaleas, ir a unas coordenadas, encontrar una estructura, fabricar, picar, pescar o criar. Las recompensas son monedas, experiencia y objetos: los que el admin pone en cada rareza (también de otros mods) o, si la deja vacía, objetos aleatorios. Las misiones aceptadas se pueden **seguir** en el panel de misiones de la pantalla, con su progreso y el tiempo que queda. Todo se edita desde el juego en **Administración → NPCs → Editar misiones aleatorias**: por tipo, activarlo, su probabilidad, cantidades, tiempo y lo que puede pedir (ids de cualquier mod, con buscador); por rareza, su probabilidad, escala, tiempo extra, ceitiles, experiencia y recompensas por defecto. Cada tipo, rareza o todo junto se puede **restablecer de fábrica**.
+Un NPC con **misiones aleatorias** ofrece a cada jugador un tablero que se renueva cada 30 minutos, con misiones de rareza **gris, verde, azul, morada o dorada** y **tiempo límite**: matar jugadores o **cazar a uno conectado** (se le avisa), matar criaturas, entregar objetos, ordeñar una champivaca, hacer crecer azaleas, ir a unas coordenadas, encontrar una estructura, fabricar, picar, pescar o criar. Las recompensas son monedas, experiencia y objetos: los que el admin pone en cada rareza (también de otros mods) o, si la deja vacía, objetos aleatorios. Las misiones aceptadas se pueden **seguir** en el panel de misiones de la pantalla, con su progreso y el tiempo que queda. Todo se edita desde el juego en **Administración → NPCs → Editar misiones aleatorias**: por tipo, activarlo, su probabilidad, cantidades, tiempo y lo que puede pedir (ids de cualquier mod, con buscador); por rareza, su probabilidad, escala, tiempo extra, ceitiles, experiencia y recompensas por defecto. Los números se escriben con un clic. Cada tipo, rareza o todo junto se puede **restablecer de fábrica**. Se guarda en `config/mochos_npcs/npcs-misiones.json`.
 
 ### Árboles de misiones
 
@@ -64,7 +64,7 @@ En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.40.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.41.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 ### Otros addons de Mochos Esenciales
 

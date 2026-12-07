@@ -9,7 +9,9 @@
   "gallery": [
     "images/234-constructor-vista-previa.webp",
     "images/232-constructor-seleccion.webp",
+    "images/333-constructor-esquinas-aire.webp",
     "images/233-constructor-herramientas-apilar.webp",
+    "images/334-constructor-paleta-pesos.webp",
     "images/235-constructor-colocar-esquema.webp",
     "images/236-constructor-esquemas.webp",
     "images/238-constructor-formas.webp",
@@ -24,6 +26,18 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_constructor-0.2.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.2.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-07",
+      "changelog": "Necesita Mochos Esenciales 0.41.0 o posterior y WorldEdit 7.3 en el servidor.\n\n- **Esquinas en el aire:** con el Selector en la mano y **Ctrl** pulsado se ve un cubo a lo largo de la mira; **Ctrl + clic izquierdo** pone ahí la esquina 1 y **Ctrl + clic derecho** la esquina 2, aunque no haya ningún bloque. **Ctrl + Alt + rueda** lo acerca o aleja (de 1 a 64 bloques; de 5 en 5 con Mayús). La barra de ayuda del Selector lo explica.\n- Los **pesos de las paletas** y todos los números con − y + del addon (límites de Administración, formas, pincel, copias…) se escriben con un clic en el número.\n- Los ajustes y la lista de esquemas se buscan en la carpeta `config` de NeoForge (la misma de siempre).",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.41.0", "name": "Mochos Esenciales" },
+        { "source": "modrinth", "project": "worldedit", "version": "WTAFvuRx", "name": "WorldEdit 7.3.8" }
+      ]
+    },
     {
       "file": "builds/mochos_constructor-0.1.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.1.0",

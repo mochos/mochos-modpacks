@@ -43,6 +43,7 @@
     "images/171-npcs-recompensas-por-rareza.webp",
     "images/172-npcs-tipo-aldeano.webp",
     "images/95-npcs-admin-editar-misiones-aleatorias.webp",
+    "images/335-npcs-misiones-aleatorias-numeros.webp",
     "images/96-npcs-editor-epicidad.webp",
     "images/97-npcs-editor-objetivos.webp",
     "images/186-npcs-arboles.webp",
@@ -58,6 +59,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_npcs-0.12.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.12.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-07",
+      "changelog": "Necesita Mochos Esenciales 0.41.0 o posterior.\n\n- En el editor de misiones aleatorias, los números y la cantidad de cada recompensa se escriben en el sitio con un clic (antes abrían una ventana aparte).\n- **Carpetas:** todo lo del addon pasa a `config/mochos_npcs/`: `config/mochos/npcs-misiones.json` → `config/mochos_npcs/npcs-misiones.json`, `config/mochos/exportes/npcs/` → `config/mochos_npcs/exportes/`, y lo del cliente (`config/mochos_npcs-client.json`, `<juego>/mochos_npcs/cache/` y `exportes/`) a `config/mochos_npcs/cliente/`. Se mueve solo la primera vez; **para volver a una versión anterior**, muévelo a mano a su sitio viejo.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.41.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_npcs-0.11.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.11.0",

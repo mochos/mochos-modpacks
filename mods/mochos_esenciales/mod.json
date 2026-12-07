@@ -34,6 +34,7 @@
     "images/68-portal-viaje-contorno.webp",
     "images/69-portal-viaje-abierto.webp",
     "images/73-portal-destino.webp",
+    "images/334-controles-desplegable-portal.webp",
     "images/79-portales-sincronizados.webp",
     "images/75-portal-shaders-viaje.webp",
     "images/44-viajes-lugares-compartidos.webp",
@@ -55,6 +56,7 @@
     "images/115-texto-enriquecido-ayuda.webp",
     "images/119-texto-enriquecido-sin-mods.webp",
     "images/21-configuracion.webp",
+    "images/335-controles-numero-escrito.webp",
     "images/106-configuracion-ocultar-pestanas.webp",
     "images/23-admin-precios-y-esperas-de-viajes.webp",
     "images/80-admin-comandos.webp",
@@ -118,6 +120,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.41.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.41.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-07",
+      "changelog": "- **Desplegables:** los botones que pasaban a la siguiente opción con cada clic abren ahora una lista para elegir directamente (también con la rueda, las flechas y Enter; Esc o un clic fuera la cierran). Están en Configuración (quién puede pedirte viajes, escribirte e invitarte, sonidos del chat…), en Administración (forma de los portales, color de las salas, dificultad) y en el editor de portales. Con solo dos opciones el botón sigue cambiando con un clic.\n- **Números que se escriben:** en los valores con − y +, un clic en el número lo convierte en una caja de texto que solo acepta cifras, muestra el rango debajo y, si te pasas, lo deja en el límite. Enter o un clic fuera guarda; Esc deja el valor como estaba. Está en Configuración, en el editor de portales, en Ayuda → Insertar y en los ajustes de los addons, sin que tengan que actualizarse.\n- Para addons: `Ui.choice`, `Ui.dropdown`, `Ui.numberField`, `Ui.numberBox`, `Ui.stepper`, `Form.choice` y `Form.decimal`. Todo es nuevo; los addons sin actualizar funcionan como antes.\n- Addons actualizados: Mochos Constructor 0.2.0, Mochos NPCs 0.12.0 y Mochos Acciones Rápidas 0.4.1.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "NdN1l4hm", "name": "Diorama 0.11.0" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.40.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.40.0",
