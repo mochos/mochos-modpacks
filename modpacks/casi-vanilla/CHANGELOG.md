@@ -1,3 +1,12 @@
+## 4.4.0
+
+- Actualizado **Mochos Esenciales** a 0.42.0: la nueva **caja de ceitiles** (vale 1000), pilas y bolsas que se colocan en el suelo, y monedas que se **juntan y separan** en la mesa de trabajo.
+- Actualizado **Diorama** a 0.13.0: los waypoints que comparten los demás salen en la carpeta «Waystones».
+- Actualizados **Mochos Forja** a 0.8.0 y **Mochos Misiones** a 0.9.0: listas desplegables y números que se escriben con un clic.
+- Quitados **Sable** y **Sable: Ragdolls**. La tecla **H** vuelve a abrir Accessories.
+- Actualizados **Sodium** a 0.8.15, **Sodium Extra** a 0.9.7, **Sound Physics Remastered** a 1.5.5 y **MineVegas Casino** a 1.1.4.
+- Ahora son 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.3.0
 
 - Añadido **MineVegas Casino**: blackjack, ruleta, tragaperras y más, apostando con objetos del juego, con decoración de casino.
