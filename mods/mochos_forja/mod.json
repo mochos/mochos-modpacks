@@ -44,6 +44,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_forja-0.8.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.8.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-08",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior.\n\n- **Desplegables** en lugar de botones que ciclan: rareza y brillo, generación del libro escrito, operación y ranura de los atributos, tipo de receta, uso, tipo de herramienta, material, ranura de la prenda, colisión y aspecto del disco de los modelos, y qué acepta cada ranura de Curios y su icono. Con dos opciones siguen cambiando con un clic.\n- **Números que se escriben en el sitio:** la cantidad de cada atributo (ahora se ve en el botón) y la experiencia de las recetas de horno se escriben con un clic, sin abrir una ventana aparte; también los demás números con − y +.\n- **Carpetas:** la caché de modelos del cliente pasa de `<juego>/mochos_forja/cache/` a `config/mochos_forja/cliente/cache/`. Se mueve sola; para volver a una versión anterior no hace falta mover nada (se vuelve a descargar).",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_forja-0.7.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.7.1",
       "minecraft": ["1.21.1"],

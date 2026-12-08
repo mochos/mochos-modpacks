@@ -43,8 +43,11 @@
     "images/58-tienda-precios-compra-venta.webp",
     "images/52-tienda-de-ejemplo.webp",
     "images/12-economia-banco.webp",
+    "images/338-banco-conversor-caja.webp",
     "images/27-economia-historial-de-ventas.webp",
     "images/16-monedas-ceitil.webp",
+    "images/336-ceitiles-colocados.webp",
+    "images/337-ceitiles-juntar-en-la-mesa.webp",
     "images/18-ayuda-reglas-tabla.webp",
     "images/20-ayuda-editor-markdown.webp",
     "images/83-ayuda-categorias-recetas.webp",
@@ -90,6 +93,8 @@
     "images/107-terrenos-claim-del-servidor.webp",
     "images/128-terrenos-reglas-de-zona.webp",
     "images/109-paquetes-de-contenido.webp",
+    "images/339-paquetes-repositorio.webp",
+    "images/340-paquetes-actualizar-desde-repositorio.webp",
     "images/108-paquetes-importar-resumen.webp",
     "images/110-paquetes-crear-revisar.webp",
     "images/289-paquetes-ids-que-faltan.webp",
@@ -103,6 +108,7 @@
     "images/39-mapa-jugador-lejano.webp",
     "images/40-waypoint-compartir-grupo.webp",
     "images/41-mapa-waypoint-compartido.webp",
+    "images/341-diorama-0-13-waypoints.webp",
     "images/38-configuracion-mapa.webp",
     "images/61-diorama-dibujo-sin-pestanas.webp",
     "images/43-brujula-grupo.webp",
@@ -120,6 +126,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.42.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.42.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-08",
+      "changelog": "- **Caja de ceitiles:** una moneda nueva que vale 10 bolsas (1000 ceitiles). Es un bloque de madera que se coloca como cualquier otro; al romperla sin toque de seda suelta el dinero exacto en monedas surtidas, y con toque de seda, la caja entera.\n- **Pilas y bolsas en el suelo:** agachado, la pila y la bolsa de ceitiles se colocan sobre cualquier superficie. Al romper una pila sale la pila o 10 ceitiles; una bolsa suelta a veces la bolsa entera y si no su valor en pilas y ceitiles.\n- **Juntar y separar en la mesa de trabajo:** 10 o más monedas iguales se juntan en una de la siguiente (ceitiles → pila → bolsa → caja) y lo que sobra se queda en la mesa; una casilla con 1 a 9 monedas se separa en 10 de la anterior. También en el crafter. Sustituyen a las recetas `ceitiles_from_pila` y `pilas_from_bolsa`.\n- **El conversor del banco** agrupa bolsas en cajas y separa cajas en bolsas.\n- **Repositorio de Mochos en los paquetes de contenido:** Administración → Paquetes de contenido muestra los paquetes publicados en mochos.xyz con su estado (**Instalar**, **Actualizar**, **Reinstalar**) y un botón **Ver en la web**. Al instalar o actualizar se abre el resumen de siempre. La dirección se cambia con `packRepository` en `config/mochos_esenciales-server.toml` (vacío lo apaga).\n- **Diorama 0.13.0:** compatible (mapa, minimapa, terrenos, niebla de guerra, waypoints compartidos y jugadores lejanos); los waypoints compartidos de otros jugadores salen en la carpeta «Waystones» de Diorama. El launcher instala ahora Diorama 0.13.0.\n- Addons actualizados: Mochos Forja 0.8.0 y Mochos Misiones 0.9.0.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "z0hfNJpM", "name": "Diorama 0.13.0" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.41.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.41.0",

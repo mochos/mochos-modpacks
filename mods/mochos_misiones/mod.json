@@ -41,6 +41,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_misiones-0.9.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.9.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-08",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior.\n\n- **Números que se escriben** en el editor: la posición en el árbol, la cantidad de cada objetivo y recompensa y la distancia de los bloqueos por distancia se escriben con un clic, sin abrir una ventana aparte.\n- **Carpetas:** `config/mochos_misiones-client.properties` pasa a `config/mochos_misiones/cliente/ajustes.properties` y los árboles exportados, de `config/mochos/exportes/arboles-misiones/` a `config/mochos_misiones/exportes/`. Se mueven solos la primera vez y `config/mochos/` se borra si queda vacía; **para volver a una versión anterior**, muévelos a mano a su sitio viejo.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_misiones-0.8.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.8.1",
       "minecraft": ["1.21.1"],

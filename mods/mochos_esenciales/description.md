@@ -4,7 +4,7 @@ Abre el inventario y aparece una columna de pestañas a la izquierda. Todas las 
 
 ### Requisitos
 
-- **[Diorama](https://modrinth.com/mod/diorama-map)** 0.6.0 o posterior (cliente, opcional), para la pestaña **Mapa**. El launcher de Mochos instala Diorama 0.11.0 junto con el mod.
+- **[Diorama](https://modrinth.com/mod/diorama-map)** 0.6.0 o posterior (cliente, opcional), para la pestaña **Mapa**. El launcher de Mochos instala Diorama 0.13.0 junto con el mod.
 
 > **No uses Diorama Addons: Claims ni Client Map con este mod:** los terrenos y el mapa ya vienen incluidos. Si los tenías, quítalos; tus terrenos y su configuración se conservan, y los grupos de mapa pasan a ser grupos de amigos.
 
@@ -22,7 +22,7 @@ Abre el inventario y aparece una columna de pestañas a la izquierda. Todas las 
 
 ### Paquetes de contenido
 
-Instala de una vez aventuras, herramientas y mecánicas hechas con los mods de Mochos: un solo `.zip` con objetos, modelos y recetas de Mochos Forja, scripts, NPC, árboles de misiones, trabajos, **páginas de ayuda** y datapacks, desde **Administración → Paquetes de contenido**. Antes de instalar ves qué trae, qué reemplaza de lo tuyo (y puedes conservarlo) y si falta algún mod; los NPC aparecen delante de ti y los objetos muestran su modelo desde la mesa de crafteo. Desinstalar devuelve lo que había. ¿Hiciste algo genial? **Crea tu propio paquete**: eliges qué compartir, el mod añade lo que eso necesita y genera un `LEEME.txt` con los mods y las instrucciones. Los paquetes pueden ser **para otros mods** (trabajos de The Aether, por ejemplo): ese mod se añade solo a los requisitos y, si falta en un servidor, el resumen avisa de lo que no hará nada hasta instalarlo.
+Instala de una vez aventuras, herramientas y mecánicas hechas con los mods de Mochos: un solo `.zip` con objetos, modelos y recetas de Mochos Forja, scripts, NPC, árboles de misiones, trabajos, **páginas de ayuda** y datapacks, desde **Administración → Paquetes de contenido**. Antes de instalar ves qué trae, qué reemplaza de lo tuyo (y puedes conservarlo) y si falta algún mod; los NPC aparecen delante de ti y los objetos muestran su modelo desde la mesa de crafteo. Desinstalar devuelve lo que había. El **Repositorio de Mochos** lista los paquetes publicados en mochos.xyz para instalarlos o **actualizarlos** con un clic, y un botón abre su página en la web. ¿Hiciste algo genial? **Crea tu propio paquete**: eliges qué compartir, el mod añade lo que eso necesita y genera un `LEEME.txt` con los mods y las instrucciones. Los paquetes pueden ser **para otros mods** (trabajos de The Aether, por ejemplo): ese mod se añade solo a los requisitos y, si falta en un servidor, el resumen avisa de lo que no hará nada hasta instalarlo.
 
 ### Texto enriquecido (opcional)
 
@@ -49,8 +49,9 @@ Sustituye al chat de vanilla (**T**) y ocupa solo la esquina inferior izquierda.
 | Ceitil | 1 |
 | Pila de ceitiles | 10 |
 | Bolsa de ceitiles | 100 |
+| Caja de ceitiles | 1000 |
 
-El efectivo son objetos; el banco guarda tu saldo. Al retirar recibes las mínimas monedas y al pagar te dan el cambio. En la mesa de trabajo una pila se deshace en 10 ceitiles y una bolsa en 10 pilas (el conversor del banco agrupa y separa las que quieras). El nombre de la moneda se puede cambiar.
+El efectivo son objetos; el banco guarda tu saldo. Al retirar recibes las mínimas monedas y al pagar te dan el cambio. En la mesa de trabajo (y en el crafter), 10 o más monedas iguales se **juntan** en una de la siguiente y una casilla con 1 a 9 monedas se **separa** en 10 de la anterior; el conversor del banco agrupa y separa las que quieras. Agachado, las pilas y las bolsas se **colocan en el suelo**, y la caja es un bloque de madera: rotas sin toque de seda, sueltan su valor en monedas surtidas. El nombre de la moneda se puede cambiar.
 
 ### Textos con formato
 
@@ -92,7 +93,7 @@ Idiomas: **español** e **inglés**.
 
 ### Addons
 
-Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.41.0 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
+Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.42.0 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
 
 - **Mochos Tablist:** editor de la lista de jugadores (Tab) en Administración → Tablist, con vista previa en vivo: fondo, borde, imagen, cabecera y pie con variables, cómo se ve cada jugador (con su prefijo y sufijo) y un **nametag** diseñable sobre la cabeza.
 - **Mochos Permisos:** permisos y grupos al estilo LuckPerms con un editor en el juego: nodos de cualquier mod, comandos por grupo y prefijos y sufijos con **chips** diseñados en el chat, la lista de jugadores y el nametag.
@@ -115,7 +116,7 @@ Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan M
 
 ### Combina muy bien con
 
-- **[Diorama](https://modrinth.com/mod/diorama-map)** (opcional, cliente): la pestaña **Mapa** abre el mapa de Diorama con las pestañas encima, y el mapa muestra los terrenos, el mapa explorado compartido, los waypoints compartidos (públicos o por grupo) y los jugadores de tus grupos aunque estén lejos. Compatible con Diorama 0.6.0, 0.6.1, 0.7.0, 0.8.0, 0.8.1, 0.9.0, 0.10.0, 0.10.1, 0.10.2 y 0.11.0. Con Diorama 0.9.0 en un servidor dedicado se usa su propio mapa explorado compartido, y el de Esenciales se pausa (se puede volver a activar en Administración → Módulos).
+- **[Diorama](https://modrinth.com/mod/diorama-map)** (opcional, cliente): la pestaña **Mapa** abre el mapa de Diorama con las pestañas encima, y el mapa muestra los terrenos, el mapa explorado compartido, los waypoints compartidos (públicos o por grupo) y los jugadores de tus grupos aunque estén lejos. Compatible con Diorama 0.6.0, 0.6.1, 0.7.0, 0.8.0, 0.8.1, 0.9.0, 0.10.0, 0.10.1, 0.10.2, 0.11.0 y 0.13.0 (con 0.13.0, los waypoints que comparten los demás salen en la carpeta «Waystones» de Diorama). Con Diorama 0.9.0 en un servidor dedicado se usa su propio mapa explorado compartido, y el de Esenciales se pausa (se puede volver a activar en Administración → Módulos).
 - **Diorama Addons: Web Map** (servidor): tus terrenos y el chat público en un mapa web en vivo.
 - **[LuckPerms](https://luckperms.net/)** (opcional, servidor): decide quién administra (`mochos_esenciales.admin`) y los prefijos y sufijos (meta prefix/suffix), que pueden usar los chips de Mochos Permisos.
 - **[Ember's Text API](https://www.curseforge.com/minecraft/mc-mods/embers-text-api)** (opcional, servidor y clientes) e **[Inline](https://www.curseforge.com/minecraft/mc-mods/inline)** (opcional, clientes, necesita Cloth Config): efectos animados y gráficos dentro del texto en la ayuda, los anuncios, el chat y las misiones.
