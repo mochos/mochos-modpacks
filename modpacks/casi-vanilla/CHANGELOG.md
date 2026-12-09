@@ -1,3 +1,9 @@
+## 4.6.0
+
+- Actualizado **Mochos Forja** a 0.10.0: **cuadros sin marco** y **que dan luz**, y los jugadores pueden crear **sus propios cuadros** en la pestaña Mis cuadros si el servidor lo permite. Los objetos colocados pueden sonar a cristal, piedra o metal, y los vasos dejan ver el líquido.
+- Actualizados **Distant Horizons** a 3.4.1 y **YUNG's Better Caves** a 3.1.7.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.5.0
 
 - Actualizado **Mochos Forja** a 0.9.0: **texturas luminosas** que se ven encendidas de noche y brillan con shaders, y objetos colocados que **dan luz**.
