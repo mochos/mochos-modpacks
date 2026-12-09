@@ -20,8 +20,13 @@
     "images/198-forja-modelos-ajustes.webp",
     "images/199-forja-vestuario.webp",
     "images/200-forja-objetos.webp",
+    "images/342-forja-bebidas-cristal.webp",
     "images/136-forja-discos.webp",
     "images/135-forja-cuadros.webp",
+    "images/338-forja-cuadros-sin-marco-luz.webp",
+    "images/339-forja-mis-cuadros.webp",
+    "images/340-forja-nuevo-cuadro.webp",
+    "images/341-forja-cuadros-jugadores-admin.webp",
     "images/227-forja-modelos-corregidos.webp",
     "images/93-forja-biblioteca.webp",
     "images/211-forja-recetas.webp",
@@ -43,6 +48,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.10.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.10.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-09",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior.\n\n- **Cuadros sin marco:** solo se ve la imagen, pegada a la pared; lo transparente deja ver la pared y lo semitransparente se mezcla con ella, también en GIF y PNG animados.\n- **Cuadros que dan luz** (0-15): colgados iluminan su alrededor y su imagen se ve con brillo completo de noche.\n- **Cuadros de jugadores:** con la opción del admin, los jugadores crean sus propios cuadros en la pestaña nueva **«Mis cuadros»**: suben una imagen de su PC (PNG, JPG, GIF o PNG animado), le ponen nombre, tamaño, luz y si va sin marco, y reciben su ítem. En Administración → Forja: límites (cuadros por jugador, tamaño, resolución, animados y luz máxima), **precio** en ceitiles y **aprobación** con lista de pendientes y motivo al rechazar (se devuelve el precio). Todo se comprueba también en el servidor y nunca salen al colgar cuadros vanilla.\n- **Sonido de los objetos colocados:** cristal, piedra, metal, maceta, lana, farol, amatista, bambú o slime en lugar de madera, al colocarlo, pisarlo y romperlo. Va en el ítem, así que los paquetes de contenido lo llevan.\n- **Cristal que deja ver lo de dentro:** las texturas que se ven por las dos caras con píxeles semitransparentes se dibujan como cristal, así que el líquido de un vaso o una copa se ve a través, también colocados en el mundo.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.9.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.9.0",

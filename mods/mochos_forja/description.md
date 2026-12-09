@@ -25,14 +25,15 @@ Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el jueg
 - **Item:** cualquier item con tu modelo, en la mano, en el inventario, en el suelo y en marcos.
 - **Arma o herramienta:** elige el **tipo** (espada, hacha, pico, pala o azada) y el **material** (de madera a netherita). Se sostiene en diagonal como las del juego y el item pasa a ser esa herramienta (daño, velocidad, durabilidad y lo que mina) sin perder sus cambios. Ideal para armas hechas con un PNG plano.
 - **Prenda:** sombreros, camisetas, pantalones o botas para la cabeza, el torso, las piernas o los pies. En la **ranura de armadura** (se dibuja en lugar de la armadura y protege lo que le pongas en Atributos) o **cosmética**, encima de la armadura, en el **Vestuario** (pestaña para todos los jugadores o `/vestuario`) o en las ranuras de **Curios**. Los grupos `cabeza`, `cuerpo`, `brazo_derecho`… (o `head`, `body`, `right_arm`…) siguen esa parte del cuerpo al andar: una camiseta mueve las mangas con los brazos.
-- **Objeto colocable:** decoración, peluches o estatuas que se colocan mirando al jugador y al romperlos devuelven el mismo item. Colisión a elegir: ninguna, la forma del modelo o bloque completo. Respeta los terrenos y protecciones.
+- **Objeto colocable:** decoración, peluches o estatuas que se colocan mirando al jugador y al romperlos devuelven el mismo item. Colisión a elegir: ninguna, la forma del modelo o bloque completo, y **sonido** a elegir (madera, cristal, piedra, metal, lana, farol…). Respeta los terrenos y protecciones. Las texturas semitransparentes por las dos caras se ven como **cristal**: el líquido de un vaso se ve a través.
 
 Cada modelo puede tener además un **icono de inventario**: una imagen PNG plana, como las armaduras, que se ve en los inventarios mientras el modelo se sigue viendo en la mano, el cuerpo y el mundo. El icono es parte del modelo: se cambia o se quita desde su engranaje y se borra con él.
 
 ### Discos de música y cuadros
 
 - **Discos:** sube una canción en OGG, MP3, WAV, MIDI, AIFF o AU (hasta 15 minutos) y conviértela en un disco. Suena en cualquier tocadiscos como un disco vanilla, se oye hasta 64 bloques y quien llega más tarde la oye desde donde va. Su aspecto es el de un disco vanilla a elegir o una imagen PNG propia.
-- **Cuadros:** sube una imagen PNG, JPG, GIF animado o PNG animado y elige su tamaño en bloques. Puede **salir al colgar cuadros normales**, con la probabilidad que elijas, o colgarse solo con su propio ítem.
+- **Cuadros:** sube una imagen PNG, JPG, GIF animado o PNG animado y elige su tamaño en bloques. Puede **salir al colgar cuadros normales**, con la probabilidad que elijas, o colgarse solo con su propio ítem. Puede ir **sin marco** (solo la imagen pegada a la pared, con sus transparencias) y **dar luz** (0-15).
+- **Cuadros de jugadores:** si el admin lo activa, los jugadores crean sus propios cuadros en la pestaña **Mis cuadros** subiendo una imagen de su PC, con nombre, tamaño, luz y sin marco. El admin pone los límites, un **precio** en ceitiles y, si quiere, **aprobación** previa (rechazar devuelve el precio). Nunca salen al colgar cuadros vanilla.
 
 Cada jugador descarga las canciones y las imágenes del servidor, sin paquetes de recursos.
 
@@ -74,7 +75,7 @@ Los objetos guardados se guardan, cargan y comparten como JSON desde **Administr
 
 Requiere **Mochos Esenciales 0.42.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Curios** para llevar las prendas cosméticas en sus ranuras y crear ranuras propias.
 
-Solo los administradores (op con el modo admin) pueden usar la Forja; el Vestuario es para todos los jugadores.
+Solo los administradores (op con el modo admin) pueden usar la Forja; el Vestuario y Mis cuadros son para todos los jugadores. Los cuadros de jugadores se guardan en `config/mochos_forja/cuadros-jugadores.json`.
 
 ### Otros addons de Mochos Esenciales
 
