@@ -7,7 +7,7 @@
 - **Pociones:** poción base, color del líquido y efectos con nivel, duración y partículas. Convierte cualquier item en poción, poción arrojadiza, persistente o flecha con efecto.
 - **Atributos:** daño, armadura, velocidad, vida, alcance…, con su operación y la ranura en la que funcionan.
 - **Aspecto:** tinte de armaduras de cuero, adornos de armadura (patrón y material), cabezas de jugador y modelos o imágenes propias.
-- **Luz:** cualquier item puede iluminar de verdad su alrededor mientras se lleva en la mano o está en el suelo (también bajo el agua), con un brillo y partículas del color que elijas.
+- **Luz:** cualquier item puede iluminar de verdad su alrededor mientras se lleva en la mano, está en el suelo (también bajo el agua) o, si es un objeto colocable, puesto en el mundo, con un brillo y partículas del color que elijas.
 - **Libros:** título, autor, generación y páginas con formato.
 - **Comida:** cualquier item puede volverse comestible.
 - **General:** cantidad, tipo de item, rareza, brillo de encantamiento, irrompible, resistente al fuego, tamaño de pila, durabilidad, custom model data y ocultar la descripción.
@@ -20,7 +20,7 @@
 
 ### Modelos de Blockbench: items, armas, prendas y objetos
 
-Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el juego lo dibuja directamente, **sin paquetes de recursos**, con cubos, mallas, grupos y **texturas animadas** (con la velocidad que elijas). Cada jugador lo descarga del servidor la primera vez y los cambios llegan a todos al momento. Cada modelo puede ser:
+Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el juego lo dibuja directamente, **sin paquetes de recursos**, con cubos, mallas, grupos, **texturas animadas** (con la velocidad que elijas) y **texturas luminosas** (modo «Emissive» de Blockbench), que se ven encendidas de noche y brillan con shaders. Cada jugador lo descarga del servidor la primera vez y los cambios llegan a todos al momento. Cada modelo puede ser:
 
 - **Item:** cualquier item con tu modelo, en la mano, en el inventario, en el suelo y en marcos.
 - **Arma o herramienta:** elige el **tipo** (espada, hacha, pico, pala o azada) y el **material** (de madera a netherita). Se sostiene en diagonal como las del juego y el item pasa a ser esa herramienta (daño, velocidad, durabilidad y lo que mina) sin perder sus cambios. Ideal para armas hechas con un PNG plano.

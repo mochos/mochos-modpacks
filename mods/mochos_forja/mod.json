@@ -44,6 +44,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_forja-0.9.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.9.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-09",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior.\n\n- **Texturas luminosas:** una textura de Blockbench con el modo de render **«Emissive»** se dibuja con brillo completo: se ve encendida de noche y en cuevas, y con shaders (Iris con Amethyst) brilla con su resplandor. Sirve para letreros, neones u ojos, también con texturas animadas. Para una capa luminosa encima de otra cara, ponla un poco por delante (por ejemplo, **inflate** 0,02). Los modelos de antes se ven igual.\n- **Los objetos colocados dan luz:** un objeto colocable con **luz** ilumina su alrededor también puesto en el mundo, con su nivel (hasta 15). Los que ya estaban colocados la toman al volver a colocarlos o cuando un comando cambia su item.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_forja-0.8.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.8.0",
       "minecraft": ["1.21.1"],
