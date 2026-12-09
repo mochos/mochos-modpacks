@@ -1,3 +1,9 @@
+## 4.5.0
+
+- Actualizado **Mochos Forja** a 0.9.0: **texturas luminosas** que se ven encendidas de noche y brillan con shaders, y objetos colocados que **dan luz**.
+- Actualizados **Entity Model Features** a 3.3.16, **Entity Texture Features** a 7.2.9, **Entity Culling** a 1.12.3 y **Jacaranda** a 1.1.0.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.4.0
 
 - Actualizado **Mochos Esenciales** a 0.42.0: la nueva **caja de ceitiles** (vale 1000), pilas y bolsas que se colocan en el suelo, y monedas que se **juntan y separan** en la mesa de trabajo.
