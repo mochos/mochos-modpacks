@@ -43,7 +43,7 @@ Los tipos de cofre viajan en los **paquetes de contenido** de Mochos Esenciales 
 | Servidor | **Obligatorio** (guarda los cofres y decide los premios) |
 | Cliente | **Obligatorio** (animaciones, modelos y editor) |
 
-Requiere **Mochos Esenciales 0.38.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.42.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 - Configuración: `config/mochos_botines/` (un archivo por tipo en `cofres/`, el kit en `bienvenida.json`, los modelos en `modelos/`).
 - Quién abrió cada cofre de un uso y los premios pendientes: `<mundo>/data/mochos_botines.dat`.

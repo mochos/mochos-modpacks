@@ -35,7 +35,7 @@ Con **LuckPerms** instalado se aparta: LuckPerms decide permisos y prefijos, y a
 | Servidor | **Obligatorio** (guarda los permisos y decide quién puede qué) |
 | Cliente | **Obligatorio** (editor y chips) |
 
-Requiere **Mochos Esenciales 0.38.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Combina muy bien con **Mochos Tablist**, que muestra los chips en la lista de jugadores y en el nametag.
+Requiere **Mochos Esenciales 0.42.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Combina muy bien con **Mochos Tablist**, que muestra los chips en la lista de jugadores y en el nametag.
 
 - Datos: `config/mochos_permisos/permisos.json` en el servidor (se edita desde Administración → Permisos).
 
