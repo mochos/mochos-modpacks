@@ -22,6 +22,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_ranking-0.4.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.4.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-09",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior.\n\n- **Desplegables:** en el editor de estilo de tablones y podios, el **periodo**, los **escalones** y el **borde** se eligen de una lista en lugar de ir pasando con cada clic. El tema y el lado siguen alternando con un clic.\n- **Números que se escriben:** un clic en el número (filas, escala, ancho, alto, posición, giro, inclinación, tamaño del texto, opacidad y brillo) lo convierte en una caja de texto, con el rango y dentro de los límites del servidor. Los botones − y + siguen igual.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_ranking-0.3.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.3.0",
       "minecraft": ["1.21.1"],
