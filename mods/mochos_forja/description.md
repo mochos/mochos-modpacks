@@ -1,4 +1,4 @@
-**Mochos Forja** es un addon de [Mochos Esenciales](https://mochos.xyz) para crear los items, las armas, las prendas, los objetos y las recetas de tu servidor sin comandos. Añade la pestaña **Forja** para administradores: pon un item en la ranura y debajo aparecen todas las opciones para personalizarlo, con una vista previa de cómo lo verán los jugadores. Arriba tiene las pestañas **Editor de items**, **Recetas**, **Curios** (si está instalado) y **Guardados**.
+**Mochos Forja** es un addon de [Mochos Esenciales](https://mochos.xyz) para crear los items, las armas, las prendas, los objetos y las recetas de tu servidor sin comandos. Añade la pestaña **Forja** para administradores: pon un objeto en la ranura y una **barra lateral** agrupa todas las opciones para personalizarlo (Básico, Aspecto, Efectos y Avanzado), con una vista previa de cómo lo verán los jugadores. Sin objeto, la Forja explica cómo empezar. Arriba tiene las pestañas **Objeto**, **Modelos**, **Recetas**, **Curios** (si está instalado) y **Guardados**, y un interruptor de **modo avanzado** para ver los datos NBT y los ids.
 
 ### Qué se puede personalizar
 
@@ -11,7 +11,7 @@
 - **Libros:** título, autor, generación y páginas con formato.
 - **Comida:** cualquier item puede volverse comestible.
 - **General:** cantidad, tipo de item, rareza, brillo de encantamiento, irrompible, resistente al fuego, tamaño de pila, durabilidad, custom model data y ocultar la descripción.
-- **Avanzado:** copia el item en SNBT o como comando `/give`, pega un item del portapapeles y edita su `custom_data`.
+- **Avanzado** (con el modo avanzado): copia el item en SNBT o como comando `/give`, pega un item del portapapeles y edita su `custom_data`.
 - **Editor NBT completo:** todos los componentes del item, los cambiados y los de su tipo: edítalos en SNBT, quítalos o vuelve al del tipo de item; añade cualquier componente por su id o edita el item completo en SNBT. Los errores dicen qué falla.
 
 ### Plantillas
@@ -20,7 +20,7 @@
 
 ### Modelos de Blockbench: items, armas, prendas y objetos
 
-Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el juego lo dibuja directamente, **sin paquetes de recursos**, con cubos, mallas, grupos, **texturas animadas** (con la velocidad que elijas) y **texturas luminosas** (modo «Emissive» de Blockbench), que se ven encendidas de noche y brillan con shaders. Cada jugador lo descarga del servidor la primera vez y los cambios llegan a todos al momento. Cada modelo puede ser:
+Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el juego lo dibuja directamente, **sin paquetes de recursos**, con cubos, mallas, grupos, **texturas animadas** (con la velocidad que elijas) y **texturas luminosas** (modo «Emissive» de Blockbench), que se ven encendidas de noche y brillan con shaders. Cada jugador lo descarga del servidor la primera vez y los cambios llegan a todos al momento. La pestaña **Modelos** explica cada tipo al subirlo y lista los modelos con filtros y buscador; desde un objeto, su página **Modelo** cambia el suyo con un clic. Cada modelo puede ser:
 
 - **Item:** cualquier item con tu modelo, en la mano, en el inventario, en el suelo y en marcos.
 - **Arma o herramienta:** elige el **tipo** (espada, hacha, pico, pala o azada) y el **material** (de madera a netherita). Se sostiene en diagonal como las del juego y el item pasa a ser esa herramienta (daño, velocidad, durabilidad y lo que mina) sin perder sus cambios. Ideal para armas hechas con un PNG plano.
@@ -43,7 +43,7 @@ Con Mochos Esenciales 0.29.0, los modelos, los objetos guardados, las recetas, l
 
 ### Recetas de todas las mesas
 
-En la pestaña **Recetas** están todas las recetas del juego, de datapacks y de otros mods, con filtros por mesa (crafteo, horno, alto horno, ahumador, fogata, cortapiedras, herrería y otras) y por estado, y un buscador.
+En la pestaña **Recetas** están todas las recetas del juego, de datapacks y de otros mods, con filtros por mesa (crafteo, horno, alto horno, ahumador, fogata, cortapiedras, herrería y otras) y por estado, y un buscador que filtra mientras escribes. Cada receta dice si es del juego, creada o cambiada en la Forja.
 
 - **Desactiva** cualquier receta con un interruptor: nadie podrá fabricarla y desaparece del libro de recetas al momento.
 - **Crea recetas** o **cambia las del juego** con casillas como las de cada mesa: pon un item del inventario (los de la Forja se piden con su nombre y modelo) o elígelo de la lista. Cantidad del resultado, experiencia y tiempo de cocción. Las recetas del juego cambiadas se pueden restaurar.
@@ -57,7 +57,7 @@ Con **Curios** instalado, la pestaña **Curios** crea y quita **tipos de ranura*
 
 ### Objetos guardados
 
-En la pestaña **Guardados** quedan los items que crees, para sacarlos o dárselos a un jugador cuando quieras. Con el lápiz vuelven a la Forja para **editarlos** y «Guardar los cambios» los actualiza. Cada copia lleva una **marca invisible** con su nombre: **Mochos Scripts** la usa para dar, quitar y reconocer los objetos guardados aunque se gasten, se renombren o se encanten. También con comandos:
+En la pestaña **Guardados** quedan los items que crees, para sacarlos o dárselos a un jugador cuando quieras, con buscador y filtros por tipo (armas y herramientas, prendas, comida y pociones, colocables…). Con el lápiz vuelven a la Forja para **editarlos** y «Guardar los cambios» los actualiza. Cada copia lleva una **marca invisible** con su nombre: **Mochos Scripts** la usa para dar, quitar y reconocer los objetos guardados aunque se gasten, se renombren o se encanten. También con comandos:
 
 - `/forja`: abre la Forja.
 - `/forja dar <jugador> <item> [cantidad]`

@@ -7,8 +7,8 @@
   "icon": "icon.png",
   "ogImage": "og-image.jpg",
   "gallery": [
-    "images/91-forja-nombre-y-lore.webp",
-    "images/89-forja-general.webp",
+    "images/343-forja-inicio.webp",
+    "images/344-forja-barra-lateral.webp",
     "images/90-forja-nombre-con-formato.webp",
     "images/92-forja-luz.webp",
     "images/94-forja-luz-en-el-suelo.webp",
@@ -18,6 +18,8 @@
     "images/98-forja-plantilla-de-luz.webp",
     "images/197-forja-prendas.webp",
     "images/198-forja-modelos-ajustes.webp",
+    "images/345-forja-pagina-modelo.webp",
+    "images/346-forja-pestana-modelos.webp",
     "images/199-forja-vestuario.webp",
     "images/200-forja-objetos.webp",
     "images/342-forja-bebidas-cristal.webp",
@@ -28,15 +30,14 @@
     "images/340-forja-nuevo-cuadro.webp",
     "images/341-forja-cuadros-jugadores-admin.webp",
     "images/227-forja-modelos-corregidos.webp",
-    "images/93-forja-biblioteca.webp",
-    "images/211-forja-recetas.webp",
+    "images/347-forja-recetas.webp",
     "images/212-forja-editor-receta.webp",
     "images/214-forja-recetas-desactivadas.webp",
     "images/210-forja-icono-inventario.webp",
     "images/215-forja-arma-herramienta.webp",
     "images/216-forja-arma-en-la-mano.webp",
-    "images/217-forja-guardados.webp",
-    "images/218-forja-nbt-completo.webp",
+    "images/348-forja-guardados.webp",
+    "images/349-forja-modo-avanzado.webp",
     "images/219-forja-curios.webp",
     "images/220-forja-curios-por-jugador.webp",
     "images/223-forja-icono-del-modelo.webp",
@@ -48,6 +49,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.11.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.11.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-10",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior. Solo cambia la interfaz: los objetos, modelos, recetas, cuadros y ajustes de antes siguen funcionando igual.\n\n- **Forja reordenada:** pestañas **Objeto**, **Modelos** (nueva), **Recetas**, **Curios** y **Guardados**.\n- **Barra lateral en el editor de objetos:** las opciones se agrupan en **Básico** (Nombre, Propiedades, Libro), **Aspecto** (Modelo, Color y brillo, Luz), **Efectos** (Encantamientos, Atributos, Comida, Poción) y **Avanzado**, y cada página muestra lo que ya tiene el objeto (encantamientos, atributos, nivel de luz, si lleva modelo).\n- **Página Modelo:** el modelo del objeto con sus ajustes, la lista de modelos con filtros para cambiarlo con un clic y subir uno nuevo, que se pone solo en el objeto.\n- **Pestaña Modelos:** subir desde el PC con cada tipo explicado (modelo de Blockbench, imagen plana, arma o herramienta, cuadro, disco) y la lista con filtros y sus ajustes.\n- **Modo avanzado** (interruptor arriba a la derecha, apagado por defecto): datos NBT y componentes, custom model data y los ids de modelos, objetos y recetas.\n- **Inicio guiado:** sin objeto en la ranura, la Forja explica cómo empezar en tres pasos.\n- **Buscadores que filtran mientras escribes** en Recetas, Guardados y Modelos, sin distinguir mayúsculas ni acentos.\n- **Recetas:** «Nueva receta» arriba, cada receta dice si es del juego, creada o cambiada, e «Importar y exportar» al final. **Guardados:** filtros por tipo con su número. **Curios:** cada tipo de ranura en una línea. **Mis cuadros** y la administración, con botones con texto y los pendientes en su propio apartado.\n- Los textos dicen «objeto» en lugar de «item».",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.10.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.10.0",
