@@ -1,3 +1,11 @@
+## 4.7.0
+
+- Actualizado **Mochos Forja** a 0.11.0: **interfaz nueva** con barra lateral, pestaña **Modelos**, inicio guiado, buscadores que filtran mientras escribes y un **modo avanzado** para los datos NBT.
+- Actualizados **Mochos Anuncios** a 0.8.0, **Botines** a 0.2.0, **Carteles** a 0.5.0, **Ranking** a 0.4.0, **Tablist** a 0.4.0, **Mapa Web** a 0.10.0, **Apariencia** a 0.7.0 y **Permisos** a 0.3.0: listas **desplegables** y números que se **escriben** con un clic en sus editores.
+- Los archivos de los mods de Mochos quedan ordenados en su propia carpeta dentro de `config/`.
+- Actualizado **MineVegas Casino** a 1.1.5.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.6.0
 
 - Actualizado **Mochos Forja** a 0.10.0: **cuadros sin marco** y **que dan luz**, y los jugadores pueden crear **sus propios cuadros** en la pestaña Mis cuadros si el servidor lo permite. Los objetos colocados pueden sonar a cristal, piedra o metal, y los vasos dejan ver el líquido.
