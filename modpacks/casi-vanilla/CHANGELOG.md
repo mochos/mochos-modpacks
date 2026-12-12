@@ -1,3 +1,10 @@
+## 4.8.0
+
+- Actualizado **Mochos Esenciales** a 0.42.1: los waypoints compartidos que ocultas en el mapa **siguen ocultos** al volver a entrar.
+- Actualizado **Mochos Forja** a 0.12.0: los objetos guardados de las recetas se ven con su modelo, los **discos suenan en 3D** y los cuadros ya no tienen luz (parpadeaba).
+- Actualizados **Mochos Mapa Web** a 0.10.1 (el chat ya no borra lo que escribes) y **Mochos Scripts** a 0.8.1.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.7.0
 
 - Actualizado **Mochos Forja** a 0.11.0: **interfaz nueva** con barra lateral, pestaña **Modelos**, inicio guiado, buscadores que filtran mientras escribes y un **modo avanzado** para los datos NBT.
