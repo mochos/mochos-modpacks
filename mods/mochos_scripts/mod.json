@@ -32,6 +32,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_scripts-0.8.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.8.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-12",
+      "changelog": "Necesita Mochos Esenciales 0.42.1 o posterior.\n\n- `0 de ítem` es un ítem vacío: `establecer ítem en la mano de jugador a (cantidad - 1) de ítem` vacía la mano al quitar el último, en vez de dejar 1. Lo mismo en las casillas del inventario. Dar o quitar `0 de ítem` no hace nada.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_scripts-0.8.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.8.0",
       "minecraft": ["1.21.1"],

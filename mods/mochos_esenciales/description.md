@@ -93,7 +93,7 @@ Idiomas: **español** e **inglés**.
 
 ### Addons
 
-Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.42.0 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
+Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan Mochos Esenciales (0.42.1 o posterior para los más nuevos): al instalar un addon, el launcher también instala o actualiza Mochos Esenciales si hace falta. El mod funciona igual sin ellos. Van en el servidor y en los clientes.
 
 - **Mochos Tablist:** editor de la lista de jugadores (Tab) en Administración → Tablist, con vista previa en vivo: fondo, borde, imagen, cabecera y pie con variables, cómo se ve cada jugador (con su prefijo y sufijo) y un **nametag** diseñable sobre la cabeza.
 - **Mochos Permisos:** permisos y grupos al estilo LuckPerms con un editor en el juego: nodos de cualquier mod, comandos por grupo y prefijos y sufijos con **chips** diseñados en el chat, la lista de jugadores y el nametag.
@@ -116,7 +116,7 @@ Mods opcionales que se instalan aparte, desde esta misma sección, y necesitan M
 
 ### Combina muy bien con
 
-- **[Diorama](https://modrinth.com/mod/diorama-map)** (opcional, cliente): la pestaña **Mapa** abre el mapa de Diorama con las pestañas encima, y el mapa muestra los terrenos, el mapa explorado compartido, los waypoints compartidos (públicos o por grupo) y los jugadores de tus grupos aunque estén lejos. Compatible con Diorama 0.6.0, 0.6.1, 0.7.0, 0.8.0, 0.8.1, 0.9.0, 0.10.0, 0.10.1, 0.10.2, 0.11.0 y 0.13.0 (con 0.13.0, los waypoints que comparten los demás salen en la carpeta «Waystones» de Diorama). Con Diorama 0.9.0 en un servidor dedicado se usa su propio mapa explorado compartido, y el de Esenciales se pausa (se puede volver a activar en Administración → Módulos).
+- **[Diorama](https://modrinth.com/mod/diorama-map)** (opcional, cliente): la pestaña **Mapa** abre el mapa de Diorama con las pestañas encima, y el mapa muestra los terrenos, el mapa explorado compartido, los waypoints compartidos (públicos o por grupo) y los jugadores de tus grupos aunque estén lejos. Compatible con Diorama 0.6.0, 0.6.1, 0.7.0, 0.8.0, 0.8.1, 0.9.0, 0.10.0, 0.10.1, 0.10.2, 0.11.0 y 0.13.0 (con 0.13.0, los waypoints que comparten los demás salen en la carpeta «Waystones» de Diorama). Los waypoints compartidos que ocultas en Diorama siguen ocultos al volver a entrar. Con Diorama 0.9.0 en un servidor dedicado se usa su propio mapa explorado compartido, y el de Esenciales se pausa (se puede volver a activar en Administración → Módulos).
 - **Diorama Addons: Web Map** (servidor): tus terrenos y el chat público en un mapa web en vivo.
 - **[LuckPerms](https://luckperms.net/)** (opcional, servidor): decide quién administra (`mochos_esenciales.admin`) y los prefijos y sufijos (meta prefix/suffix), que pueden usar los chips de Mochos Permisos.
 - **[Ember's Text API](https://www.curseforge.com/minecraft/mc-mods/embers-text-api)** (opcional, servidor y clientes) e **[Inline](https://www.curseforge.com/minecraft/mc-mods/inline)** (opcional, clientes, necesita Cloth Config): efectos animados y gráficos dentro del texto en la ayuda, los anuncios, el chat y las misiones.

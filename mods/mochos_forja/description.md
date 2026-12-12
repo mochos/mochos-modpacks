@@ -31,9 +31,9 @@ Cada modelo puede tener además un **icono de inventario**: una imagen PNG plana
 
 ### Discos de música y cuadros
 
-- **Discos:** sube una canción en OGG, MP3, WAV, MIDI, AIFF o AU (hasta 15 minutos) y conviértela en un disco. Suena en cualquier tocadiscos como un disco vanilla, se oye hasta 64 bloques y quien llega más tarde la oye desde donde va. Su aspecto es el de un disco vanilla a elegir o una imagen PNG propia.
-- **Cuadros:** sube una imagen PNG, JPG, GIF animado o PNG animado y elige su tamaño en bloques. Puede **salir al colgar cuadros normales**, con la probabilidad que elijas, o colgarse solo con su propio ítem. Puede ir **sin marco** (solo la imagen pegada a la pared, con sus transparencias) y **dar luz** (0-15).
-- **Cuadros de jugadores:** si el admin lo activa, los jugadores crean sus propios cuadros en la pestaña **Mis cuadros** subiendo una imagen de su PC, con nombre, tamaño, luz y sin marco. El admin pone los límites, un **precio** en ceitiles y, si quiere, **aprobación** previa (rechazar devuelve el precio). Nunca salen al colgar cuadros vanilla.
+- **Discos:** sube una canción en OGG, MP3, WAV, MIDI, AIFF o AU (hasta 15 minutos) y conviértela en un disco. Suena en cualquier tocadiscos como un disco vanilla, en 3D (se oye del lado del tocadiscos y baja al alejarse) hasta 64 bloques y quien llega más tarde la oye desde donde va. Su aspecto es el de un disco vanilla a elegir o una imagen PNG propia.
+- **Cuadros:** sube una imagen PNG, JPG, GIF animado o PNG animado y elige su tamaño en bloques. Puede **salir al colgar cuadros normales**, con la probabilidad que elijas, o colgarse solo con su propio ítem. Puede ir **sin marco** (solo la imagen pegada a la pared, con sus transparencias).
+- **Cuadros de jugadores:** si el admin lo activa, los jugadores crean sus propios cuadros en la pestaña **Mis cuadros** subiendo una imagen de su PC, con nombre, tamaño y sin marco. El admin pone los límites, un **precio** en ceitiles y, si quiere, **aprobación** previa (rechazar devuelve el precio). Nunca salen al colgar cuadros vanilla.
 
 Cada jugador descarga las canciones y las imágenes del servidor, sin paquetes de recursos.
 
@@ -43,7 +43,7 @@ Con Mochos Esenciales 0.29.0, los modelos, los objetos guardados, las recetas, l
 
 ### Recetas de todas las mesas
 
-En la pestaña **Recetas** están todas las recetas del juego, de datapacks y de otros mods, con filtros por mesa (crafteo, horno, alto horno, ahumador, fogata, cortapiedras, herrería y otras) y por estado, y un buscador que filtra mientras escribes. Cada receta dice si es del juego, creada o cambiada en la Forja.
+En la pestaña **Recetas** están todas las recetas del juego, de datapacks y de otros mods, con filtros por mesa (crafteo, horno, alto horno, ahumador, fogata, cortapiedras, herrería y otras) y por estado, y un buscador que filtra mientras escribes. Cada receta dice si es del juego, creada o cambiada en la Forja. Los **objetos guardados** usados como ingrediente se ven con su modelo y su nombre y valen aunque un script les haya cambiado datos.
 
 - **Desactiva** cualquier receta con un interruptor: nadie podrá fabricarla y desaparece del libro de recetas al momento.
 - **Crea recetas** o **cambia las del juego** con casillas como las de cada mesa: pon un item del inventario (los de la Forja se piden con su nombre y modelo) o elígelo de la lista. Cantidad del resultado, experiencia y tiempo de cocción. Las recetas del juego cambiadas se pueden restaurar.
@@ -73,7 +73,7 @@ Los objetos guardados se guardan, cargan y comparten como JSON desde **Administr
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.42.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Curios** para llevar las prendas cosméticas en sus ranuras y crear ranuras propias.
+Requiere **Mochos Esenciales 0.42.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Curios** para llevar las prendas cosméticas en sus ranuras y crear ranuras propias.
 
 Solo los administradores (op con el modo admin) pueden usar la Forja; el Vestuario y Mis cuadros son para todos los jugadores. Los cuadros de jugadores se guardan en `config/mochos_forja/cuadros-jugadores.json`.
 

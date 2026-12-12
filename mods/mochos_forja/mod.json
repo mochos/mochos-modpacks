@@ -50,6 +50,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_forja-0.12.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.12.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-12",
+      "changelog": "Necesita Mochos Esenciales 0.42.1 o posterior.\n\n- **Recetas con objetos guardados:** un objeto guardado que es ingrediente de una receta se ve con su modelo y su nombre en el editor y en el libro de recetas, en vez de la plantilla, y se reconoce aunque un script le haya cambiado datos, esté gastado o renombrado. Las recetas ya instaladas de los paquetes de contenido se arreglan solas. Tipo de ingrediente nuevo `mochos_forja:guardado`.\n- **Discos con sonido 3D:** la canción se pasa a mono al sonar, como los discos vanilla: baja poco a poco al alejarse y se oye del lado del tocadiscos.\n- **Cuadros sin luz:** se quita la luz de los cuadros (parpadeaba), en los ajustes del modelo, en «Mis cuadros» y en los límites de la administración. Los cuadros colocados con luz quitan solos sus bloques de luz invisibles.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_forja-0.11.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.11.0",
       "minecraft": ["1.21.1"],

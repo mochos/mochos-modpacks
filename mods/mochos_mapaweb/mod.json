@@ -43,6 +43,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_mapaweb-0.10.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.10.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-12",
+      "changelog": "Necesita Mochos Esenciales 0.42.1 o posterior.\n\n- **Chat sin perder lo escrito:** un mensaje que llega mientras escribes ya no borra el cuadro de texto, y lo escrito en cada conversación se conserva.\n- **Teclado del móvil abierto al enviar.**\n- **Últimos mensajes a la vista:** la conversación se abre abajo del todo y baja sola con cada mensaje nuevo si estabas al final.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_mapaweb-0.10.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.10.0",
       "minecraft": ["1.21.1"],

@@ -127,6 +127,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.42.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.42.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-12",
+      "changelog": "- **Waypoints compartidos ocultos (Diorama):** un waypoint compartido que ocultas en la lista de Diorama (o que dejas solo en el mapa, el minimapa o el mundo) sigue así al volver a entrar al servidor; antes volvía a salir en cada conexión. Se guarda en tu PC, en `config/mochos_esenciales/cliente/waypoints-compartidos.json`.\n- Addons actualizados: Mochos Forja 0.12.0, Mochos Mapa Web 0.10.1 y Mochos Scripts 0.8.1.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "z0hfNJpM", "name": "Diorama 0.13.0" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.42.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.42.0",
       "minecraft": ["1.21.1"],
