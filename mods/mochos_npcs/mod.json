@@ -20,6 +20,8 @@
     "images/126-npcs-aspecto-jugador-skin.webp",
     "images/103-npcs-entidades-para-jugadores.webp",
     "images/104-npcs-aspecto-golem.webp",
+    "images/350-npcs-modelo-blockbench.webp",
+    "images/351-npcs-editor-modelo-blockbench.webp",
     "images/128-npcs-banco-central.webp",
     "images/147-npcs-comerciante-de-experiencia.webp",
     "images/151-npcs-frascos-de-experiencia.webp",
@@ -52,6 +54,7 @@
     "images/113-editor-comercios-aldeano.webp",
     "images/114-editor-aldeano-en-el-mundo.webp",
     "images/116-npcs-admin.webp",
+    "images/352-npcs-admin-modelos-blockbench.webp",
     "images/134-npcs-plantillas-de-ejemplo.webp"
   ],
   "tags": ["Addon", "Economía", "Servidores"],
@@ -59,6 +62,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_npcs-0.13.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.13.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-13",
+      "changelog": "Necesita Mochos Esenciales 0.43.0 o posterior.\n\n- **NPCs con modelo de Blockbench:** en el editor del NPC, en Apariencia, los administradores le ponen un modelo `.bbmodel` (con sus texturas) en lugar de una criatura, subido desde el PC con **Subir modelo**; llega solo al juego de cada jugador. Si trae animaciones, se elige una en el desplegable **Animación** y se repite sin parar. Se ve al tamaño de Blockbench, la fila **Tamaño** lo agranda o achica y la caja para hacer clic sigue al modelo. La pose, el equipo y la skin no se aplican al modelo; si falta, se ve la criatura elegida.\n- **Administración → NPCs → Modelos Blockbench:** la lista de modelos subidos (en `config/mochos_npcs/modelos/`), para subir más o borrarlos.\n- Al exportar un NPC con modelo, el `.bbmodel` va dentro del archivo: las plantillas y los paquetes de contenido lo llevan consigo.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.43.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_npcs-0.12.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.12.0",

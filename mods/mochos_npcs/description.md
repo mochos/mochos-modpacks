@@ -12,12 +12,14 @@ Con el objeto **Generar comerciante** (se fabrica, se compra en la tienda o lo d
 - **Inventario propio** de hasta dos cofres dobles: lo que vende sale de ahí y ahí llegan los pagos. El dinero va al banco del dueño.
 - **Sin ranuras de pago:** los ítems que pide se descuentan directamente de tu inventario. La tienda muestra tu dinero en el banco y en efectivo.
 - **Aviso de cada venta** e **historial** de ventas y compras. Con **Mochos Ranking**, cuentan en los rankings de ventas y compras.
-- **Su aspecto:** aldeano (con profesión y bioma), vendedor ambulante, gólem, zorro, allay… o un **jugador con skin SD o HD** (hasta 1024×1024) subida desde un archivo o una URL. También bebé, tamaño y si mira a los jugadores.
+- **Su aspecto:** aldeano (con profesión y bioma), vendedor ambulante, gólem, zorro, allay… o un **jugador con skin SD o HD** (hasta 1024×1024) subida desde un archivo o una URL. Los admins también pueden ponerle un **modelo de Blockbench** con una de sus animaciones en bucle. También bebé, tamaño y si mira a los jugadores.
 - Bajo su nombre aparece **su dueño** en letra más pequeña. Con el inventario vacío, el comerciante se puede recoger: queda guardado entero en el huevo (aspecto, nombre, comercios y opciones) y al usarlo vuelve el mismo comerciante.
 
 ### Equipo y poses
 
 En la pestaña **Apariencia** cada NPC lleva **equipo**: cabeza, pecho, piernas, pies y las dos manos. Haz clic con cualquier objeto (armaduras, armas, herramientas, prendas de Mochos Forja…) y el NPC se pone una copia, sin gastar el tuyo; clic derecho para quitarla. Y elige su **pose**: de pie, sentado, agachado, acostado, tumbado bocabajo, cabeza abajo, saludando, brazos en alto, apuntando con arco, bloqueando con escudo o atacando. Los jugadores también pueden vestir y posar a sus comerciantes si el admin lo permite. Las poses se mantienen también con Entity Model Features y Fresh Animations.
+
+Los administradores pueden darle a un NPC un **modelo de Blockbench** (`.bbmodel`, con sus texturas) en lugar de una criatura: se sube desde el PC y llega solo a cada jugador, sin paquete de recursos. Si trae animaciones, eliges una y se repite sin parar; se ve al tamaño de Blockbench, la fila **Tamaño** lo ajusta y la caja para hacer clic sigue al modelo. Al exportar el NPC, el modelo va dentro del archivo, así que las plantillas y los paquetes de contenido lo llevan.
 
 ### Banqueros y comerciantes de experiencia
 
@@ -55,7 +57,7 @@ Exporta cualquier NPC o entidad editada a **JSON** (con sus comercios, páginas 
 
 ### Para el administrador
 
-En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por jugador, ranuras de inventario, qué pueden personalizar los jugadores y qué entidades pueden elegir, la **receta** del objeto Generar comerciante (editable, con una por defecto), ocultar la pestaña Economía, las plantillas y la lista de comerciantes con un botón para ir. En **Misiones aleatorias**: misiones contra jugadores, cuántas a la vez, cuántas en el tablero, cada cuánto se renueva y el **editor de tipos y rarezas** (se guarda en `config/mochos/npcs-misiones.json`). Comandos: `/npcs huevo [jugadores] [cantidad]`, `/npcs misiones recargar` y `/npcs misiones reiniciar <jugadores>`.
+En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por jugador, ranuras de inventario, qué pueden personalizar los jugadores y qué entidades pueden elegir, la **receta** del objeto Generar comerciante (editable, con una por defecto), ocultar la pestaña Economía, las plantillas y la lista de comerciantes con un botón para ir. En **Misiones aleatorias**: misiones contra jugadores, cuántas a la vez, cuántas en el tablero, cada cuánto se renueva y el **editor de tipos y rarezas** (se guarda en `config/mochos_npcs/npcs-misiones.json`). En **Modelos Blockbench**, los modelos subidos para los NPCs, para subir más o borrarlos. Comandos: `/npcs huevo [jugadores] [cantidad]`, `/npcs misiones recargar` y `/npcs misiones reiniciar <jugadores>`.
 
 ### Instalación
 
@@ -64,7 +66,7 @@ En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.41.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.43.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
 
 ### Otros addons de Mochos Esenciales
 
