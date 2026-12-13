@@ -1,5 +1,5 @@
 {
-  "version": "4.9.0",
+  "version": "4.10.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -251,7 +251,7 @@
       "name": "mochos_anuncios-0.8.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_apariencia-0.7.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_apariencia-0.8.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_botines-0.2.0-MC1.21.1-neoforge21.1.265"
@@ -302,7 +302,7 @@
       "name": "mochos_trabajos-0.7.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248"
+      "name": "mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248"
     },
     {
       "name": "Modern Apple Cows",

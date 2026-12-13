@@ -1,3 +1,9 @@
+## 4.10.0
+
+- Actualizado **Mochos Cédula** a 1.2.0: los **personajes de mochos.xyz** (beta) se ven con **cara animada** (parpadean, miran y, con el chat de voz, mueven la boca al hablar) y puedes elegir su **atuendo** en el selector.
+- Actualizado **Mochos Apariencia** a 0.8.0: cada atuendo de tus personajes sale en la pestaña Apariencia como una skin más.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.9.0
 
 - Actualizado **Mochos NPCs** a 0.13.0: los administradores pueden darle a un NPC un **modelo de Blockbench** con su animación, en lugar de una criatura.
