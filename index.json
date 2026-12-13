@@ -5794,6 +5794,19 @@
       ]
     }
   ],
+  "launcher": {
+    "donacion": {
+      "url": "https://mochos.xyz/donar",
+      "icono": "cafe",
+      "barra": {
+        "titulo": "¿Te gusta mi launcher?",
+        "boton": "Invítame a un café"
+      },
+      "acercaDe": {
+        "boton": "Invítame a un café"
+      }
+    }
+  },
   "dev": {
     "testers": [
       "fe830b509285e46fa0de727571940e71c83bd4b7b273ba252d707727c5af164f",

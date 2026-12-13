@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/donacion.schema.json",
+  "url": "https://mochos.xyz/donar",
+  "icono": "cafe",
+  "barra": {
+    "titulo": "¿Te gusta mi launcher?",
+    "boton": "Invítame a un café"
+  },
+  "acercaDe": {
+    "boton": "Invítame a un café"
+  }
+}

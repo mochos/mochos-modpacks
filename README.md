@@ -4,7 +4,8 @@ Repositorio público con los modpacks oficiales de **Mochos Studio** que aparece
 El launcher lee el archivo [`index.json`](index.json), que se genera automáticamente a partir de la carpeta `modpacks/`.
 
 > **Guías paso a paso:** [cargar o actualizar un modpack](modpacks/README.md) ·
-> [publicar un servidor de la comunidad](servidores/README.md).
+> [publicar un servidor de la comunidad](servidores/README.md) ·
+> [cambiar el botón de donación del launcher](launcher/README.md).
 
 ## Estructura
 
@@ -18,6 +19,9 @@ mochos-modpacks/
 ├── scripts/build-contents.mjs  ← genera contents.json de cada modpack (pestaña «Contenido»)
 ├── scripts/tester-hash.mjs     ← hash de una cuenta para desarrollo.json
 ├── desarrollo.json             ← cuentas que ven lo que está en desarrollo (hashes)
+├── launcher/                   ← ajustes del launcher sin sacar versión (ver launcher/README.md)
+│   ├── donacion.json           ← botón de donación: enlace, textos e icono
+│   └── iconos/                 ← imágenes propias para el icono (opcional)
 ├── archivo/                    ← modpacks retirados (copia de seguridad, no salen en el índice)
 ├── mods/                       ← contenido propio: mods (ver «Contenido propio»)
 │   ├── dioaddons_claims/       ← Diorama Addons (Claims, Client Map y Web Map)

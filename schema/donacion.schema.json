@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Botón de donación del Mochos Launcher (launcher/donacion.json)",
+  "type": "object",
+  "required": ["url"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "url": { "type": "string", "pattern": "^https://", "description": "Adónde lleva el botón (se abre en el navegador)." },
+    "icono": {
+      "type": "string",
+      "description": "Icono incluido en el launcher (cafe, dinero, tarjeta, corazon, pulgar) o ruta a una imagen de launcher/iconos/ (PNG, JPG, GIF o WebP, cuadrada, máximo 512 KB).",
+      "anyOf": [
+        { "enum": ["cafe", "dinero", "tarjeta", "corazon", "pulgar"] },
+        { "pattern": "^iconos/[^/]+\\.(png|jpe?g|gif|webp)$" }
+      ]
+    },
+    "barra": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Botón de la barra lateral (abajo, sobre la cuenta).",
+      "properties": {
+        "titulo": { "type": "string", "maxLength": 40, "description": "Línea pequeña de arriba." },
+        "boton": { "type": "string", "maxLength": 40, "description": "Línea destacada de abajo." }
+      }
+    },
+    "acercaDe": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Botón de la página «Acerca de».",
+      "properties": {
+        "boton": { "type": "string", "maxLength": 40 }
+      }
+    }
+  }
+}

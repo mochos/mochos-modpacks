@@ -251,6 +251,47 @@ if (existsSync(devFile)) {
     if (!/^[0-9a-f]{64}$/.test(t)) errors.push(`desarrollo.json: "${t}" no es un hash válido (usa node scripts/tester-hash.mjs <nombre>)`);
   }
 }
+// launcher/donacion.json: el botón de donación del launcher (enlace, textos e icono), para cambiarlo sin
+// sacar una versión nueva del launcher. Ver launcher/README.md.
+const ICONOS = ["cafe", "dinero", "tarjeta", "corazon", "pulgar"];
+let launcher;
+{
+  const file = join(ROOT, "launcher", "donacion.json");
+  if (existsSync(file)) {
+    let d;
+    try { d = JSON.parse(readFileSync(file, "utf8")); }
+    catch (e) { errors.push(`launcher/donacion.json: JSON inválido (${e.message})`); }
+    if (d) {
+      const texto = (v, campo) => {
+        if (v === undefined) return undefined;
+        if (typeof v !== "string" || !v.trim() || v.length > 40) errors.push(`launcher/donacion.json: "${campo}" debe ser un texto de hasta 40 caracteres`);
+        return v;
+      };
+      if (typeof d.url !== "string" || !/^https:\/\//.test(d.url)) errors.push(`launcher/donacion.json: "url" debe empezar por https://`);
+      let icono = d.icono ?? "cafe";
+      if (!ICONOS.includes(icono)) {
+        const ruta = join(ROOT, "launcher", icono);
+        if (!/^iconos\/[^/]+\.(png|jpe?g|gif|webp)$/i.test(icono)) errors.push(`launcher/donacion.json: "icono" debe ser ${ICONOS.join(", ")} o una imagen de launcher/iconos/`);
+        else if (!existsSync(ruta)) errors.push(`launcher/donacion.json: no existe launcher/${icono}`);
+        else if (statSync(ruta).size > 512 * 1024) errors.push(`launcher/donacion.json: launcher/${icono} pesa más de 512 KB`);
+        else {
+          // ?v=<hash>: si la imagen cambia, cambia la URL y el launcher la vuelve a descargar (su caché va por URL).
+          const v = createHash("sha256").update(readFileSync(ruta)).digest("hex").slice(0, 10);
+          icono = `${RAW}/launcher/${icono.split("/").map(encodeURIComponent).join("/")}?v=${v}`;
+        }
+      }
+      launcher = {
+        donacion: {
+          url: d.url,
+          icono,
+          barra: { titulo: texto(d.barra?.titulo, "barra.titulo"), boton: texto(d.barra?.boton, "barra.boton") },
+          acercaDe: { boton: texto(d.acercaDe?.boton, "acercaDe.boton") },
+        },
+      };
+    }
+  }
+}
+
 if (warnings.length) console.warn("Avisos:\n - " + warnings.join("\n - "));
 if (errors.length) {
   console.error("Errores:\n - " + errors.join("\n - "));
@@ -266,6 +307,8 @@ const index = {
   servers: servers.filter((s) => !s.dev).sort(byFeatured),
   mods,
   content: content.filter((c) => !c.dev).sort(byFeatured),
+  // Ajustes del launcher que se cambian desde aquí (launcher/). Los launchers anteriores a la 1.10 no lo leen.
+  ...(launcher ? { launcher } : {}),
   dev: {
     testers,
     modpacks: modpacks.filter((m) => m.dev).sort(byFeatured),
