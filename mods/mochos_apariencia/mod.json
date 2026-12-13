@@ -28,6 +28,15 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_apariencia-0.8.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.8.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.265"},
+      "date": "2026-12-13",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior.\n\n- **Con Mochos Cédula 1.2.0: personajes de mochos.xyz.** Cada atuendo de tus personajes sale en la pestaña Apariencia como una skin más («Personaje · Atuendo»); al elegirlo, Cédula lo pone y todos lo ven. Las skins HD con **cara animada** que dibuja Cédula (parpadeo, mirada y, con Simple Voice Chat, la boca al hablar) se ven igual con este addon. Los personajes se crean y editan en mochos.xyz o en el launcher de Mochos: aquí solo se eligen.\n- Con un Cédula anterior todo sigue como antes.",
+      "dependencies": [{"source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales"}]
+    },
+    {
       "file": "builds/mochos_apariencia-0.7.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.7.0",
       "minecraft": ["1.21.1"],

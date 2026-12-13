@@ -18,6 +18,14 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.2.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-13",
+      "changelog": "- **Personajes de mochos.xyz:** los personajes nuevos (beta) se ven en el juego con su **cara animada**: parpadean y miran a los lados. Con **Simple Voice Chat** instalado, la boca se mueve al hablar, más o menos abierta según lo fuerte que hables (también la tuya). Se ve en el mundo, en la lista de jugadores, en los ragdolls y con Mochos Apariencia.\n- **Atuendos en el selector:** al elegir un personaje con varios atuendos, debajo sale una fila para elegir cuál llevar. Todos los jugadores del servidor lo ven. En el juego no se edita nada: se elige entre lo que ya está configurado en la web o el launcher.\n- **Editar desde el juego:** si el juego se abrió desde el launcher de Mochos (1.11.0 o posterior) y el launcher sigue abierto, el selector muestra **Editar**: abre el personaje en la ventana del editor del launcher y, al cerrarla, el juego recarga tu skin. Con el launcher cerrado el botón no aparece.\n- **Caché:** las texturas y las caras de los personajes se guardan en `config/mochoscedula/cliente/cache/` y no se vuelven a descargar hasta que cambian en la web.\n- Compatible con clientes y servidores 1.1.x: un cliente anterior ve el personaje con su atuendo por defecto y sin animar."
+    },
+    {
       "file": "builds/mochoscedula-1.1.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.1.0",
       "minecraft": ["1.21.1"],

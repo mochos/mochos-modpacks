@@ -247,6 +247,20 @@
       "icon": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/icon.png",
       "builds": [
         {
+          "version": "1.2.0",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.248"
+          },
+          "fileName": "mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248.jar",
+          "sha1": "2e567cc5565a0608c8df0235e8658a06e34dec94",
+          "size": 146214
+        },
+        {
           "version": "1.1.0",
           "minecraft": [
             "1.21.1"
@@ -2234,9 +2248,33 @@
       },
       "featured": false,
       "dev": false,
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-13",
       "offer": false,
       "builds": [
+        {
+          "version": "0.8.0",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.265"
+          },
+          "fileName": "mochos_apariencia-0.8.0-MC1.21.1-neoforge21.1.265.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochos_apariencia/builds/mochos_apariencia-0.8.0-MC1.21.1-neoforge21.1.265.jar",
+          "sha1": "65b9acbb97c4b052b1fc36a11573a33f51fbbeee",
+          "size": 127873,
+          "date": "2026-12-13",
+          "changelog": "Necesita Mochos Esenciales 0.42.0 o posterior.\n\n- **Con Mochos Cédula 1.2.0: personajes de mochos.xyz.** Cada atuendo de tus personajes sale en la pestaña Apariencia como una skin más («Personaje · Atuendo»); al elegirlo, Cédula lo pone y todos lo ven. Las skins HD con **cara animada** que dibuja Cédula (parpadeo, mirada y, con Simple Voice Chat, la boca al hablar) se ven igual con este addon. Los personajes se crean y editan en mochos.xyz o en el launcher de Mochos: aquí solo se eligen.\n- Con un Cédula anterior todo sigue como antes.",
+          "dependencies": [
+            {
+              "source": "mochos",
+              "project": "mochos_esenciales",
+              "version": "0.42.0",
+              "name": "Mochos Esenciales"
+            }
+          ]
+        },
         {
           "version": "0.7.0",
           "minecraft": [
@@ -2708,8 +2746,24 @@
       },
       "featured": false,
       "dev": false,
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-13",
       "builds": [
+        {
+          "version": "1.2.0",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.248"
+          },
+          "fileName": "mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248.jar",
+          "sha1": "2e567cc5565a0608c8df0235e8658a06e34dec94",
+          "size": 146214,
+          "date": "2026-12-13",
+          "changelog": "- **Personajes de mochos.xyz:** los personajes nuevos (beta) se ven en el juego con su **cara animada**: parpadean y miran a los lados. Con **Simple Voice Chat** instalado, la boca se mueve al hablar, más o menos abierta según lo fuerte que hables (también la tuya). Se ve en el mundo, en la lista de jugadores, en los ragdolls y con Mochos Apariencia.\n- **Atuendos en el selector:** al elegir un personaje con varios atuendos, debajo sale una fila para elegir cuál llevar. Todos los jugadores del servidor lo ven. En el juego no se edita nada: se elige entre lo que ya está configurado en la web o el launcher.\n- **Editar desde el juego:** si el juego se abrió desde el launcher de Mochos (1.11.0 o posterior) y el launcher sigue abierto, el selector muestra **Editar**: abre el personaje en la ventana del editor del launcher y, al cerrarla, el juego recarga tu skin. Con el launcher cerrado el botón no aparece.\n- **Caché:** las texturas y las caras de los personajes se guardan en `config/mochoscedula/cliente/cache/` y no se vuelven a descargar hasta que cambian en la web.\n- Compatible con clientes y servidores 1.1.x: un cliente anterior ve el personaje con su atuendo por defecto y sin animar."
+        },
         {
           "version": "1.1.0",
           "minecraft": [
