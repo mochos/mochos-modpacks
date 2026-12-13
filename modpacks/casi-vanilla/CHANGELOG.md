@@ -1,3 +1,9 @@
+## 4.9.0
+
+- Actualizado **Mochos NPCs** a 0.13.0: los administradores pueden darle a un NPC un **modelo de Blockbench** con su animación, en lugar de una criatura.
+- Actualizado **Mochos Esenciales** a 0.43.0.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.8.0
 
 - Actualizado **Mochos Esenciales** a 0.42.1: los waypoints compartidos que ocultas en el mapa **siguen ocultos** al volver a entrar.
