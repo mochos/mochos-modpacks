@@ -2,7 +2,7 @@
   "$schema": "../../schema/contenido.schema.json",
   "id": "mochoscedula",
   "name": "Mochos Cédula",
-  "summary": "El mod compañero del Mochos Launcher: carga las skins (también HD) y capas configuradas en el launcher para todos los jugadores, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
+  "summary": "El mod compañero del Mochos Launcher: carga las skins (también HD) y capas configuradas en el launcher para todos los jugadores, emotes con expresiones de la cara, cambio de cuenta sin salir del juego y verificación con tu cuenta del launcher en los servidores.",
   "description": "description.md",
   "icon": "icon.png",
   "ogImage": "og-image.jpg",
@@ -17,6 +17,14 @@
   "authors": ["lorspi"],
   "links": { "website": "https://mochos.xyz" },
   "builds": [
+    {
+      "file": "builds/mochoscedula-1.3.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.3.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-14",
+      "changelog": "- **Emotes:** con la tecla **N** (configurable en *Controles*) se abre una rueda con los emotes, 8 por página (la rueda del ratón pasa de página). Manteniendo la tecla, al soltarla se hace el emote señalado; con una pulsación corta la rueda queda abierta y se elige con clic. Moverse, saltar, agacharse, atacar o recibir daño corta el emote. Durante tu emote la cámara pasa a tercera persona y vuelve después.\n- **73 emotes de Mochos** con nombres en español, entre ellos cinco propios: Carcajada, Brazos cruzados, Enamorado, Kawaii y Llorar.\n- **La cara de los personajes acompaña al emote:** los personajes nuevos de mochos.xyz ponen la expresión de cada emote (risa, enojo, llanto, ojos de corazón…), que puede cambiar a lo largo del emote. Necesita que su cara se haya vuelto a generar en la web; mientras tanto, el emote se ve con la cara de siempre.\n- **Mis emotes** (clic derecho en la rueda): se reordenan arrastrándolos, se ocultan de la rueda y se **importan** emotes de Emotecraft (`.emotecraft` o `.json`) con **Importar…**, soltando los archivos sobre la ventana del juego o copiándolos a `config/mochoscedula/emotes/` y pulsando **Recargar**.\n- Los demás jugadores con el mod ven tus emotes, también los importados (el servidor puede no permitirlos o limitar su tamaño: `emotesPropios` y `emotesPropiosKB`). Quien llega cerca a mitad de un emote lo ve desde donde va.\n- **Compatible con Emotecraft:** los dos mods funcionan a la vez, cada uno con su tecla. Con Fresh Animations (Player Extension), sus animaciones del jugador se pausan durante los emotes de Mochos. Con ese modelo los codos y las rodillas no se doblan.\n- Con **Mochos Acciones** instalado, la rueda toma su aspecto.\n- El mod incluye playerAnimator y bendy-lib (las librerías de animación de Emotecraft); si Emotecraft también está, se carga una sola copia.\n- Compatible con clientes y servidores 1.2.x: un cliente anterior no ve los emotes, y el servidor tiene que ser 1.3.0 para que se vean entre jugadores."
+    },
     {
       "file": "builds/mochoscedula-1.2.1-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.2.1",
