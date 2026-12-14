@@ -1,5 +1,5 @@
 {
-  "version": "4.10.0",
+  "version": "4.10.1",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -302,7 +302,7 @@
       "name": "mochos_trabajos-0.7.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248"
+      "name": "mochoscedula-1.2.1-MC1.21.1-neoforge21.1.248"
     },
     {
       "name": "Modern Apple Cows",
@@ -326,6 +326,12 @@
       "name": "oωo (owo-lib)",
       "url": "https://modrinth.com/mod/owo-lib",
       "icon": "https://cdn.modrinth.com/data/ccKDOlHs/42c9fe358c72dd5afda078271c574c325e963d19_96.webp",
+      "platform": "modrinth"
+    },
+    {
+      "name": "Paper Doll",
+      "url": "https://modrinth.com/mod/paperdoll",
+      "icon": "https://cdn.modrinth.com/data/edwFXb9k/f1058dea98e2307e768a2d697fe5a61cbb1d193d_96.webp",
       "platform": "modrinth"
     },
     {

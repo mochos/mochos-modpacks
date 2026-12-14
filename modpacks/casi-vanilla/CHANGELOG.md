@@ -1,3 +1,9 @@
+## 4.10.1
+
+- Añadido **Paperdoll**: una pequeña figura de tu personaje en la esquina inferior derecha de la pantalla que muestra lo que hace (solo cliente).
+- Actualizado **Mochos Cédula** a 1.2.1: las skins de quien entra al servidor se vuelven a consultar, así que ya no se queda la skin vieja si alguien cambió su personaje en la web.
+- Ahora son 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.10.0
 
 - Actualizado **Mochos Cédula** a 1.2.0: los **personajes de mochos.xyz** (beta) se ven con **cara animada** (parpadean, miran y, con el chat de voz, mueven la boca al hablar) y puedes elegir su **atuendo** en el selector.
