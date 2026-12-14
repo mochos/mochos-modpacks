@@ -1,3 +1,11 @@
+## 4.11.0
+
+- Actualizado **Mochos Cédula** a 1.3.0: **emotes** con la tecla **N**, una rueda con 73 emotes de Mochos. Los personajes de mochos.xyz ponen la **cara** de cada emote, y puedes reordenarlos, ocultarlos o importar los de Emotecraft.
+- La tecla **N** ya no abre los ajustes de Treechop: ahora es para los emotes.
+- Actualizados **Diorama** a 0.14.0 y **Cloth Config** a 15.0.166.
+- Vuelven los ajustes por defecto del chat de voz.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.10.1
 
 - Añadido **Paperdoll**: una pequeña figura de tu personaje en la esquina inferior derecha de la pantalla que muestra lo que hace (solo cliente).

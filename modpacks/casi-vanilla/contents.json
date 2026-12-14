@@ -1,5 +1,5 @@
 {
-  "version": "4.10.1",
+  "version": "4.11.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -302,7 +302,7 @@
       "name": "mochos_trabajos-0.7.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochoscedula-1.2.1-MC1.21.1-neoforge21.1.248"
+      "name": "mochoscedula-1.3.0-MC1.21.1-neoforge21.1.248"
     },
     {
       "name": "Modern Apple Cows",
