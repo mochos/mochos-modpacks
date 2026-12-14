@@ -18,6 +18,14 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.2.1-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.2.1",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-14",
+      "changelog": "- **Skins de quien entra al servidor:** al entrar un jugador se vuelven a consultar sus skins, así que si creó o cambió un personaje en la web después de que lo vieras, ya no se queda con la skin vieja (o la normal de Minecraft). También al entrar tú a un servidor, y si alguien elige una skin o un atuendo que tu juego aún no conocía. Es una consulta pequeña por cada jugador que entra; las imágenes que no cambiaron salen de la caché de disco y, mientras llega lo nuevo, se sigue viendo lo anterior.\n- Si mochos.xyz no responde al volver a consultar las skins de alguien, se queda con las que ya tenía en vez de quitárselas.\n- Solo cambia el cliente: funciona con servidores 1.2.0."
+    },
+    {
       "file": "builds/mochoscedula-1.2.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.2.0",
       "minecraft": ["1.21.1"],
