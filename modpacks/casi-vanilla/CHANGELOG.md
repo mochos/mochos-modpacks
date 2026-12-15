@@ -1,3 +1,9 @@
+## 4.12.0
+
+- Actualizado **Mochos Forja** a 0.13.0: los objetos colocables pueden tener **asientos** (clic derecho para sentarse, Mayús para levantarse) y los **objetos grandes** se usan y se rompen desde cualquier parte.
+- Actualizado **Jacaranda** a 1.2.0.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.11.0
 
 - Actualizado **Mochos Cédula** a 1.3.0: **emotes** con la tecla **N**, una rueda con 73 emotes de Mochos. Los personajes de mochos.xyz ponen la **cara** de cada emote, y puedes reordenarlos, ocultarlos o importar los de Emotecraft.

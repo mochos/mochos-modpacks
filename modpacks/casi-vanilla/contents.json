@@ -1,5 +1,5 @@
 {
-  "version": "4.11.0",
+  "version": "4.12.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -167,7 +167,7 @@
       "platform": "modrinth"
     },
     {
-      "name": "Jacaranda - Enchantment Outlines",
+      "name": "Jacaranda - Enchantment Visuals",
       "url": "https://modrinth.com/mod/jacaranda",
       "icon": "https://cdn.modrinth.com/data/yLDE8hgv/34e0841e5324e5a30e4d68b6b093e7c7b5142052_96.webp",
       "platform": "modrinth"
@@ -266,7 +266,7 @@
       "name": "mochos_esenciales-0.43.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_forja-0.12.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_forja-0.13.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_mapaweb-0.10.1-MC1.21.1-neoforge21.1.265"
