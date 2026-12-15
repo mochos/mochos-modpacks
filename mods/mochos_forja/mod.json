@@ -22,6 +22,9 @@
     "images/346-forja-pestana-modelos.webp",
     "images/199-forja-vestuario.webp",
     "images/200-forja-objetos.webp",
+    "images/355-forja-asientos-sofa.webp",
+    "images/356-forja-asientos-editor.webp",
+    "images/357-forja-asientos-orientacion.webp",
     "images/342-forja-bebidas-cristal.webp",
     "images/136-forja-discos.webp",
     "images/135-forja-cuadros.webp",
@@ -49,6 +52,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.13.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.13.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-15",
+      "changelog": "Necesita Mochos Esenciales 0.42.1 o posterior.\n\n- **Asientos en los objetos colocables:** en Modelos → ajustes de un colocable se añaden asientos (hasta 16; un sofá de tres plazas lleva tres), cada uno con su posición en píxeles de Blockbench, que gira con el objeto, y su orientación: **libre** o **fija** hacia un ángulo del objeto, con la cámara limitada a los grados que elijas. Una vista previa dibuja un jugador sentado en cada asiento.\n- **Sentarse:** clic derecho en el objeto (con la mano vacía o con algo que no se coloque) sienta en el asiento libre más cercano a donde apuntas; Mayús para levantarse. Al romper el objeto, quien estaba sentado se levanta. Respeta los claims.\n- **Objetos grandes desde cualquier parte:** las partes de un colocable que salen de su bloque (hasta dos bloques) se apuntan, se usan y se rompen como el resto: un sofá, desde un extremo. Con un bloque en la mano no se coloca nada dentro del objeto.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.12.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.12.0",
