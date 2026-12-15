@@ -1,3 +1,8 @@
+## 4.14.0
+
+- Actualizado **Mochos NPCs** a 0.14.0: los NPCs pueden llevar un **personaje de mochos.xyz** con cara animada (parpadea, mira y mueve la boca al hablar), con su atuendo y una expresión fija o natural.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.12.0
 
 - Actualizado **Mochos Forja** a 0.13.0: los objetos colocables pueden tener **asientos** (clic derecho para sentarse, Mayús para levantarse) y los **objetos grandes** se usan y se rompen desde cualquier parte.
