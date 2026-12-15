@@ -20,6 +20,10 @@
     "images/126-npcs-aspecto-jugador-skin.webp",
     "images/103-npcs-entidades-para-jugadores.webp",
     "images/104-npcs-aspecto-golem.webp",
+    "images/358-npcs-personajes-mochos.webp",
+    "images/359-npcs-editor-personaje-mochos.webp",
+    "images/360-npcs-personaje-dialogo.webp",
+    "images/361-npcs-admin-personajes.webp",
     "images/350-npcs-modelo-blockbench.webp",
     "images/351-npcs-editor-modelo-blockbench.webp",
     "images/128-npcs-banco-central.webp",
@@ -62,6 +66,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_npcs-0.14.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.14.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-15",
+      "changelog": "Necesita Mochos Esenciales 0.43.0 o posterior.\n\n- **Personajes de Mochos con cara animada.** En el editor del NPC, en Apariencia, junto al modelo de Blockbench, los administradores suben el `.personaje.zip` que exporta el editor de personajes de mochos.xyz (o el launcher). El NPC se ve como un jugador con esa skin HD, **parpadea**, **mueve los ojos** y **mueve la boca** mientras dice el texto de sus diálogos. Conserva el equipo, la pose y el tamaño, y funciona con Fresh Animations.\n- **Atuendo:** si el personaje trae varios, se elige cuál lleva el NPC en un desplegable.\n- **Expresión:** «Natural» (parpadea y mira) o una de las 24 del personaje (feliz, enamorado, llorar, furioso…), que se queda fija. Los `.zip` exportados antes de que el editor tuviera expresiones también valen, sin esa lista.\n- **No necesita Mochos Cédula**, ni en el servidor ni en los jugadores: todo va dentro del addon y las imágenes llegan solas al juego de cada uno.\n- **Administración → NPCs → Personajes de Mochos:** la lista de personajes subidos (en `config/mochos_npcs/personajes/`), para subir más o borrarlos. Al borrar uno, los NPCs que ya lo usan conservan su aspecto.\n- Al exportar un NPC, su personaje (skin, caras y expresión) va dentro del archivo: las plantillas y los paquetes de contenido lo llevan consigo.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.43.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_npcs-0.13.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.13.0",

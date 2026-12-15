@@ -21,6 +21,8 @@ En la pestaña **Apariencia** cada NPC lleva **equipo**: cabeza, pecho, piernas,
 
 Los administradores pueden darle a un NPC un **modelo de Blockbench** (`.bbmodel`, con sus texturas) en lugar de una criatura: se sube desde el PC y llega solo a cada jugador, sin paquete de recursos. Si trae animaciones, eliges una y se repite sin parar; se ve al tamaño de Blockbench, la fila **Tamaño** lo ajusta y la caja para hacer clic sigue al modelo. Al exportar el NPC, el modelo va dentro del archivo, así que las plantillas y los paquetes de contenido lo llevan.
 
+También pueden darle un **personaje de Mochos**: el `.zip` que exporta el editor de personajes de [mochos.xyz](https://mochos.xyz). El NPC lleva su skin HD y su **cara animada**: parpadea, mueve los ojos y mueve la boca en sus diálogos, o mantiene una de 24 **expresiones** (feliz, enamorado, llorar…). Si el personaje trae varios **atuendos**, eliges cuál lleva cada NPC. No necesita Mochos Cédula.
+
 ### Banqueros y comerciantes de experiencia
 
 Cualquier entidad puede ser **banquero**: con clic derecho abre el banco (consignar, retirar, transferir y el cambio de monedas) en su propia ventana. Son empleados del estado: no muestran dueño. Un **comerciante de experiencia** guarda tu experiencia en frascos de 15 y 30 niveles y te la devuelve, gratis y exacta; los frascos se pueden intercambiar. Con la opción **«Ocultar la pestaña Economía»**, el comercio y el banco pasan a hacerse solo con comerciantes y banqueros.
@@ -57,7 +59,7 @@ Exporta cualquier NPC o entidad editada a **JSON** (con sus comercios, páginas 
 
 ### Para el administrador
 
-En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por jugador, ranuras de inventario, qué pueden personalizar los jugadores y qué entidades pueden elegir, la **receta** del objeto Generar comerciante (editable, con una por defecto), ocultar la pestaña Economía, las plantillas y la lista de comerciantes con un botón para ir. En **Misiones aleatorias**: misiones contra jugadores, cuántas a la vez, cuántas en el tablero, cada cuánto se renueva y el **editor de tipos y rarezas** (se guarda en `config/mochos_npcs/npcs-misiones.json`). En **Modelos Blockbench**, los modelos subidos para los NPCs, para subir más o borrarlos. Comandos: `/npcs huevo [jugadores] [cantidad]`, `/npcs misiones recargar` y `/npcs misiones reiniciar <jugadores>`.
+En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por jugador, ranuras de inventario, qué pueden personalizar los jugadores y qué entidades pueden elegir, la **receta** del objeto Generar comerciante (editable, con una por defecto), ocultar la pestaña Economía, las plantillas y la lista de comerciantes con un botón para ir. En **Misiones aleatorias**: misiones contra jugadores, cuántas a la vez, cuántas en el tablero, cada cuánto se renueva y el **editor de tipos y rarezas** (se guarda en `config/mochos_npcs/npcs-misiones.json`). En **Modelos Blockbench**, los modelos subidos para los NPCs, para subir más o borrarlos, y en **Personajes de Mochos**, los personajes. Comandos: `/npcs huevo [jugadores] [cantidad]`, `/npcs misiones recargar` y `/npcs misiones reiniciar <jugadores>`.
 
 ### Instalación
 
