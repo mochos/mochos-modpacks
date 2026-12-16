@@ -1,5 +1,5 @@
 {
-  "version": "4.14.0",
+  "version": "4.15.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -98,12 +98,6 @@
       "name": "EMF Compat: Core",
       "url": "https://modrinth.com/mod/emf-compat-core",
       "icon": "https://cdn.modrinth.com/data/hbGct5uU/e7956dddcb266c091c03b04435edd8f9bd80581f_96.webp",
-      "platform": "modrinth"
-    },
-    {
-      "name": "Emotecraft",
-      "url": "https://modrinth.com/mod/emotecraft",
-      "icon": "https://cdn.modrinth.com/data/pZ2wrerK/eed7e2c9851392e5879c7d7cb763f142f124e6d2_96.webp",
       "platform": "modrinth"
     },
     {
@@ -302,7 +296,7 @@
       "name": "mochos_trabajos-0.7.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochoscedula-1.3.0-MC1.21.1-neoforge21.1.248"
+      "name": "mochoscedula-1.4.0-MC1.21.1-neoforge21.1.248"
     },
     {
       "name": "Modern Apple Cows",

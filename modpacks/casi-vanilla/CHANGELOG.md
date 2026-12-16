@@ -1,3 +1,10 @@
+## 4.15.0
+
+- Quitado **Emotecraft** con sus 195 emotes: los emotes ahora son los de **Mochos Cédula** (tecla N), que acompañan la cara de los personajes. La tecla B queda libre.
+- Actualizado **Mochos Cédula** a 1.4.0: **ajustes de los emotes** (pasar o no a tercera persona, cuánto puedes alejarte antes de que se corten y si agacharte los corta).
+- Actualizado **Traveler's Backpack** a 10.1.43.
+- Ahora son 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.14.0
 
 - Actualizado **Mochos NPCs** a 0.14.0: los NPCs pueden llevar un **personaje de mochos.xyz** con cara animada (parpadea, mira y mueve la boca al hablar), con su atuendo y una expresión fija o natural.
