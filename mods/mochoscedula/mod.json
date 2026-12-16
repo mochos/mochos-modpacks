@@ -18,6 +18,14 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.4.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.4.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-16",
+      "changelog": "- **Ajustes de los emotes** (*Mis emotes → Ajustes*, o la configuración del mod): pasar o no a tercera persona al hacer un emote, cuántos bloques puedes alejarte antes de que se corte (en 0, como hasta ahora, se corta en cuanto te mueves) y si agacharte lo corta. Se guardan por jugador en `config/mochoscedula-client.toml`."
+    },
+    {
       "file": "builds/mochoscedula-1.3.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.3.0",
       "minecraft": ["1.21.1"],
