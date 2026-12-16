@@ -1,7 +1,7 @@
 ## 4.16.0
 
 - Actualizado **Mochos Cédula** a 1.5.0: las **prendas 3D** de los personajes de mochos.xyz (orejas, accesorios…) se ven en el juego, con su variante y sus colores.
-- Los emotes ya no se cortan al moverte un poco: solo al alejarte 16 bloques, al agacharte o al recibir daño.
+- Los emotes ya no se cortan en cuanto te mueves: puedes alejarte hasta 16 bloques de donde empezaste.
 - Actualizados **Entity Texture Features** a 7.2.10 y **Polytone** a 5.3.10.
 - Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
 
