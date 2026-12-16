@@ -18,6 +18,14 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.5.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.5.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-16",
+      "changelog": "- **Modelos 3D de las prendas:** las orejas, accesorios y demás prendas con modelo 3D de los personajes de mochos.xyz se ven en el juego, con la variante y los colores elegidos. Siguen las animaciones y los emotes, y también aparecen en primera persona, en el inventario, en el selector y en la pantalla de título. Los personajes que ya las llevaban hay que volver a guardarlos una vez en la web."
+    },
+    {
       "file": "builds/mochoscedula-1.4.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.4.0",
       "minecraft": ["1.21.1"],
