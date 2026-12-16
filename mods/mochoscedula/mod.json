@@ -18,6 +18,14 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.6.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.6.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-16",
+      "changelog": "- **Caras según la situación:** los personajes de mochos.xyz ponen cara de pelea al dar o recibir un golpe (unos segundos), un gesto de dolor con cada daño, mofletes hinchados bajo el agua, susto al caer más de 3 bloques y ojos cerrados con baba al dormir. Si hablas con Simple Voice Chat, la boca se mueve también con esas caras (menos dormido y en el gesto de dolor). Se ven en todos los jugadores, en cualquier servidor. Un emote con expresión va por delante.\n- Se pueden apagar en *Mis emotes → Ajustes* (**Caras según la situación**); solo cambia cómo los ves tú.\n- Necesita que la cara del personaje se haya vuelto a generar en la web; mientras tanto se ve la cara de siempre."
+    },
+    {
       "file": "builds/mochoscedula-1.5.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.5.0",
       "minecraft": ["1.21.1"],
