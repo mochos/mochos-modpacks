@@ -1,3 +1,9 @@
+## 4.17.0
+
+- Actualizado **Mochos Cédula** a 1.6.0: los personajes de mochos.xyz ponen **caras según la situación** (pelea al golpear, dolor al recibir daño, mofletes bajo el agua, susto al caer, dormidos con baba). Se pueden apagar en *Mis emotes → Ajustes*.
+- Actualizado **Mochos Esenciales** a 0.43.1: las criaturas, barcas y vagonetas que cruzan un portal ya no se vuelven **invisibles** para quien está al otro lado.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.16.0
 
 - Actualizado **Mochos Cédula** a 1.5.0: las **prendas 3D** de los personajes de mochos.xyz (orejas, accesorios…) se ven en el juego, con su variante y sus colores.
