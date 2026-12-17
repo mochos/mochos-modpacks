@@ -18,6 +18,14 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.7.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.7.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-17",
+      "changelog": "- **Interfaz nueva**, con el estilo de Mochos Esenciales: selector de skins y capas (cuadrícula con desplazamiento), cuentas, configuración, **Mis emotes**, ajustes de emotes y la rueda.\n- **Pestañas como en el launcher:** el selector tiene ahora **Personajes**, **Emotes** y **Capas**; la pestaña Emotes es *Mis emotes* (ordenar, ocultar, buscar e importar).\n- **Buscador** en *Mis emotes* (sin importar mayúsculas ni tildes); se puede reordenar también mientras se busca.\n- **Cambios del launcher al momento** (launcher 1.12.0): al guardar un personaje en el editor o cambiar el principal, el atuendo o la capa en el launcher, tu skin se recarga sola (y los demás del servidor la ven). Ya no hace falta «Recargar».\n- **Biblioteca de emotes del launcher** (launcher 1.12.0): abierto desde el launcher, tus emotes son los de tu cuenta, compartidos por todas las instancias y guardados en mochos.xyz si tienes sesión. Lo que importas, borras u ordenas en el juego se guarda allí, y lo que cambias en el launcher llega al momento. Los emotes que tenías en `config/mochoscedula/emotes` se pasan a la biblioteca la primera vez (la carpeta queda como `emotes-migrados`). Con la biblioteca, cada cuenta puede tener hasta 30 emotes propios de hasta 256 KB."
+    },
+    {
       "file": "builds/mochoscedula-1.6.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.6.0",
       "minecraft": ["1.21.1"],
