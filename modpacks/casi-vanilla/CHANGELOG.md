@@ -1,3 +1,9 @@
+## 4.18.0
+
+- Actualizado **Mochos Esenciales** a 0.43.2: los **terrenos**, la niebla de guerra, los waypoints compartidos y los jugadores del grupo vuelven a salir en el **mapa** de Diorama, y Jade dice bien el nombre de las monedas.
+- Actualizado **Mochos Scripts** a 0.9.0: los scripts del servidor pueden añadir **teclas propias** sin reiniciar (cada jugador las cambia en Configuración → Teclas del servidor) y empujar o atraer entidades y objetos del suelo.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.17.0
 
 - Actualizado **Mochos Cédula** a 1.6.0: los personajes de mochos.xyz ponen **caras según la situación** (pelea al golpear, dolor al recibir daño, mofletes bajo el agua, susto al caer, dormidos con baba). Se pueden apagar en *Mis emotes → Ajustes*.
