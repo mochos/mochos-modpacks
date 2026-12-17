@@ -19,6 +19,8 @@
     "images/222-scripts-objetos-guardados.webp",
     "images/266-scripts-mensaje-grande.webp",
     "images/124-texto-enriquecido-titulos-y-chat.webp",
+    "images/365-scripts-teclas.webp",
+    "images/366-scripts-teclas-controles.webp",
     "images/269-scripts-panel.webp",
     "images/270-scripts-mensaje-directo.webp",
     "images/271-scripts-panel-resonancia.webp",
@@ -31,6 +33,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_scripts-0.9.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.9.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-17",
+      "changelog": "Necesita Mochos Esenciales 0.43.2 o posterior.\n\n- **Teclas del servidor.** Un script puede añadir teclas propias, sin reiniciar ni el juego ni el servidor: al guardar o recargar el script, los jugadores conectados las reciben al momento.\n  - `al pulsar la tecla \"Abrir la tienda\" por defecto \"J, K\":` (`on key press … default …`). Se sugiere una tecla o varias: se usa la primera libre y, si todas están ocupadas, queda sin asignar. Vale `R`, `F6`, `Ratón 4`, `Ctrl+G`, `Mayús+G`, `Alt+G`…\n  - `al soltar la tecla \"…\":` (`on key release …`) con `segundos pulsada`, para habilidades que se cargan.\n  - `tecla \"…\" de jugador` (`key … of …`) da la tecla que tiene puesta cada jugador, para escribirla en un texto.\n  - La opción `teclas: <título>` pone nombre al grupo de teclas del script.\n- **Cada jugador elige sus teclas** en Configuración → **Teclas del servidor**, o con el botón nuevo de la pantalla Controles de Minecraft. Se guardan en su PC, por servidor. Avisa si la tecla ya la usan Minecraft, otro mod u otro script; y al revés: Controles marca en rojo las teclas que también usa el servidor, y avisa al cerrarla.\n- La primera vez que un jugador recibe teclas nuevas, un aviso le dice cuáles son y dónde se cambian.\n- El cliente solo envía el nombre de las teclas de los scripts, nunca lo demás que se pulsa, y no con el chat o una pantalla abierta. El servidor comprueba cada una y limita cuántas acepta por segundo.\n- Mover entidades y **objetos del suelo**: `empujar a … lejos de <ubicación> con fuerza 0.8` y `atraer a … hacia <ubicación>`. `<entidad> tiene la etiqueta \"…\"` reconoce las etiquetas de `/tag`.\n- Ejemplo nuevo: `teclas.msk`. Los jugadores necesitan esta versión para usar las teclas; lo demás no cambia.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.43.2", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_scripts-0.8.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.8.1",

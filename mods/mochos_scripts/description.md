@@ -14,10 +14,11 @@ comando /curar [<jugador>]:
 ### Qué se puede hacer
 
 - **Eventos:** entrar y salir, chat (se puede cancelar o cambiar), romper y colocar bloques, clics en bloques, ítems y entidades, morir, recibir daño (se puede cambiar el daño), aparecer mobs, soltar y recoger ítems, comer, subir de nivel y las ventas de la tienda.
+- **Teclas propias** que llegan a los jugadores sin reiniciar nada, y que cada uno cambia a su gusto.
 - **Comandos propios** con argumentos (texto, número, entero, jugador, mundo; opcionales), permisos, alias y espera entre usos.
 - **Tareas periódicas** (`cada 10 minutos:`) y **a una hora del día** (`a las 18:00:`), y `esperar` sin congelar el servidor.
 - **Variables** que se guardan con el mundo, variables locales y **listas**, **funciones** reutilizables entre scripts, condiciones con `y`, `o` y `no`, y bucles.
-- **Mobs y entidades:** generar, nombrar, equipar, efectos de poción, salud, fuego, empujar, rayos y explosiones.
+- **Mobs y entidades:** generar, nombrar, equipar, efectos de poción, salud, fuego, empujar y atraer (también objetos del suelo), rayos y explosiones.
 - **Ítems** con nombre y descripción de colores, inventarios, **sonidos** y **partículas**.
 - **Menús de cofre** con botones que ejecutan código al hacer clic, y **paneles** con la interfaz de Mochos (textos, imágenes, ítems, barras, campos y botones con icono).
 - **Mensajes directos** como un personaje y el **progreso de los jugadores en un archivo** `.datos.yml`.
@@ -65,6 +66,20 @@ comando /progreso:
                     cerrar el panel de jugador
 ```
 
+### Teclas del servidor
+
+Un script puede añadir **teclas**: al guardarlo, los jugadores conectados las tienen al momento, **sin reiniciar el juego ni el servidor**.
+
+```
+al pulsar la tecla "Abrir la tienda" por defecto "J, K":
+    abrir panel "&6Tienda" a jugador:
+        texto "&7¡Hola, %jugador%!"
+```
+
+- Se usa la **primera tecla libre** de las sugeridas; valen combinaciones con Ctrl, Mayús y Alt y los botones del ratón.
+- Cada jugador las cambia en **Configuración → Teclas del servidor** o desde **Controles** de Minecraft, y las dos pantallas avisan si una tecla está repetida.
+- `al soltar la tecla` con `segundos pulsada` sirve para habilidades que se cargan.
+
 ### Mensajes de personajes y progreso en un archivo
 
 - `enviar mensaje directo "Te espero junto al faro." a jugador como "Maestra Ilvane" con icono amethyst_shard` escribe en el chat de Mochos Esenciales **como un personaje**: abre su conversación, queda en el historial y llega aunque el jugador esté desconectado.
@@ -94,16 +109,16 @@ Para los administradores: todos los scripts por **carpetas**, su estado (cargado
 
 ### Para empezar
 
-Trae **once scripts de ejemplo** (deshabilitados) en `config/mochos_scripts/scripts/ejemplos`: bienvenida, comandos, eventos, variables, bucles, funciones, una tienda con menú, anuncios, un jefe zombi, objetos personalizados (con los de Mochos Forja) y el mismo lenguaje en inglés. La referencia completa está en `config/mochos_scripts/REFERENCIA.md`.
+Trae **doce scripts de ejemplo** (deshabilitados) en `config/mochos_scripts/scripts/ejemplos`: bienvenida, comandos, eventos, variables, bucles, funciones, una tienda con menú, anuncios, un jefe zombi, teclas propias, objetos personalizados (con los de Mochos Forja) y el mismo lenguaje en inglés. La referencia completa está en `config/mochos_scripts/REFERENCIA.md`.
 
 ### Instalación
 
 | Dónde | ¿Necesario? |
 |---|---|
 | Servidor | **Obligatorio** |
-| Cliente | **Obligatorio** (para la pestaña Scripts; los jugadores sin el addon ven igual los menús y mensajes) |
+| Cliente | **Obligatorio** (para la pestaña Scripts, las teclas y los paneles; los jugadores sin el addon ven igual los menús y mensajes) |
 
-Requiere **Mochos Esenciales 0.42.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos, y **Mochos Trabajos 0.7.0 o posterior** para sus niveles y experiencia.
+Requiere **Mochos Esenciales 0.43.2 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos, y **Mochos Trabajos 0.7.0 o posterior** para sus niveles y experiencia.
 
 - Scripts: `config/mochos_scripts/scripts/**/*.msk` (un `-` delante del nombre lo deshabilita).
 - Editor web: puerto **8124** (`config/mochos_scripts-common.toml`); cada enlace lleva un token que caduca.
