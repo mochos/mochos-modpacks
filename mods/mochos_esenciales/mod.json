@@ -127,6 +127,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.43.2-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.43.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-17",
+      "changelog": "- **Compatible con Diorama 0.14.0.** Con esa versión no salía en el mapa ni en el minimapa nada de lo que añade el mod: ni los terrenos, ni la niebla de guerra, ni los waypoints compartidos, ni los jugadores de los grupos.\n- **Corregido:** Jade (y otros mods que muestran el nombre de un bloque) decía «Pila de {coins}» al mirar las pilas, bolsas y cajas colocadas. Ahora sale el nombre de la moneda del servidor: «Pila de ceitiles».",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "Yy4C9tjR", "name": "Diorama 0.14.0" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.43.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.43.1",
       "minecraft": ["1.21.1"],
