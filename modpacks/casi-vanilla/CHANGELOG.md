@@ -1,3 +1,9 @@
+## 4.19.0
+
+- Actualizado **Mochos Cédula** a 1.7.0: **interfaz nueva** con pestañas Personajes, Emotes y Capas, buscador en *Mis emotes*, y con el launcher 1.12.0 los cambios de tu personaje llegan **al momento** y tus emotes se comparten entre instancias.
+- Las teclas de los poderes de mc.mochos.xyz vienen en el **teclado numérico** (7 y 8), para no chocar con otras teclas.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.18.0
 
 - Actualizado **Mochos Esenciales** a 0.43.2: los **terrenos**, la niebla de guerra, los waypoints compartidos y los jugadores del grupo vuelven a salir en el **mapa** de Diorama, y Jade dice bien el nombre de las monedas.
