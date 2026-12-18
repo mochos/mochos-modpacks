@@ -1,4 +1,4 @@
-**Mochos Forja** es un addon de [Mochos Esenciales](https://mochos.xyz) para crear los items, las armas, las prendas, los objetos y las recetas de tu servidor sin comandos. Añade la pestaña **Forja** para administradores: pon un objeto en la ranura y una **barra lateral** agrupa todas las opciones para personalizarlo (Básico, Aspecto, Efectos y Avanzado), con una vista previa de cómo lo verán los jugadores. Sin objeto, la Forja explica cómo empezar. Arriba tiene las pestañas **Objeto**, **Modelos**, **Recetas**, **Curios** (si está instalado) y **Guardados**, y un interruptor de **modo avanzado** para ver los datos NBT y los ids.
+**Mochos Forja** es un addon de [Mochos Esenciales](https://mochos.xyz) para crear los items, las armas, las prendas, los objetos y las recetas de tu servidor sin comandos. Añade la pestaña **Forja** para administradores: pon un objeto en la ranura y una **barra lateral** agrupa todas las opciones para personalizarlo (Básico, Aspecto, Efectos y Avanzado), con una vista previa de cómo lo verán los jugadores. Sin objeto, la Forja explica cómo empezar. Arriba tiene las pestañas **Objeto**, **Modelos**, **Criaturas**, **Recetas**, **Curios** (si está instalado) y **Guardados**, y un interruptor de **modo avanzado** para ver los datos NBT y los ids.
 
 ### Qué se puede personalizar
 
@@ -27,7 +27,23 @@ Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el jueg
 - **Prenda:** sombreros, camisetas, pantalones o botas para la cabeza, el torso, las piernas o los pies. En la **ranura de armadura** (se dibuja en lugar de la armadura y protege lo que le pongas en Atributos) o **cosmética**, encima de la armadura, en el **Vestuario** (pestaña para todos los jugadores o `/vestuario`) o en las ranuras de **Curios**. Los grupos `cabeza`, `cuerpo`, `brazo_derecho`… (o `head`, `body`, `right_arm`…) siguen esa parte del cuerpo al andar: una camiseta mueve las mangas con los brazos.
 - **Objeto colocable:** decoración, peluches o estatuas que se colocan mirando al jugador y al romperlos devuelven el mismo item. Colisión a elegir: ninguna, la forma del modelo o bloque completo, y **sonido** a elegir (madera, cristal, piedra, metal, lana, farol…). Respeta los terrenos y protecciones. Las texturas semitransparentes por las dos caras se ven como **cristal**: el líquido de un vaso se ve a través. Puede tener **asientos** (sillas, bancos o sofás de varias plazas): clic derecho para sentarse en el libre más cercano y Mayús para levantarse; cada uno con su posición y orientación libre o fija (el cuerpo mira hacia un ángulo del objeto y la cámara gira solo los grados que elijas), con vista previa. Los objetos más grandes que un bloque se apuntan, se usan y se rompen desde cualquiera de sus partes.
 
+Los objetos y las herramientas **se agarran por el extremo o por el centro**: una lanza o una espada de doble hoja se empuña por la mitad.
+
 Cada modelo puede tener además un **icono de inventario**: una imagen PNG plana, como las armaduras, que se ve en los inventarios mientras el modelo se sigue viendo en la mano, el cuerpo y el mundo. El icono es parte del modelo: se cambia o se quita desde su engranaje y se borra con él.
+
+### Criaturas
+
+La pestaña **Criaturas** crea animales y monstruos nuevos. Cada uno copia el comportamiento de un mob de Minecraft que eliges (gallina, vaca, cerdo, oveja, conejo, zorro, lobo, gato, loro, caballo, abeja, zombi, esqueleto, araña o slime) y le cambias lo demás:
+
+- **Cuerpo:** su **modelo de Blockbench** con sus animaciones (se sube desde el PC), variantes al azar, tamaño, nombre visible, brillo y su **huevo de generación** con sus colores.
+- **Comportamiento:** pacífico, neutral u hostil; **qué hace al ser atacado** (nada, huir o contraatacar); velocidad, daño por caída, **bajar planeando** como una gallina, inmune al fuego, arder al sol.
+- **Estadísticas:** vida, daño, armadura, empuje y distancia a la que sigue al jugador.
+- **Botín:** objetos de Minecraft, de otros mods o **de la Forja**, con cantidad y probabilidad; experiencia; y **objetos que produce** cada cierto tiempo, como los huevos de la gallina.
+- **Aparición natural:** biomas o grupos de biomas, frecuencia, tamaño del grupo, de día o de noche y un límite; también aparecen al generarse el terreno nuevo.
+- **Cría, doma y montura:** con qué objeto se cría o se doma, si sigue a quien lo lleva y si se monta.
+- **Sonidos:** normal, al ser golpeado, al morir y pasos: los del mob base, cualquiera del juego o **subidos desde el PC** (OGG, MP3, WAV).
+
+Desde el editor se toma su huevo o se invoca delante de ti, y viajan en los **paquetes de contenido** de Mochos Esenciales. Comando `/forja criatura lista|huevo|invocar`.
 
 ### Discos de música y cuadros
 
@@ -57,7 +73,7 @@ Con **Curios** instalado, la pestaña **Curios** crea y quita **tipos de ranura*
 
 ### Objetos guardados
 
-En la pestaña **Guardados** quedan los items que crees, para sacarlos o dárselos a un jugador cuando quieras, con buscador y filtros por tipo (armas y herramientas, prendas, comida y pociones, colocables…). Con el lápiz vuelven a la Forja para **editarlos** y «Guardar los cambios» los actualiza. Cada copia lleva una **marca invisible** con su nombre: **Mochos Scripts** la usa para dar, quitar y reconocer los objetos guardados aunque se gasten, se renombren o se encanten. También con comandos:
+En la pestaña **Guardados** quedan los items que crees, para sacarlos o dárselos a un jugador cuando quieras, con buscador y filtros por tipo (armas y herramientas, prendas, comida y pociones, colocables…). Los guardados y los modelos se agrupan en **desplegables por categoría** (por ejemplo, el paquete de contenido del que vienen) **o por tipo**. Con el lápiz vuelven a la Forja para **editarlos** y «Guardar los cambios» los actualiza. Cada copia lleva una **marca invisible** con su nombre: **Mochos Scripts** la usa para dar, quitar y reconocer los objetos guardados aunque se gasten, se renombren o se encanten. También con comandos:
 
 - `/forja`: abre la Forja.
 - `/forja dar <jugador> <item> [cantidad]`
@@ -75,7 +91,7 @@ Los objetos guardados se guardan, cargan y comparten como JSON desde **Administr
 
 Requiere **Mochos Esenciales 0.42.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**. Opcional: **Curios** para llevar las prendas cosméticas en sus ranuras y crear ranuras propias.
 
-Solo los administradores (op con el modo admin) pueden usar la Forja; el Vestuario y Mis cuadros son para todos los jugadores. Los cuadros de jugadores se guardan en `config/mochos_forja/cuadros-jugadores.json`.
+Solo los administradores (op con el modo admin) pueden usar la Forja; el Vestuario y Mis cuadros son para todos los jugadores. Los cuadros de jugadores se guardan en `config/mochos_forja/cuadros-jugadores.json`, las criaturas en `config/mochos_forja/criaturas.json` y las categorías de los guardados en `config/mochos_forja/categorias.json`.
 
 ### Otros addons de Mochos Esenciales
 

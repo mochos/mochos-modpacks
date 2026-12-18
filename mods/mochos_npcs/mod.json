@@ -67,6 +67,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_npcs-0.14.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.14.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-18",
+      "changelog": "Necesita Mochos Esenciales 0.43.0 o posterior.\n\n- **Actualizar un paquete de contenido cambia la skin de sus NPC.** Si la versión nueva del paquete trae otra skin (o un personaje de mochos.xyz con cara animada), el NPC que el paquete ya había puesto en el mundo la toma y se queda donde estaba. Si un administrador le había cambiado la skin, conserva la suya.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.43.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_npcs-0.14.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.14.0",
       "minecraft": ["1.21.1"],

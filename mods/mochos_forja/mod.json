@@ -25,6 +25,15 @@
     "images/355-forja-asientos-sofa.webp",
     "images/356-forja-asientos-editor.webp",
     "images/357-forja-asientos-orientacion.webp",
+    "images/368-forja-criaturas-lista.webp",
+    "images/370-forja-awebo-en-la-nieve.webp",
+    "images/371-forja-criatura-basico.webp",
+    "images/372-forja-criatura-comportamiento.webp",
+    "images/373-forja-criatura-aparicion.webp",
+    "images/374-forja-criatura-sonidos.webp",
+    "images/369-paquete-criaturas-de-mochos.webp",
+    "images/367-forja-guardados-por-categoria.webp",
+    "images/375-forja-agarre-por-el-centro.webp",
     "images/342-forja-bebidas-cristal.webp",
     "images/136-forja-discos.webp",
     "images/135-forja-cuadros.webp",
@@ -52,6 +61,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.14.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.14.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-18",
+      "changelog": "Necesita Mochos Esenciales 0.42.1 o posterior.\n\n- **Pestaña Criaturas: animales y monstruos nuevos.** Cada criatura copia el comportamiento de un mob de Minecraft (gallina, vaca, cerdo, oveja, conejo, zorro, lobo, gato, loro, caballo, abeja, zombi, esqueleto, araña o slime) con su **modelo de Blockbench** animado, y se le cambia lo demás: vida, daño, armadura, velocidad, **qué hace al ser atacado** (nada, huir o contraatacar), daño por caída, **bajar planeando**, variantes y tamaño.\n- **Botín y producción:** objetos de Minecraft, de otros mods o de la Forja con cantidad y probabilidad, experiencia, y objetos que produce cada cierto tiempo.\n- **Aparición natural** por biomas, de día o de noche, con frecuencia, grupos y límite; también al generarse el terreno nuevo.\n- **Cría, doma, tentación y montura** con el objeto que elijas; **sonidos** del juego o **subidos desde el PC** (OGG, MP3, WAV); animaciones y **huevo de generación**. Viajan en los paquetes de contenido. Comando `/forja criatura`.\n- **Categorías:** los modelos y los objetos guardados se agrupan en desplegables por categoría (por ejemplo, el paquete del que vienen) o por tipo. Actualizar un paquete conserva lo instalado.\n- **Se agarra por el extremo o por el centro:** ajuste de los modelos para lanzas y espadas de doble hoja.\n- **Sonidos sueltos** en Modelos, para las criaturas.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.13.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.13.0",
