@@ -1,3 +1,9 @@
+## 4.21.0
+
+- Actualizado **Mochos Forja** a 0.15.0: las criaturas pueden basarse en **cualquiera de los 79 mobs** del juego (peces, aldeanos, gólems, illagers, el warden…), sus **crías crecen** poco a poco y ya no se convierten en otro mob.
+- Actualizado **Wakes** a 1.4.2.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.20.0
 
 - Actualizado **Mochos Forja** a 0.14.0: pestaña **Criaturas** para crear animales y monstruos con modelo de Blockbench, botín, aparición natural, cría y montura; **categorías** en modelos y objetos, y armas que se agarran por el centro.
