@@ -1,3 +1,10 @@
+## 4.20.0
+
+- Actualizado **Mochos Forja** a 0.14.0: pestaña **Criaturas** para crear animales y monstruos con modelo de Blockbench, botín, aparición natural, cría y montura; **categorías** en modelos y objetos, y armas que se agarran por el centro.
+- Actualizado **Mochos NPCs** a 0.14.1: al actualizar un paquete de contenido, sus NPC toman la skin nueva.
+- Actualizado **Fusion** a 1.3.18.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.19.0
 
 - Actualizado **Mochos Cédula** a 1.7.0: **interfaz nueva** con pestañas Personajes, Emotes y Capas, buscador en *Mis emotes*, y con el launcher 1.12.0 los cambios de tu personaje llegan **al momento** y tus emotes se comparten entre instancias.
