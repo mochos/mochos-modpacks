@@ -26,6 +26,10 @@
     "images/356-forja-asientos-editor.webp",
     "images/357-forja-asientos-orientacion.webp",
     "images/368-forja-criaturas-lista.webp",
+    "images/376-forja-criatura-base-ventana.webp",
+    "images/379-forja-todas-las-bases.webp",
+    "images/378-forja-crias-crecen.webp",
+    "images/377-forja-criatura-base-vista-previa.webp",
     "images/370-forja-awebo-en-la-nieve.webp",
     "images/371-forja-criatura-basico.webp",
     "images/372-forja-criatura-comportamiento.webp",
@@ -61,6 +65,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.15.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.15.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-18",
+      "changelog": "Necesita Mochos Esenciales 0.42.1 o posterior.\n\n- **Criaturas basadas en cualquier mob de Minecraft.** «Basada en» abre una ventana con buscador y el huevo de cada uno, con los **79 mobs con vida** del juego: animales, peces, aldeanos, gólems, illagers, monstruos del Nether y del End, el warden… Solo quedan fuera el dragón del End, el Wither y el gigante. Cada base se mueve, vuela, nada y pelea como su mob; las de agua aparecen en el agua.\n- **Las crías crecen:** las crías de una criatura con modelo propio nacen a la mitad de su tamaño y crecen poco a poco hasta ser adultas.\n- **Una criatura ya no se convierte en otro mob** (zombi en ahogado, aldeano en bruja por un rayo…).\n- Aviso cuando una criatura se doma y se cría con el mismo objeto.\n- La vista previa del editor muestra el mob base girando cuando la criatura no tiene modelo propio.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.14.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.14.0",

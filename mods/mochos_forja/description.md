@@ -33,14 +33,14 @@ Cada modelo puede tener además un **icono de inventario**: una imagen PNG plana
 
 ### Criaturas
 
-La pestaña **Criaturas** crea animales y monstruos nuevos. Cada uno copia el comportamiento de un mob de Minecraft que eliges (gallina, vaca, cerdo, oveja, conejo, zorro, lobo, gato, loro, caballo, abeja, zombi, esqueleto, araña o slime) y le cambias lo demás:
+La pestaña **Criaturas** crea animales y monstruos nuevos. Cada uno copia el comportamiento de un mob de Minecraft que eliges en una ventana con buscador entre los **79 mobs con vida** del juego (animales, peces, aldeanos, gólems, illagers, monstruos del Nether y del End…; sin el dragón, el Wither ni el gigante) y le cambias lo demás:
 
 - **Cuerpo:** su **modelo de Blockbench** con sus animaciones (se sube desde el PC), variantes al azar, tamaño, nombre visible, brillo y su **huevo de generación** con sus colores.
 - **Comportamiento:** pacífico, neutral u hostil; **qué hace al ser atacado** (nada, huir o contraatacar); velocidad, daño por caída, **bajar planeando** como una gallina, inmune al fuego, arder al sol.
 - **Estadísticas:** vida, daño, armadura, empuje y distancia a la que sigue al jugador.
 - **Botín:** objetos de Minecraft, de otros mods o **de la Forja**, con cantidad y probabilidad; experiencia; y **objetos que produce** cada cierto tiempo, como los huevos de la gallina.
 - **Aparición natural:** biomas o grupos de biomas, frecuencia, tamaño del grupo, de día o de noche y un límite; también aparecen al generarse el terreno nuevo.
-- **Cría, doma y montura:** con qué objeto se cría o se doma, si sigue a quien lo lleva y si se monta.
+- **Cría, doma y montura:** con qué objeto se cría o se doma, si sigue a quien lo lleva y si se monta. Las crías de una criatura con modelo propio nacen pequeñas y **crecen** hasta ser adultas.
 - **Sonidos:** normal, al ser golpeado, al morir y pasos: los del mob base, cualquiera del juego o **subidos desde el PC** (OGG, MP3, WAV).
 
 Desde el editor se toma su huevo o se invoca delante de ti, y viajan en los **paquetes de contenido** de Mochos Esenciales. Comando `/forja criatura lista|huevo|invocar`.
