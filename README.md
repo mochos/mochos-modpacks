@@ -272,7 +272,10 @@ node scripts/tester-hash.mjs lorspi             # cuenta de Microsoft: busca su 
 node scripts/tester-hash.mjs --discord lorspi   # cuenta de Discord: el nombre que reclamó en mochos.xyz
 ```
 
-y pega el hash en `testers`. Valen **cuentas de Microsoft** y **de Discord** (launcher 1.5 o
+y pega el hash en `testers`. También se pueden agregar desde el panel de administración de mochos.xyz
+(**/cuenta/admin → Permisos → Desarrolladores del launcher**) buscando una cuenta que ya exista, sin tocar
+el repositorio: el launcher 1.12.3 o posterior junta esa lista (`mochos.xyz/api/desarrollo`, los mismos
+hashes) con la de este archivo. Valen **cuentas de Microsoft** y **de Discord** (launcher 1.5 o
 posterior). Con Discord, el launcher comprueba con la sesión de mochos.xyz de esa cuenta que el
 nombre lo reclamó esa cuenta de Discord: si otra persona se queda con el nombre, pasa a tener el
 acceso, así que quita el hash si alguien suelta su nombre. Una cuenta offline nunca vale: puede
