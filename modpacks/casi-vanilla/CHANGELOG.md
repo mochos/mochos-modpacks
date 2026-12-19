@@ -1,3 +1,8 @@
+## 4.22.0
+
+- Actualizado **Mochos Cédula** a 1.8.0: **AFK**. Tras 5 minutos sin tocar nada, o con `/afk`, tu personaje se queda dormido de pie (ojos entrecerrados, moco de burbuja que se hincha y deshincha, hombros caídos y la cabeza ladeada) con una etiqueta **AFK** sobre el nombre que ven todos. Al moverte, vuelves.
+- Siguen siendo 101 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.21.0
 
 - Actualizado **Mochos Forja** a 0.15.0: las criaturas pueden basarse en **cualquiera de los 79 mobs** del juego (peces, aldeanos, gólems, illagers, el warden…), sus **crías crecen** poco a poco y ya no se convierten en otro mob.
