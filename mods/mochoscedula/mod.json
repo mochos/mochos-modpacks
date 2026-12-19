@@ -18,6 +18,14 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.8.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.8.0",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "neoforge", "minVersion": "21.1.248"},
+      "date": "2026-12-19",
+      "changelog": "- **AFK:** tras 5 minutos sin tocar el teclado ni el ratón, o con **`/afk`**, tu personaje se queda dormido de pie: ojos entrecerrados que parpadean despacio, la boca medio abierta y un **moco de burbuja** que se hincha y deshincha al respirar, con los hombros caídos y la cabeza caída e inclinada hacia un lado. Al tocar cualquier tecla, hacer clic, mover el ratón o escribir en el chat, vuelves. `/afk` otra vez también lo quita.\n- Lo **ven todos** los jugadores del servidor (si el servidor tiene Cédula 1.8.0) con una pequeña etiqueta **«AFK»** sobre el nombre. Con Simple Voice Chat, si hablas estando AFK la burbuja revienta y la boca sigue tu voz.\n- La cara AFK es de los personajes del sistema nuevo guardados con la versión 6 del dibujo (mochos.xyz las regenera); la postura del cuerpo y la etiqueta, para todos.\n- Ajuste nuevo en la configuración del mod: **Minutos para quedar AFK** (0 = solo con `/afk`)."
+    },
+    {
       "file": "builds/mochoscedula-1.7.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.7.0",
       "minecraft": ["1.21.1"],
