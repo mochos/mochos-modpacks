@@ -1,5 +1,5 @@
 {
-  "version": "4.22.0",
+  "version": "4.23.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -257,10 +257,10 @@
       "name": "mochos_constructor-0.2.0-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_esenciales-0.43.2-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_esenciales-0.44.1-MC1.21.1-neoforge21.1.265"
     },
     {
-      "name": "mochos_forja-0.15.0-MC1.21.1-neoforge21.1.265"
+      "name": "mochos_forja-0.16.0-MC1.21.1-neoforge21.1.265"
     },
     {
       "name": "mochos_mapaweb-0.10.1-MC1.21.1-neoforge21.1.265"
@@ -419,6 +419,12 @@
       "name": "Tom's Simple Storage Mod",
       "url": "https://modrinth.com/mod/toms-storage",
       "icon": "https://cdn.modrinth.com/data/XZNI4Cpy/1949d7adbf962ac86912608edfb93fa5342bffd6_96.webp",
+      "platform": "modrinth"
+    },
+    {
+      "name": "TorchMaster",
+      "url": "https://modrinth.com/mod/torchmaster",
+      "icon": "https://cdn.modrinth.com/data/Tl8ESrhX/icon.png",
       "platform": "modrinth"
     },
     {

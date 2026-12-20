@@ -1,3 +1,11 @@
+## 4.23.0
+
+- Añadido **Torchmaster**: megaantorchas que evitan que aparezcan monstruos a su alrededor.
+- Actualizado **Mochos Esenciales** a 0.44.1: **Administración** renovada con barra lateral, buscador de ajustes y exportar/importar cada sección; **Configuración** por pestañas, y con shaders ya no desaparecen caras de los modelos detrás de un cristal.
+- Actualizado **Mochos Forja** a 0.16.0: **asientos de las criaturas** (propios o los de su mob base) y nuevos modelos de hojas.
+- Actualizados **Diorama** a 0.15.1, **Entity Model Features** a 3.3.17, **Entity Texture Features** a 7.2.11 y el shader **Blocky** a 0.7.1.
+- Ahora son 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.22.0
 
 - Actualizado **Mochos Cédula** a 1.8.0: **AFK**. Tras 5 minutos sin tocar nada, o con `/afk`, tu personaje se queda dormido de pie (ojos entrecerrados, moco de burbuja que se hincha y deshincha, hombros caídos y la cabeza ladeada) con una etiqueta **AFK** sobre el nombre que ven todos. Al moverte, vuelves.

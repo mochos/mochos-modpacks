@@ -8,7 +8,7 @@
 - **Animales:** ganado con genética real que hereda su pelaje al criar (Tom's Livestock Overhaul) y vacas de manzana.
 - **Aventura:** tablón de encargos con recompensas (Bountiful) y Tempad para viajar entre puntos guardados.
 - **Aviación:** Immersive Aircraft y Man of Many Planes.
-- **Calidad de vida:** mochilas de viaje, almacenamiento de Tom's Storage, tumbas al morir (Corpse), talado de árboles por partes (TreeChop), Jade, Roughly Enough Items, zoom y armadura cosmética.
+- **Calidad de vida:** mochilas de viaje, almacenamiento de Tom's Storage, tumbas al morir (Corpse), megaantorchas que evitan que aparezcan monstruos alrededor (Torchmaster), talado de árboles por partes (TreeChop), Jade, Roughly Enough Items, zoom y armadura cosmética.
 - **Visuales:** Fresh Animations, texturas conectadas (Continuity y Fusion), objetos en 3D, estelas en el agua, brillos y Distant Horizons para ver el horizonte a kilómetros.
 - **Sonido:** Sound Physics Remastered y chat de voz por proximidad con Simple Voice Chat.
 - **Emotes:** los de Mochos Cédula, con la tecla N: una rueda con 73 emotes que la cara de los personajes de mochos.xyz acompaña.
