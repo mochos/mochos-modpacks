@@ -62,6 +62,8 @@
     "images/335-controles-numero-escrito.webp",
     "images/106-configuracion-ocultar-pestanas.webp",
     "images/23-admin-precios-y-esperas-de-viajes.webp",
+    "images/344-admin-barra-lateral.webp",
+    "images/345-admin-buscar-ajustes.webp",
     "images/80-admin-comandos.webp",
     "images/72-admin-viajes-portales.webp",
     "images/82-admin-viajes-entidades.webp",
@@ -109,6 +111,7 @@
     "images/40-waypoint-compartir-grupo.webp",
     "images/41-mapa-waypoint-compartido.webp",
     "images/341-diorama-0-13-waypoints.webp",
+    "images/347-diorama-0-15-ajustes-espanol.webp",
     "images/38-configuracion-mapa.webp",
     "images/61-diorama-dibujo-sin-pestanas.webp",
     "images/43-brujula-grupo.webp",
@@ -126,6 +129,17 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.44.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.44.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-20",
+      "changelog": "- **Administración renovada.** Las secciones pasan de una fila de botones a una **barra a la izquierda agrupada** (Servidor, Jugadores, Mundo y economía, Chat y textos, Contenido y, al final, **Addons** con las secciones de cada addon instalado). Cada página tiene su título con icono, y al pasar el ratón por una sección se ve qué contiene.\n- **Buscador de ajustes** en Administración: escribe parte del nombre de un ajuste (sin importar tildes) y salen los que coinciden en todas las secciones, agrupados y con un enlace a su sección, para cambiarlos ahí mismo.\n- **Valores cambiados a la vista:** un ajuste distinto del valor por defecto lleva una marca azul y un botón que lo devuelve al valor por defecto (el aviso dice cuál es).\n- **Exportar e importar cada sección en JSON:** Módulos, General, Servidor (dificultad, PvP, MOTD y reglas del juego), Comandos, Viajes, Terrenos, Economía, Chat, Textos y Pestañas tienen Exportar e Importar. Los archivos se guardan en `config/mochos_esenciales/exportes/secciones/<sección>/`; se cargan añadiendo o reemplazando (los valores que no estén en el archivo vuelven a su valor por defecto) y se pueden borrar. «Abrir carpeta» abre la carpeta cuando el servidor está en el mismo equipo; también se pueden copiar archivos a mano y pulsar Refrescar.\n- **Configuración con pestañas a la izquierda:** Privacidad, Sonidos, Chat, Mapa, Interfaz, Brújula, Simple Voice Chat y una página por cada addon con ajustes, en vez de una sola lista larga.\n- **Compatible con Diorama 0.15.0 y 0.15.1** (terrenos, niebla de guerra, waypoints compartidos y jugadores de los grupos en el mapa y el minimapa).",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "SsfWJEVF", "name": "Diorama 0.15.1" }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.43.2-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.43.2",
