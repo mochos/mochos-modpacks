@@ -20,7 +20,7 @@
 
 ### Modelos de Blockbench: items, armas, prendas y objetos
 
-Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el juego lo dibuja directamente, **sin paquetes de recursos**, con cubos, mallas, grupos, **texturas animadas** (con la velocidad que elijas) y **texturas luminosas** (modo «Emissive» de Blockbench), que se ven encendidas de noche y brillan con shaders. Cada jugador lo descarga del servidor la primera vez y los cambios llegan a todos al momento. La pestaña **Modelos** explica cada tipo al subirlo y lista los modelos con filtros y buscador; desde un objeto, su página **Modelo** cambia el suyo con un clic. Cada modelo puede ser:
+Importa un proyecto de **Blockbench** (`.bbmodel`) o una **imagen PNG**: el juego lo dibuja directamente, **sin paquetes de recursos**, con cubos, mallas, grupos, **texturas animadas** (con la velocidad que elijas) y **texturas luminosas** (modo «Emissive» de Blockbench), que se ven encendidas de noche y brillan con shaders; con shaders, lo que queda detrás de una textura semitransparente se ve bien desde cualquier ángulo. Cada jugador lo descarga del servidor la primera vez y los cambios llegan a todos al momento. La pestaña **Modelos** explica cada tipo al subirlo y lista los modelos con filtros y buscador; desde un objeto, su página **Modelo** cambia el suyo con un clic. Cada modelo puede ser:
 
 - **Item:** cualquier item con tu modelo, en la mano, en el inventario, en el suelo y en marcos.
 - **Arma o herramienta:** elige el **tipo** (espada, hacha, pico, pala o azada) y el **material** (de madera a netherita). Se sostiene en diagonal como las del juego y el item pasa a ser esa herramienta (daño, velocidad, durabilidad y lo que mina) sin perder sus cambios. Ideal para armas hechas con un PNG plano.
@@ -40,7 +40,7 @@ La pestaña **Criaturas** crea animales y monstruos nuevos. Cada uno copia el co
 - **Estadísticas:** vida, daño, armadura, empuje y distancia a la que sigue al jugador.
 - **Botín:** objetos de Minecraft, de otros mods o **de la Forja**, con cantidad y probabilidad; experiencia; y **objetos que produce** cada cierto tiempo, como los huevos de la gallina.
 - **Aparición natural:** biomas o grupos de biomas, frecuencia, tamaño del grupo, de día o de noche y un límite; también aparecen al generarse el terreno nuevo.
-- **Cría, doma y montura:** con qué objeto se cría o se doma, si sigue a quien lo lleva y si se monta. Las crías de una criatura con modelo propio nacen pequeñas y **crecen** hasta ser adultas.
+- **Cría, doma y montura:** con qué objeto se cría o se doma, si sigue a quien lo lleva y si se monta, con **sus propios asientos** (hasta 16, o ninguno para que nadie la monte) editados sobre una vista previa como las sillas; los grupos «mount» o «asiento» del modelo se proponen como asientos. Las crías de una criatura con modelo propio nacen pequeñas y **crecen** hasta ser adultas.
 - **Sonidos:** normal, al ser golpeado, al morir y pasos: los del mob base, cualquiera del juego o **subidos desde el PC** (OGG, MP3, WAV).
 
 Desde el editor se toma su huevo o se invoca delante de ti, y viajan en los **paquetes de contenido** de Mochos Esenciales. Comando `/forja criatura lista|huevo|invocar`.

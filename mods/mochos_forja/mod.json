@@ -26,6 +26,9 @@
     "images/356-forja-asientos-editor.webp",
     "images/357-forja-asientos-orientacion.webp",
     "images/368-forja-criaturas-lista.webp",
+    "images/381-forja-criatura-asientos.webp",
+    "images/382-forja-criatura-dos-jinetes.webp",
+    "images/380-forja-shaders-antes-ahora.webp",
     "images/376-forja-criatura-base-ventana.webp",
     "images/379-forja-todas-las-bases.webp",
     "images/378-forja-crias-crecen.webp",
@@ -65,6 +68,17 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.16.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.16.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-20",
+      "changelog": "Necesita Mochos Esenciales 0.42.0 (0.44.1 para el arreglo de shaders en las criaturas).\n\n- **Asientos de las criaturas.** En «Montura», una criatura usa los asientos de su mob base o **los suyos propios**, que se editan como los de los objetos colocables: hasta 16, cada uno con su posición en el modelo y una orientación libre o fija hacia un ángulo de la criatura con la cámara limitada a los grados que se elijan, con una vista previa de un jugador sentado en cada asiento sobre el modelo (o sobre el mob base si no tiene modelo). Quitar todos los asientos hace que nadie pueda montarla (por ejemplo, un camello sin el asiento de atrás o sin ninguno). Quien sube primero ocupa el asiento 1 y la guía; los demás suben con clic derecho mientras alguien la monta. Los asientos giran y crecen con la criatura, y los de un camello bajan cuando se sienta.\n- **Asientos desde los huesos del modelo:** al elegir un modelo con grupos llamados «mount», «seat», «asiento» o «montura» (también «mount2»…), sus puntos se proponen como asientos; «Desde los huesos» los vuelve a poner y «Desde el …» copia los del mob base para empezar.\n- **Corregido con shaders (Iris, Amethyst…):** en los modelos con texturas semitransparentes (el tarro de la masa madre, el cristal de las Hojas de Eco) las caras que quedaban detrás desaparecían en ciertos ángulos. Las caras sólidas se dibujan ahora antes, y las semitransparentes, de la más lejana a la más cercana y sin tapar lo que hay detrás.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.15.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.15.0",

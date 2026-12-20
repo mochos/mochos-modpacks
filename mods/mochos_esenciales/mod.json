@@ -130,6 +130,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.44.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.44.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-20",
+      "changelog": "- **Corregido:** una imagen subida a la Ayuda (`imagenes/foto.png`, también las que instala un paquete de contenido) se quedaba en «…» en los **paneles de Mochos Scripts** y en los **diálogos de Mochos NPCs** hasta que el jugador abría la Ayuda en esa sesión. Ahora se piden solas la primera vez que salen.\n- **Corregido con shaders (Iris, Amethyst…):** en los modelos de Blockbench de NPCs, Carteles, Botines y las criaturas de la Forja, las caras que quedan detrás de una textura semitransparente (un cristal) desaparecían en ciertos ángulos. Las caras sólidas se dibujan ahora antes y las semitransparentes ya no tapan lo que hay detrás.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "SsfWJEVF", "name": "Diorama 0.15.1" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.44.0",
       "minecraft": ["1.21.1"],
