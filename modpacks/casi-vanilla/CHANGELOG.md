@@ -1,3 +1,8 @@
+## 4.25.0
+
+- Actualizado **Mochos Constructor** a 0.3.0: **Mesa de arquitectura** para construir en **supervivencia**. Pones un **Plano**, ves su holograma, la mesa calcula el presupuesto y los materiales con lo que hay en los cofres pegados a ella, y construye poco a poco. También **escanea** zonas para crear Planos nuevos.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.24.0
 
 - Actualizado **Mochos Forja** a 0.16.1: ya no hay **lag** al acercarse a objetos colocados con muchos cubos girados, como estatuas.

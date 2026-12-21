@@ -5,7 +5,7 @@
   "summary": "El Minecraft de siempre, más bonito y fluido, con el Aether, mejores estructuras, aviones, mochilas y chat de voz para jugar entre amigos.",
   "description": "description.md",
   "changelog": "CHANGELOG.md",
-  "version": "4.24.0",
+  "version": "4.25.0",
   "minecraft": "1.21.1",
   "loader": { "type": "neoforge", "version": "21.1.265" },
   "icon": "icon.gif",
@@ -17,14 +17,14 @@
   "recommendedRamMb": 6144,
   "source": {
     "type": "mrpack",
-    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-4.24.0/Casi-Vanilla-1.21.1-v4.24.0.mrpack",
-    "sha1": "46a5fffcf8f803ec1a1bfa1b6f99a4d569b8682a",
-    "size": 3845353
+    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-4.25.0/Casi-Vanilla-1.21.1-v4.25.0.mrpack",
+    "sha1": "380ca254a4930e5fd5e9facff408052436e2b30a",
+    "size": 2157094
   },
   "chuspa": {
-    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-4.24.0/Casi-Vanilla-1.21.1-v4.24.0.chuspa",
-    "sha1": "c70bf44cb787f4470fb00ee127a0b67c24ef1dae",
-    "size": 4128048
+    "url": "https://github.com/mochos/mochos-modpacks/releases/download/casi-vanilla-4.25.0/Casi-Vanilla-1.21.1-v4.25.0.chuspa",
+    "sha1": "6008ef2beb62a5193ed2721140de6c953a3bb92f",
+    "size": 2439784
   },
   "server": {
     "enabled": true,
