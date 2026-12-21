@@ -1,3 +1,9 @@
+## 4.24.0
+
+- Actualizado **Mochos Forja** a 0.16.1: ya no hay **lag** al acercarse a objetos colocados con muchos cubos girados, como estatuas.
+- **Paperdoll** ya no dibuja el vehículo (barca, caballo…) en la figura de la esquina.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.23.0
 
 - Añadido **Torchmaster**: megaantorchas que evitan que aparezcan monstruos a su alrededor.
