@@ -69,6 +69,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_forja-0.16.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.16.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-21",
+      "changelog": "Necesita Mochos Esenciales 0.42.0.\n\n- **Corregido: lag al acercarse a objetos colocados con muchos cubos girados** (figuras posadas, como estatuas). El contorno y la colisión se forman uniendo la caja de cada cubo del modelo, y en esos modelos salía una forma enorme que el juego recorre en cada fotograma al dibujar el contorno, al apuntar y al chocar. Ahora, cuando la forma exacta sería pesada, se simplifica en una rejilla de 4 píxeles para el contorno y de 2 para la colisión, uniendo las celdas en pocas cajas grandes. Los modelos sencillos conservan su forma exacta. No hace falta volver a subir los modelos.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_forja-0.16.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.16.0",
       "minecraft": ["1.21.1"],
