@@ -2,12 +2,15 @@
   "$schema": "../../schema/contenido.schema.json",
   "id": "mochos_constructor",
   "name": "Mochos Constructor",
-  "summary": "Addon de Mochos Esenciales: una interfaz amigable para WorldEdit. Selector, vista previa translúcida para colocar esquemas, gestor de esquemas, herramientas de copiar, mover, apilar, rellenar y formas, pincel, materiales y deshacer.",
+  "summary": "Addon de Mochos Esenciales: una interfaz amigable para WorldEdit. Selector, vista previa translúcida para colocar esquemas, gestor de esquemas, herramientas de copiar, mover, apilar, rellenar y formas, pincel, materiales y deshacer. Mesa de arquitectura para construir y escanear Planos en supervivencia.",
   "description": "description.md",
   "icon": "icon.png",
   "ogImage": "og-image.jpg",
   "gallery": [
     "images/234-constructor-vista-previa.webp",
+    "images/383-constructor-mesa-construir.webp",
+    "images/384-constructor-mesa-construyendo.webp",
+    "images/385-constructor-mesa-escanear.webp",
     "images/232-constructor-seleccion.webp",
     "images/333-constructor-esquinas-aire.webp",
     "images/233-constructor-herramientas-apilar.webp",
@@ -26,6 +29,18 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_constructor-0.3.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.3.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-21",
+      "changelog": "Necesita Mochos Esenciales 0.41.0 o posterior. WorldEdit 7.3 en el servidor ya es opcional: hace falta para las herramientas, no para la mesa.\n\n- **Mesa de arquitectura** para jugar en **supervivencia** (se fabrica con papel, tinta, una mesa de trabajo y tablones). En **Construir** pones un **Plano** y su **holograma** aparece detrás de la mesa; lo mueves, giras y reflejas con botones. La mesa calcula el **presupuesto** (gratis, fijo o por bloque, con un tamaño gratis) y la **lista de materiales** con lo que hay en los **cofres, barriles o cajas de shulker pegados a ella**, y construye **poco a poco** con esos materiales, esperando si falta alguno.\n- Lo que estorba se rompe: con «Recoger los bloques rotos» va a los contenedores y se cobra cada bloque; si no, desaparece.\n- Mientras construye la mesa **no se puede romper**, el plano no se mueve y solo su creador (o un admin) la abre. **Cancelar** avisa de que lo colocado se queda y el dinero no se devuelve.\n- En **Escanear** marcas una zona con botones y, con **papel, tinta** y el pago, sale un **Plano** nuevo para dar o vender. Los admins crean Planos de los esquemas del servidor.\n- Ajustes de la mesa en Administración → Constructor: precios, tamaño gratis, velocidad (nunca instantánea), construcciones a la vez, volumen máximo, papel y tinta.\n- Interruptor **«Herramientas para jugadores (no operadores)»**, apagado por defecto (encendido si ya había jugadores en la lista).",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.41.0", "name": "Mochos Esenciales" },
+        { "source": "modrinth", "project": "worldedit", "version": "WTAFvuRx", "name": "WorldEdit 7.3.8" }
+      ]
+    },
     {
       "file": "builds/mochos_constructor-0.2.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.2.0",

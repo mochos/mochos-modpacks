@@ -22,19 +22,28 @@ Clic derecho al aire con el Selector abre un panel a un lado, sin tapar el mundo
 - Al cargar uno recibes un **ítem Esquema**: con él en la mano ves la construcción **translúcida** donde miras. Clic derecho la fija; luego **gírala, refléjala y muévela** bloque a bloque y pégala con o sin aire. R gira y Ctrl + rueda la acerca o aleja.
 - **Pincel** a distancia (hasta 190 bloques): esferas, cilindros o cubos que colocan, recubren, rellenan huecos o borran, con una paleta.
 
+### Mesa de arquitectura (supervivencia)
+
+- Pon un **Plano** en la mesa y su **holograma** aparece detrás: muévelo, gíralo y refléjalo con botones.
+- La mesa calcula el **presupuesto** (gratis, fijo o por bloque, con un tamaño gratis) y la **lista de materiales**, en verde o en rojo según lo que haya en los **cofres, barriles o cajas de shulker pegados a ella**.
+- Construye **poco a poco** con esos materiales y espera si falta alguno. Lo que estorba se rompe: recogido en los contenedores (pagando cada bloque) o desaparecido.
+- Mientras construye no se puede romper ni mover el plano, y solo su creador la abre. Cancelar avisa de que lo colocado se queda y el dinero no vuelve.
+- **Escanea** una zona con **papel y tinta** y llévate un **Plano** nuevo para dar o vender. Los admins crean Planos de los esquemas del servidor.
+- Se fabrica con papel, tinta, una mesa de trabajo y tablones, y funciona **también sin WorldEdit**.
+
 ### Sin tirar el servidor
 
 Cada edición se coloca **poco a poco en cada tick** (12 ms por defecto, repartidos entre los jugadores) con barra de progreso y botón de cancelar: pegar un castillo enorme no congela a nadie. Lo hecho siempre se puede deshacer.
 
 ### Para el administrador
 
-Los operadores siempre pueden usarlo. En **Administración → Constructor** das acceso a otros jugadores y fijas el máximo de bloques por edición (operadores y resto), el tiempo por tick, cuántas ediciones se pueden deshacer y el tamaño de subida. Quien no es operador solo edita donde podría romper bloques a mano (respeta los terrenos reclamados y la protección del spawn).
+Los operadores siempre pueden usarlo. En **Administración → Constructor** enciendes las herramientas para jugadores (apagadas por defecto), das acceso a cada uno y fijas el máximo de bloques por edición (operadores y resto), el tiempo por tick, cuántas ediciones se pueden deshacer y el tamaño de subida. Quien no es operador solo edita donde podría romper bloques a mano (respeta los terrenos reclamados y la protección del spawn). Para la Mesa de arquitectura: precios de construir y escanear, tamaño gratis, precio de cada bloque recogido, velocidad, construcciones a la vez, volumen máximo, papel y tinta.
 
 ### Instalación
 
 | Dónde | ¿Necesario? |
 |---|---|
-| Servidor | **Obligatorio**, con **WorldEdit 7.3** |
+| Servidor | **Obligatorio**; **WorldEdit 7.3** para las herramientas (la mesa funciona sin él) |
 | Cliente | **Obligatorio** (WorldEdit solo hace falta para jugar en un mundo propio) |
 
 Requiere **Mochos Esenciales 0.41.0 o posterior** y **WorldEdit 7.3**: al instalar el addon desde el launcher también se instalan, si no los tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
