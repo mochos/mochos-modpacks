@@ -34,6 +34,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_scripts-0.9.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.9.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-22",
+      "changelog": "Necesita Mochos Esenciales 0.43.2 o posterior.\n\n- **Los comandos de consola de un script ya no llenan el chat de los operadores.** Cada respuesta de `ejecutar comando \"…\"` («Reset», «Completed…») salía en el chat de todos los ops conectados; ahora va solo al registro del servidor, marcada con `[Script]`.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.43.2", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_scripts-0.9.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.9.0",
       "minecraft": ["1.21.1"],

@@ -11,6 +11,8 @@
     "images/383-constructor-mesa-construir.webp",
     "images/384-constructor-mesa-construyendo.webp",
     "images/385-constructor-mesa-escanear.webp",
+    "images/389-constructor-mesa-exportar.webp",
+    "images/390-constructor-mesa-importar.webp",
     "images/232-constructor-seleccion.webp",
     "images/333-constructor-esquinas-aire.webp",
     "images/233-constructor-herramientas-apilar.webp",
@@ -29,6 +31,18 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_constructor-0.4.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.4.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-22",
+      "changelog": "Necesita Mochos Esenciales 0.41.0 o posterior.\n\n- **Planos en archivos.** Con la nueva opción de Administración → Constructor → **Planos y archivos** (apagada por defecto; los admins siempre pueden), los jugadores **exportan** el plano de la mesa como `.schem` de WorldEdit a la carpeta `schematics` de su Minecraft e **importan** un `.schem` suyo como **Plano** nuevo, pagando como un escaneo (papel, tinta y el precio por tamaño). No hace falta WorldEdit en el servidor.\n- Al escanear, **«Guardar también el aire de la zona»** guarda la zona entera; al construir ese plano con **«Pegar también el aire»** (antes «Despejar el aire del plano») se despeja lo que haya.\n- La **caja amarilla** de la zona a escanear se queda a la vista al cerrar la mesa.\n- Al poner la mesa, el **techo de la casita** apunta al lado contrario del jugador, y las **ranuras vacías** se ven más tenues para que no parezcan llenas.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.41.0", "name": "Mochos Esenciales" },
+        { "source": "modrinth", "project": "worldedit", "version": "WTAFvuRx", "name": "WorldEdit 7.3.8" }
+      ]
+    },
     {
       "file": "builds/mochos_constructor-0.3.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.3.0",

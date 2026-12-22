@@ -69,6 +69,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_forja-0.16.2-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.16.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-22",
+      "changelog": "Necesita Mochos Esenciales 0.42.0.\n\n- **Corregido: el juego se cerraba al ver un cuadro de Forja con marco** en clientes sin Sodium ni Iris («Not building!»). Con Sodium no pasaba.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.42.1", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_forja-0.16.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.16.1",
       "minecraft": ["1.21.1"],
