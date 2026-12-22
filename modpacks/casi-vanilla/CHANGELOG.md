@@ -1,3 +1,10 @@
+## 4.26.0
+
+- Actualizado **Mochos Constructor** a 0.4.0: los Planos se pueden **exportar e importar como archivos `.schem`** de WorldEdit (si el admin lo activa), y al escanear se puede **guardar también el aire** de la zona.
+- Actualizado **Mochos Forja** a 0.16.2: corregido un **cierre del juego** al ver un cuadro de Forja con marco sin Sodium ni Iris.
+- Actualizado **Mochos Scripts** a 0.9.1: los comandos de consola de los scripts ya no llenan el chat de los operadores.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.25.0
 
 - Actualizado **Mochos Constructor** a 0.3.0: **Mesa de arquitectura** para construir en **supervivencia**. Pones un **Plano**, ves su holograma, la mesa calcula el presupuesto y los materiales con lo que hay en los cofres pegados a ella, y construye poco a poco. También **escanea** zonas para crear Planos nuevos.
