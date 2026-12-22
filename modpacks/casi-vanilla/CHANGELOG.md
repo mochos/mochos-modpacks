@@ -1,3 +1,9 @@
+## 4.26.1
+
+- Actualizado **Mochos Forja** a 0.16.3: los objetos de los paquetes de contenido ya no salen con el **modelo de otro objeto** al llegar al máximo de modelos; ahora caben 500.
+- Actualizado **ModernFix** a 5.29.0.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.26.0
 
 - Actualizado **Mochos Constructor** a 0.4.0: los Planos se pueden **exportar e importar como archivos `.schem`** de WorldEdit (si el admin lo activa), y al escanear se puede **guardar también el aire** de la zona.
