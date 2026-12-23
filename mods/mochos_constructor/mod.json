@@ -11,6 +11,9 @@
     "images/383-constructor-mesa-construir.webp",
     "images/384-constructor-mesa-construyendo.webp",
     "images/385-constructor-mesa-escanear.webp",
+    "images/393-constructor-escaneo-vista-3d.webp",
+    "images/394-constructor-escaneo-ignorar.webp",
+    "images/395-constructor-pegar-aire.webp",
     "images/389-constructor-mesa-exportar.webp",
     "images/390-constructor-mesa-importar.webp",
     "images/232-constructor-seleccion.webp",
@@ -31,6 +34,18 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_constructor-0.5.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.5.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-23",
+      "changelog": "Necesita Mochos Esenciales 0.41.0 o posterior.\n\n- **Escanear con vista previa en 3D**: la zona tal como quedará en el plano, para girar, mover, acercar y centrar. Sale en una página nueva del panel de la derecha.\n- **Ignorar bloques**: la página «Bloques» lista los tipos de bloque de la zona con un interruptor para cada uno. En lugar de los ignorados queda aire, y no cuentan en el precio, el papel ni la tinta.\n- El plano **siempre guarda el aire** de la zona (se quita la opción «Guardar también el aire de la zona»), sin que cuente en el presupuesto ni en el tamaño gratis.\n- Al construir con **«Pegar también el aire»** se cobra **cada bloque roto para dejar aire**, se recoja o no. Aire sobre aire no cuesta.\n- La ranura de tinta admite también **tinte negro**.\n- Con la mesa abierta se ocultan la **barra de objetos** y la de experiencia.\n- Una zona con más volumen del que construye una mesa ya no se puede escanear (avisa antes de cobrar), y lo que ninguna mesa puede colocar (líquidos, bedrock, bloques de administrador) se guarda como aire.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.41.0", "name": "Mochos Esenciales" },
+        { "source": "modrinth", "project": "worldedit", "version": "WTAFvuRx", "name": "WorldEdit 7.3.8" }
+      ]
+    },
     {
       "file": "builds/mochos_constructor-0.4.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.4.0",
