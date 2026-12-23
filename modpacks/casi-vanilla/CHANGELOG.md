@@ -1,3 +1,9 @@
+## 4.27.0
+
+- Actualizado **Mochos Constructor** a 0.5.0: al escanear hay **vista previa en 3D** de la zona y se pueden **ignorar tipos de bloque**; el plano siempre guarda el aire sin cobrarlo, y la tinta admite también **tinte negro**.
+- **Mochos Forja** 0.16.3 y **Mochos Scripts** 0.9.1 ahora se descargan desde CurseForge.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.26.1
 
 - Actualizado **Mochos Forja** a 0.16.3: los objetos de los paquetes de contenido ya no salen con el **modelo de otro objeto** al llegar al máximo de modelos; ahora caben 500.
