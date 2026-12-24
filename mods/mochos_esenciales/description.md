@@ -4,7 +4,7 @@ Abre el inventario y aparece una columna de pestañas a la izquierda. Todas las 
 
 ### Requisitos
 
-- **[Diorama](https://modrinth.com/mod/diorama-map)** 0.6.0 o posterior (cliente, opcional), para la pestaña **Mapa**. El launcher de Mochos instala Diorama 0.15.1 junto con el mod.
+- **[Diorama](https://modrinth.com/mod/diorama-map)** 0.6.0 o posterior (cliente, opcional), para la pestaña **Mapa**. En NeoForge, el launcher de Mochos instala Diorama 0.15.1 junto con el mod.
 
 > **No uses Diorama Addons: Claims ni Client Map con este mod:** los terrenos y el mapa ya vienen incluidos. Si los tenías, quítalos; tus terrenos y su configuración se conservan, y los grupos de mapa pasan a ser grupos de amigos.
 
@@ -30,7 +30,7 @@ Instala de una vez aventuras, herramientas y mecánicas hechas con los mods de M
 
 ### Permisos, prefijos y sufijos
 
-Mochos Esenciales usa la API de permisos de NeoForge: el permiso `mochos_esenciales.admin` decide quién administra. Sin gestor de permisos son los operadores, como siempre; con **[LuckPerms](https://luckperms.net/)** o el addon **Mochos Permisos** se puede dar a un grupo sin hacerlo operador.
+Mochos Esenciales usa la API de permisos del cargador: el permiso `mochos_esenciales.admin` decide quién administra. Sin gestor de permisos son los operadores, como siempre; con **[LuckPerms](https://luckperms.net/)** o el addon **Mochos Permisos** se puede dar a un grupo sin hacerlo operador.
 
 Cada jugador puede llevar un **prefijo y un sufijo** (de Mochos Permisos o de la meta prefix/suffix de LuckPerms) hechos de texto con colores `&`, **chips** diseñados (`{chip:admin}`) e iconos de objetos (`{icono:diamond}`). Se ven en el chat (se puede apagar en Administración → Chat), en la lista de jugadores y en el nametag de Mochos Tablist, y pueden llevar **variables** del jugador como `{muertes}`, `{dinero}`, `{logros}`, `{misiones}`, `{misiones%}`, `{tiempo_jugado}`, `{mkills}`, `{pkills}` y `{grupo}`.
 
@@ -81,7 +81,12 @@ Los comandos de administración se pueden abrir a todos los jugadores, uno por u
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** (el mod añade objetos y pantallas) |
 
-Requiere **Minecraft 1.21.1** y **NeoForge 21.1.265 o superior**. No necesita otros mods: los terrenos y el mapa vienen incluidos.
+Requiere **Minecraft 1.21.1** y uno de estos cargadores, el mismo en el servidor y en los jugadores:
+
+- **NeoForge 21.1.265 o superior.** No necesita otros mods.
+- **Fabric Loader 0.19.5 o superior**, con [Fabric API](https://modrinth.com/mod/fabric-api). En Fabric se usa Trinkets en lugar de Curios, y **los addons todavía no están disponibles**.
+
+Los terrenos y el mapa vienen incluidos.
 
 - Configuración del servidor: `config/mochos_esenciales-server.toml` (también desde la pestaña Administración).
 - Terrenos: `config/mochos_esenciales-claims-server.toml` (los límites también desde Administración → Terrenos).

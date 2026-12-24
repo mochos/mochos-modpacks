@@ -141,6 +141,17 @@
       ]
     },
     {
+      "file": "builds/mochos_esenciales-0.44.1-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.44.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-24",
+      "changelog": "**Primera versión para Fabric.** El mod es el mismo que la 0.44.1 de NeoForge.\n\n- **Trinkets en lugar de Curios**, que no existe para Fabric: sus ranuras salen al ver el inventario de un jugador y se conservan con la regla «conservar inventario».\n- Mods opcionales, en sus versiones para Fabric: Diorama, Ember's Text API, Inline, Simple Voice Chat y LuckPerms. La configuración también se abre desde Mod Menu.\n- **Los addons todavía no están disponibles para Fabric**: siguen siendo solo para NeoForge.\n- El servidor y los jugadores tienen que usar el mismo loader: un cliente de Fabric no entra a un servidor de NeoForge.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.44.0",
       "minecraft": ["1.21.1"],
