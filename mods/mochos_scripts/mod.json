@@ -34,6 +34,28 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_scripts-0.9.2-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.9.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-25",
+      "changelog": "Necesita Mochos Esenciales 0.44.2 o posterior.\n\n- **Corregido:** `al chatear` no se enteraba de lo escrito en la ventana de chat de Mochos Esenciales, así que un filtro de palabras no servía ahí. Ahora ve el chat global entero, también lo escrito en el mapa web, y además de cancelar el mensaje se puede cambiar: `establecer mensaje a \"…\"`.\n- **Corregido:** `romper el bloque en … con …` daba el doble de experiencia.\n- **Corregido:** `al recoger un ítem` se repetía mientras el jugador tocaba un ítem que aún no podía recoger, o con el inventario lleno.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.44.2", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
+      "file": "builds/mochos_scripts-0.9.2-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.9.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "Necesita Mochos Esenciales 0.44.2 o posterior.\n\n- **Corregido:** `al chatear` no se enteraba de lo escrito en la ventana de chat de Mochos Esenciales, así que un filtro de palabras no servía ahí. Ahora ve el chat global entero, también lo escrito en el mapa web, y además de cancelar el mensaje se puede cambiar: `establecer mensaje a \"…\"`.\n- **Corregido:** `romper el bloque en … con …` daba el doble de experiencia.\n- **Corregido:** `al recoger un ítem` se repetía mientras el jugador tocaba un ítem que aún no podía recoger, o con el inventario lleno.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.44.2", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_scripts-0.9.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.9.1",
       "minecraft": ["1.21.1"],

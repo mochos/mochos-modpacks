@@ -130,6 +130,28 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.44.2-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.44.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-25",
+      "changelog": "- **Mochos Scripts puede leer, cambiar o parar los mensajes del chat global** de Mochos Esenciales antes de que nadie los vea (`al chatear`, con Mochos Scripts 0.9.2). Los mensajes de grupos, salas y directos siguen siendo privados.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "SsfWJEVF", "name": "Diorama 0.15.1" }
+      ]
+    },
+    {
+      "file": "builds/mochos_esenciales-0.44.2-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.44.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "- **Mochos Scripts puede leer, cambiar o parar los mensajes del chat global** de Mochos Esenciales antes de que nadie los vea (`al chatear`, con Mochos Scripts 0.9.2). Los mensajes de grupos, salas y directos siguen siendo privados.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.44.1",
       "minecraft": ["1.21.1"],
