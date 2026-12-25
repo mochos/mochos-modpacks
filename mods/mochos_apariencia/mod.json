@@ -37,6 +37,17 @@
       "dependencies": [{"source": "mochos", "project": "mochos_esenciales", "version": "0.42.0", "name": "Mochos Esenciales"}]
     },
     {
+      "file": "builds/mochos_apariencia-0.8.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.8.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "**Primera versión para Fabric.** El addon es el mismo que la 0.8.0 de NeoForge.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.44.1.2", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_apariencia-0.7.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.7.0",
       "minecraft": ["1.21.1"],

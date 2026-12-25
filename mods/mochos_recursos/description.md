@@ -24,7 +24,7 @@
 | Servidor | **Obligatorio** |
 | Cliente | Solo el del admin (para el panel). Los jugadores no lo necesitan. |
 
-Requiere **Mochos Esenciales 0.10.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.10.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.1.2 o posterior para Fabric).
 
 Para los archivos subidos, abre el puerto del servidor web (por defecto **25580**) en el firewall o en el panel de tu hosting.
 
