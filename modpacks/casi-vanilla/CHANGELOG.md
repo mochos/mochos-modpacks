@@ -1,3 +1,11 @@
+## 4.28.0
+
+- Actualizado **Mochos Cédula** a 1.8.1: en servidores sin cuentas premium, **nadie puede echarte usando tu nombre**. Antes bastaba con que alguien se conectara con tu nombre para que Minecraft te sacara con «Has iniciado sesión desde otro sitio».
+- **Mochos Constructor** 0.5.0 ahora se descarga desde CurseForge.
+- Actualizados **Distant Horizons** a 3.5.0, **ModernFix** a 5.29.1, **Fusion** a 1.3.18.1 y el paquete de recursos **Fresh Animations** a 1.11.3.
+- **Amethyst Shaders** con la iluminación de colores activada.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.27.0
 
 - Actualizado **Mochos Constructor** a 0.5.0: al escanear hay **vista previa en 3D** de la zona y se pueden **ignorar tipos de bloque**; el plano siempre guarda el aire sin cobrarlo, y la tinta admite también **tinte negro**.
