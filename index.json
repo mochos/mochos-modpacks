@@ -261,6 +261,20 @@
           "size": 1510922
         },
         {
+          "version": "1.8.1",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "fabric",
+            "minVersion": "0.19.5"
+          },
+          "fileName": "mochoscedula-1.8.1-MC1.21.1-fabric0.19.5.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.8.1-MC1.21.1-fabric0.19.5.jar",
+          "sha1": "40dba65eae94f996e5bb1368880d41e2800c8b27",
+          "size": 2204286
+        },
+        {
           "version": "1.8.0",
           "minecraft": [
             "1.21.1"
@@ -2997,6 +3011,29 @@
           "size": 1510922,
           "date": "2026-12-25",
           "changelog": "- **Nadie puede echarte usando tu nombre:** en los servidores sin cuentas premium (`online-mode=false`), bastaba con que un bot o un desconocido se conectara con tu nombre para que Minecraft te sacara con «Has iniciado sesión desde otro sitio», aunque él no llegara a entrar. Ahora sigues jugando mientras la otra conexión no pase la comprobación de mods y de cuenta.\n- Si entraste **verificado** con Microsoft o Discord, solo te sustituye otra conexión verificada con tu cuenta (al volver a entrar tras un corte, por ejemplo). A quien lo intente sin verificar se le avisa de que el nombre está en uso.\n- El registro del servidor anota desde dónde se intentó usar el nombre de alguien que está jugando.\n- Basta con actualizar el **servidor**: los jugadores pueden seguir con Cédula 1.8.0."
+        },
+        {
+          "version": "1.8.1",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "fabric",
+            "minVersion": "0.19.5"
+          },
+          "fileName": "mochoscedula-1.8.1-MC1.21.1-fabric0.19.5.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.8.1-MC1.21.1-fabric0.19.5.jar",
+          "sha1": "40dba65eae94f996e5bb1368880d41e2800c8b27",
+          "size": 2204286,
+          "date": "2026-12-25",
+          "changelog": "**Primera versión para Fabric.** El mod es el mismo que la 1.8.1 de NeoForge: skins, capas, personajes con cara animada, emotes, AFK, cambio de cuenta y verificación de los jugadores.\n\n- Va junto a **Mochos Esenciales para Fabric** o sola.\n- Mods opcionales, en sus versiones para Fabric: Simple Voice Chat (la boca se mueve al hablar), Emotecraft y Entity Model Features. La configuración se abre desde Mod Menu.\n- Sable Ragdolls no está para Fabric 1.21.1.",
+          "dependencies": [
+            {
+              "source": "modrinth",
+              "project": "fabric-api",
+              "name": "Fabric API"
+            }
+          ]
         },
         {
           "version": "1.8.0",
