@@ -205,7 +205,10 @@ for (const { kind, folder, json, ext } of KINDS) {
         ...(b.dependencies?.length ? { dependencies: b.dependencies.map(({ source, project, version, name }) => ({ source, project, version, name })) } : {}),
       });
     }
-    builds.sort((x, y) => versionCmp(y.version, x.version));
+    // Las revisiones solo de Fabric (0.44.1.1) van con su versión (0.44.1), en el orden de mod.json: la primera
+    // entrada es la que la web muestra como principal, y es la de NeoForge.
+    const comun = (b) => (b.loader?.type === "fabric" ? b.version.split(".").slice(0, 3).join(".") : b.version);
+    builds.sort((x, y) => versionCmp(comun(y), comun(x)));
     const icon = asset(dir, id, m.icon, "icon", folder);
     content.push({
       id,
