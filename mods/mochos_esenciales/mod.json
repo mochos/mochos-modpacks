@@ -141,6 +141,17 @@
       ]
     },
     {
+      "file": "builds/mochos_esenciales-0.44.1.4-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.44.1.4",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "El mod es el mismo que la 0.44.1; el cuarto número es de las versiones que solo salen para Fabric.\n\n- **Cuatro addons más para Fabric:** Mochos Misiones, Mochos Trabajos, Mochos NPCs y Mochos Scripts. Necesitan esta versión o una posterior.\n- Mochos Ranking ya cuenta los trabajos y las misiones si esos addons están instalados.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.1.3-MC1.21.1-fabric0.19.5.jar",
       "version": "0.44.1.3",
       "minecraft": ["1.21.1"],
