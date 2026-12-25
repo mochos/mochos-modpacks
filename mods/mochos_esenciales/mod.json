@@ -141,6 +141,17 @@
       ]
     },
     {
+      "file": "builds/mochos_esenciales-0.44.1.3-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.44.1.3",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "El mod es el mismo que la 0.44.1; el cuarto número es de las versiones que solo salen para Fabric.\n\n- **Cuatro addons más para Fabric:** Mochos Acciones, Mochos Botines, Mochos Tablist y Mochos Permisos. Necesitan esta versión o una posterior.\n- Mochos Permisos también decide los permisos de otros mods de Fabric que usen fabric-permissions-api.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.1.2-MC1.21.1-fabric0.19.5.jar",
       "version": "0.44.1.2",
       "minecraft": ["1.21.1"],
