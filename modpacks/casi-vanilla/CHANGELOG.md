@@ -1,3 +1,9 @@
+## 4.29.0
+
+- Actualizado **Mochos Esenciales** a 0.44.2 y **Mochos Scripts** a 0.9.2: los scripts pueden leer, cambiar o parar los mensajes del **chat global** (también lo escrito en el mapa web), así que un filtro de palabras ya funciona ahí. Además, romper bloques desde un script ya no da el doble de experiencia.
+- Actualizado **Mochos Tiempo** a 0.2.2: corregido un **cierre del servidor** al expulsar a un jugador al que se le acababa el tiempo.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.28.0
 
 - Actualizado **Mochos Cédula** a 1.8.1: en servidores sin cuentas premium, **nadie puede echarte usando tu nombre**. Antes bastaba con que alguien se conectara con tu nombre para que Minecraft te sacara con «Has iniciado sesión desde otro sitio».
