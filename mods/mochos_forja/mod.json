@@ -80,6 +80,17 @@
       ]
     },
     {
+      "file": "builds/mochos_forja-0.16.3-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.16.3",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "**Primera versión para Fabric.** El addon es el mismo que la 0.16.3 de NeoForge.\n\n- **Trinkets hace de Curios** (opcional): ahí van las prendas cosméticas, los tipos de ranura y las ranuras extra por jugador. Sin Trinkets está el Vestuario.\n- Las recetas, los modelos y los paquetes de contenido se guardan igual que en NeoForge: sirven en los dos.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.44.2.2", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_forja-0.16.2-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.16.2",
       "minecraft": ["1.21.1"],

@@ -26,6 +26,15 @@
       "changelog": "- **Nadie puede echarte usando tu nombre:** en los servidores sin cuentas premium (`online-mode=false`), bastaba con que un bot o un desconocido se conectara con tu nombre para que Minecraft te sacara con «Has iniciado sesión desde otro sitio», aunque él no llegara a entrar. Ahora sigues jugando mientras la otra conexión no pase la comprobación de mods y de cuenta.\n- Si entraste **verificado** con Microsoft o Discord, solo te sustituye otra conexión verificada con tu cuenta (al volver a entrar tras un corte, por ejemplo). A quien lo intente sin verificar se le avisa de que el nombre está en uso.\n- El registro del servidor anota desde dónde se intentó usar el nombre de alguien que está jugando.\n- Basta con actualizar el **servidor**: los jugadores pueden seguir con Cédula 1.8.0."
     },
     {
+      "file": "builds/mochoscedula-1.8.1.1-MC1.21.1-fabric0.19.5.jar",
+      "version": "1.8.1.1",
+      "minecraft": ["1.21.1"],
+      "loader": {"type": "fabric", "minVersion": "0.19.5"},
+      "date": "2026-12-25",
+      "changelog": "El mod es el mismo que la 1.8.1; el cuarto número es de las versiones que solo salen para Fabric.\n\n- **Corregido: una tecla de Cédula que también usa otra acción** hacía funcionar solo una de las dos. Ahora funcionan las dos, como en NeoForge.",
+      "dependencies": [{"source": "modrinth", "project": "fabric-api", "name": "Fabric API"}]
+    },
+    {
       "file": "builds/mochoscedula-1.8.1-MC1.21.1-fabric0.19.5.jar",
       "version": "1.8.1",
       "minecraft": ["1.21.1"],

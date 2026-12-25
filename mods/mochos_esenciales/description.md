@@ -84,7 +84,7 @@ Los comandos de administración se pueden abrir a todos los jugadores, uno por u
 Requiere **Minecraft 1.21.1** y uno de estos cargadores, el mismo en el servidor y en los jugadores:
 
 - **NeoForge 21.1.265 o superior.** No necesita otros mods.
-- **Fabric Loader 0.19.5 o superior**, con [Fabric API](https://modrinth.com/mod/fabric-api). En Fabric se usa Trinkets en lugar de Curios, y están todos los addons menos **Mochos Forja**, que llegará más adelante.
+- **Fabric Loader 0.19.5 o superior**, con [Fabric API](https://modrinth.com/mod/fabric-api). En Fabric se usa Trinkets en lugar de Curios, y están los dieciocho addons y los paquetes de contenido.
 
 Los terrenos y el mapa vienen incluidos.
 

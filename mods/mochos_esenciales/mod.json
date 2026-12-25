@@ -141,6 +141,17 @@
       ]
     },
     {
+      "file": "builds/mochos_esenciales-0.44.2.2-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.44.2.2",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "El mod es el mismo que la 0.44.2; el cuarto número es de las versiones que solo salen para Fabric.\n\n- **Mochos Forja para Fabric:** con ella están ya los dieciocho addons. Necesita esta versión o una posterior.\n- **Paquetes de contenido en Fabric:** los de mochos.xyz son los mismos para los dos modloaders y se instalan desde Administración → Paquetes de contenido.\n- **Trinkets hace de Curios** (opcional) para las ranuras de los scripts, los paquetes y la vista de inventario de los admins.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.2.1-MC1.21.1-fabric0.19.5.jar",
       "version": "0.44.2.1",
       "minecraft": ["1.21.1"],
