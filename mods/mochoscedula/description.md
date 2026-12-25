@@ -14,6 +14,7 @@ Funciona de forma **independiente de cualquier otro mod de Mochos**: no necesita
 - **Emotes:** con la tecla **N**, una rueda con 73 emotes. Los personajes de mochos.xyz ponen la expresión de cada emote (risa, enojo, llanto, ojos de corazón…). En **Mis emotes** los buscas, los ordenas arrastrándolos e importas los tuyos de Emotecraft, y los demás jugadores también los ven. Abierto desde el launcher, tus emotes son una sola biblioteca para todas las instancias, guardada en tu cuenta de mochos.xyz. En **Ajustes** decides si pasas a tercera persona, cuánto puedes alejarte y si agacharte lo corta. Funciona junto a Emotecraft.
 - **Cambio de cuenta en el juego:** el botón **Cuentas** cambia a otra cuenta del launcher sin cerrar el juego.
 - **Servidores verificados:** el servidor puede admitir a cualquiera o solo a jugadores verificados con su cuenta de **Microsoft** o **Discord** en el launcher. Si la sesión de una cuenta de Microsoft caducó, se renueva sola; con Discord, el juego explica cómo volver a entrar.
+- **Nadie te echa usando tu nombre:** en servidores sin cuentas premium, una conexión con tu nombre no te saca de la partida si no pasa la comprobación de mods y de cuenta. Si entraste verificado, solo te sustituye tu propia cuenta.
 - **`/skin <nombre|URL>`** para los jugadores sin cuenta verificada.
 - Compatible con **Sable Ragdolls**: el jugador conserva su skin en modo ragdoll.
 
