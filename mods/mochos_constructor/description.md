@@ -47,7 +47,7 @@ Los operadores siempre pueden usarlo. En **Administración → Constructor** enc
 | Servidor | **Obligatorio**; **WorldEdit 7.3** para las herramientas (la mesa funciona sin él) |
 | Cliente | **Obligatorio** (WorldEdit solo hace falta para jugar en un mundo propio) |
 
-Requiere **Mochos Esenciales 0.41.0 o posterior** y **WorldEdit 7.3**: al instalar el addon desde el launcher también se instalan, si no los tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**.
+Requiere **Mochos Esenciales 0.41.0 o posterior** y **WorldEdit 7.3**: al instalar el addon desde el launcher también se instalan, si no los tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.2.1 o posterior para Fabric).
 
 - Esquemas: la carpeta de WorldEdit (`config/worldedit/schematics`).
 - Ajustes: `config/mochos_constructor/ajustes.json`.

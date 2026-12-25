@@ -47,6 +47,18 @@
       ]
     },
     {
+      "file": "builds/mochos_constructor-0.5.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.5.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-25",
+      "changelog": "**Primera versión para Fabric.** El addon es el mismo que la 0.5.0 de NeoForge, y usa el mismo WorldEdit 7.3.8.\n\n- Deshacer y rehacer (Ctrl + Z y Ctrl + Y) van siempre con Ctrl: en Controles se cambia solo la letra.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.44.2.1", "name": "Mochos Esenciales" },
+        { "source": "modrinth", "project": "worldedit", "version": "WTAFvuRx", "name": "WorldEdit 7.3.8" }
+      ]
+    },
+    {
       "file": "builds/mochos_constructor-0.4.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.4.0",
       "minecraft": ["1.21.1"],
