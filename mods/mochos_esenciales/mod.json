@@ -130,6 +130,28 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.44.3-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.44.3",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-27",
+      "changelog": "- **Compatible con Diorama 0.16.0.** Con esa versión, el mapa explorado compartido dejaba de pasar a Diorama lo que exploran los demás. Las versiones anteriores siguen funcionando igual.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "L56dlAam", "name": "Diorama 0.16.0" }
+      ]
+    },
+    {
+      "file": "builds/mochos_esenciales-0.44.3-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.44.3",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-27",
+      "changelog": "El mod es el mismo que la 0.44.3 de NeoForge.\n\n- **Compatible con Diorama 0.16.0.** Con esa versión, el mapa explorado compartido dejaba de pasar a Diorama lo que exploran los demás. Las versiones anteriores siguen funcionando igual.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.2-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.44.2",
       "minecraft": ["1.21.1"],

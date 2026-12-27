@@ -7,6 +7,8 @@
   "icon": "icon.png",
   "ogImage": "og-image.jpg",
   "gallery": [
+    "images/349-cedula-proporciones.webp",
+    "images/350-cedula-proporciones-selector.webp",
     "images/313-cedula-selector-capas.webp",
     "images/316-capa-hd-mundo.webp",
     "images/315-cedula-capa-con-skin-subida.webp",
@@ -17,6 +19,25 @@
   "authors": ["lorspi"],
   "links": { "website": "https://mochos.xyz" },
   "builds": [
+    {
+      "file": "builds/mochoscedula-1.9.0-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.9.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.248" },
+      "date": "2026-12-27",
+      "changelog": "- **Proporciones del cuerpo:** los personajes de mochos.xyz pueden tener su propia **estatura** (de 1 a 3 bloques), **complexión** (de delgado a gordo, con barriga) y tamaño de cabeza, hombros, brazos y piernas. Se eligen en la pestaña **Proporciones** del editor de personajes, por ahora solo para cuentas desarrolladoras; las **ven todos** los que tengan esta versión, en sí mismos y en los demás.\n- La armadura, las prendas 3D, la capa, los élitros y los emotes siguen el cuerpo del personaje, y lo que lleva en la mano no se deforma. También se ve en primera persona, en el inventario, en el selector y en la pantalla de título.\n- **La estatura es real:** cambia por dónde cabe el personaje, dónde se le golpea y desde dónde mira. Con más de 2 bloques no se pasa de pie por una puerta. El servidor la consulta a mochos.xyz, así que nadie puede inventarse otra. Hace falta esta versión también en el **servidor**.\n- Para administradores: **`/cedula estatura visual`** (o `estaturaReal` en la configuración) deja que la estatura solo se vea, con el tamaño normal para el juego. `/cedula estatura real` la devuelve.\n- **Corregido:** los personajes HD con muchos detalles en la cara (un atlas de más de 64 KB) se quedaban con la **cara quieta**, y una skin HD igual de pesada no se cargaba."
+    },
+    {
+      "file": "builds/mochoscedula-1.9.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "1.9.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-27",
+      "changelog": "El mod es el mismo que la 1.9.0 de NeoForge.\n\n- **Proporciones del cuerpo:** los personajes de mochos.xyz pueden tener su propia **estatura** (de 1 a 3 bloques), **complexión** (de delgado a gordo, con barriga) y tamaño de cabeza, hombros, brazos y piernas. Se eligen en la pestaña **Proporciones** del editor de personajes, por ahora solo para cuentas desarrolladoras; las **ven todos** los que tengan esta versión, en sí mismos y en los demás.\n- La armadura, las prendas 3D, la capa, los élitros y los emotes siguen el cuerpo del personaje, y lo que lleva en la mano no se deforma. También se ve en primera persona, en el inventario, en el selector y en la pantalla de título.\n- **La estatura es real:** cambia por dónde cabe el personaje, dónde se le golpea y desde dónde mira. Con más de 2 bloques no se pasa de pie por una puerta. El servidor la consulta a mochos.xyz, así que nadie puede inventarse otra. Hace falta esta versión también en el **servidor**.\n- Para administradores: **`/cedula estatura visual`** (o `estaturaReal` en la configuración) deja que la estatura solo se vea, con el tamaño normal para el juego. `/cedula estatura real` la devuelve.\n- **Corregido:** los personajes HD con muchos detalles en la cara (un atlas de más de 64 KB) se quedaban con la **cara quieta**, y una skin HD igual de pesada no se cargaba.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
     {
       "file": "builds/mochoscedula-1.8.1-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.8.1",
