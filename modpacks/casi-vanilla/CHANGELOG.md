@@ -1,3 +1,11 @@
+## 4.30.0
+
+- Actualizado **Mochos Cédula** a 1.9.0: **proporciones del cuerpo**. Los personajes de mochos.xyz pueden tener su propia estatura (de 1 a 3 bloques), complexión y tamaño de cabeza, hombros, brazos y piernas, y todos los ven. La armadura, las prendas, la capa y los emotes siguen el cuerpo, y la estatura es real: cambia por dónde cabe el personaje y desde dónde mira.
+- Actualizado **Mochos Apariencia** a 0.8.1: las tarjetas y la vista previa de los personajes muestran sus proporciones y las prendas 3D.
+- Actualizado **Mochos Esenciales** a 0.44.3: compatible con **Diorama 0.16.0** (el mapa explorado compartido vuelve a pasar a Diorama lo que exploran los demás).
+- Actualizados **Diorama** a 0.16.0, **Weatherglass** a 0.6.3, **ModernFix** a 5.29.2 y **Fusion** a 1.3.20.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.29.0
 
 - Actualizado **Mochos Esenciales** a 0.44.2 y **Mochos Scripts** a 0.9.2: los scripts pueden leer, cambiar o parar los mensajes del **chat global** (también lo escrito en el mapa web), así que un filtro de palabras ya funciona ahí. Además, romper bloques desde un script ya no da el doble de experiencia.
