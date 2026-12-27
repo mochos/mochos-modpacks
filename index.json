@@ -2860,12 +2860,12 @@
           "sha1": "f0ee4cb3937692f1a166df33941f5f445877e0ff",
           "size": 133073,
           "date": "2026-12-27",
-          "changelog": "El addon es el mismo que la 0.8.1 de NeoForge. Necesita Mochos Esenciales 0.44.1.2 o posterior.\n\n- **Con Mochos Cédula 1.9.0: tus personajes se ven con las proporciones de su cuerpo** (complexión, cabeza, hombros, brazos y piernas) y con los modelos 3D de sus prendas, tanto en las tarjetas como en la vista previa grande. La estatura no cambia el tamaño: todos ocupan el alto de su hueco.\n- Con un Cédula anterior, o sin él, todo sigue como antes.",
+          "changelog": "El addon es el mismo que la 0.8.1 de NeoForge. Necesita Mochos Esenciales 0.44.3 o posterior.\n\n- **Con Mochos Cédula 1.9.0: tus personajes se ven con las proporciones de su cuerpo** (complexión, cabeza, hombros, brazos y piernas) y con los modelos 3D de sus prendas, tanto en las tarjetas como en la vista previa grande. La estatura no cambia el tamaño: todos ocupan el alto de su hueco.\n- Con un Cédula anterior, o sin él, todo sigue como antes.",
           "dependencies": [
             {
               "source": "mochos",
               "project": "mochos_esenciales",
-              "version": "0.44.1.2",
+              "version": "0.44.3",
               "name": "Mochos Esenciales"
             }
           ]
