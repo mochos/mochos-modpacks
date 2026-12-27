@@ -17,11 +17,13 @@ Con el objeto **Generar comerciante** (se fabrica, se compra en la tienda o lo d
 
 ### Equipo y poses
 
-En la pestaña **Apariencia** cada NPC lleva **equipo**: cabeza, pecho, piernas, pies y las dos manos. Haz clic con cualquier objeto (armaduras, armas, herramientas, prendas de Mochos Forja…) y el NPC se pone una copia, sin gastar el tuyo; clic derecho para quitarla. Y elige su **pose**: de pie, sentado, agachado, acostado, tumbado bocabajo, cabeza abajo, saludando, brazos en alto, apuntando con arco, bloqueando con escudo o atacando. Los jugadores también pueden vestir y posar a sus comerciantes si el admin lo permite. Las poses se mantienen también con Entity Model Features y Fresh Animations.
+La pestaña **Apariencia** empieza por el **Tipo** de NPC: **entidad**, **jugador** (con skin normal o HD), **modelo de Blockbench** o **personaje** de mochos.xyz, y debajo solo salen las opciones de ese tipo.
+
+Ahí también cada NPC lleva **equipo**: cabeza, pecho, piernas, pies y las dos manos. Haz clic con cualquier objeto (armaduras, armas, herramientas, prendas de Mochos Forja…) y el NPC se pone una copia, sin gastar el tuyo; clic derecho para quitarla. Y elige su **pose**: de pie, sentado, agachado, acostado, tumbado bocabajo, cabeza abajo, saludando, brazos en alto, apuntando con arco, bloqueando con escudo o atacando. Los jugadores también pueden vestir y posar a sus comerciantes si el admin lo permite. Las poses se mantienen también con Entity Model Features y Fresh Animations.
 
 Los administradores pueden darle a un NPC un **modelo de Blockbench** (`.bbmodel`, con sus texturas) en lugar de una criatura: se sube desde el PC y llega solo a cada jugador, sin paquete de recursos. Si trae animaciones, eliges una y se repite sin parar; se ve al tamaño de Blockbench, la fila **Tamaño** lo ajusta y la caja para hacer clic sigue al modelo. Al exportar el NPC, el modelo va dentro del archivo, así que las plantillas y los paquetes de contenido lo llevan.
 
-También pueden darle un **personaje de Mochos**: el `.zip` que exporta el editor de personajes de [mochos.xyz](https://mochos.xyz). El NPC lleva su skin HD y su **cara animada**: parpadea, mueve los ojos y mueve la boca en sus diálogos, o mantiene una de 24 **expresiones** (feliz, enamorado, llorar…). Si el personaje trae varios **atuendos**, eliges cuál lleva cada NPC. No necesita Mochos Cédula.
+También pueden darle un **personaje de Mochos**: el `.zip` que exporta el editor de personajes de [mochos.xyz](https://mochos.xyz). El NPC lleva su skin HD, sus **prendas 3D**, sus **proporciones** (con su estatura real, de 1 a 3 bloques) y su **cara animada**: parpadea, mueve los ojos y mueve la boca en sus diálogos, o mantiene una de 24 **expresiones** (feliz, enamorado, llorar…). Si el personaje trae varios **atuendos**, eliges cuál lleva cada NPC. No necesita Mochos Cédula.
 
 ### Banqueros y comerciantes de experiencia
 
@@ -68,7 +70,7 @@ En **Administración → NPCs**: permitir comerciantes de jugadores, máximo por
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.43.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.1.4 o posterior para Fabric).
+Requiere **Mochos Esenciales 0.44.3 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior**.
 
 ### Otros addons de Mochos Esenciales
 

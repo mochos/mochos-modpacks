@@ -20,6 +20,8 @@
     "images/126-npcs-aspecto-jugador-skin.webp",
     "images/103-npcs-entidades-para-jugadores.webp",
     "images/104-npcs-aspecto-golem.webp",
+    "images/396-npcs-proporciones-prendas.webp",
+    "images/397-npcs-editor-tipo.webp",
     "images/358-npcs-personajes-mochos.webp",
     "images/359-npcs-editor-personaje-mochos.webp",
     "images/360-npcs-personaje-dialogo.webp",
@@ -66,6 +68,28 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_npcs-0.15.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.15.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-27",
+      "changelog": "Necesita Mochos Esenciales 0.44.3 o posterior.\n\n- **Los personajes de mochos.xyz se ven completos.** El NPC lleva las **prendas 3D** de su personaje y tiene sus **proporciones**: estatura real de 1 a 3 bloques (la caja y el nombre la siguen), complexión, cabeza, hombros, brazos y piernas. También en las plantillas y los paquetes de contenido.\n- **Vuelve a exportar tus personajes** desde mochos.xyz o el launcher 1.16.0 y súbelos otra vez: los `.zip` anteriores no traen las prendas 3D.\n- **Pestaña Apariencia reorganizada:** un desplegable **Tipo** (Entidad, Jugador, Modelo de Blockbench o Personaje) y debajo solo las opciones de ese tipo.\n- Arreglado: un NPC con otro tamaño salía desplazado en la pose «cabeza abajo», y el bioma de un aldeano creado con un comando salía sin nombre.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.44.3", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
+      "file": "builds/mochos_npcs-0.15.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.15.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-27",
+      "changelog": "El addon es el mismo que la 0.15.0 de NeoForge. Necesita Mochos Esenciales 0.44.3 o posterior.\n\n- **Los personajes de mochos.xyz se ven completos.** El NPC lleva las **prendas 3D** de su personaje y tiene sus **proporciones**: estatura real de 1 a 3 bloques (la caja y el nombre la siguen), complexión, cabeza, hombros, brazos y piernas. También en las plantillas y los paquetes de contenido.\n- **Vuelve a exportar tus personajes** desde mochos.xyz o el launcher 1.16.0 y súbelos otra vez: los `.zip` anteriores no traen las prendas 3D.\n- **Pestaña Apariencia reorganizada:** un desplegable **Tipo** (Entidad, Jugador, Modelo de Blockbench o Personaje) y debajo solo las opciones de ese tipo.\n- Arreglado: un NPC con otro tamaño salía desplazado en la pose «cabeza abajo», y el bioma de un aldeano creado con un comando salía sin nombre.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.44.3", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_npcs-0.14.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.14.1",
