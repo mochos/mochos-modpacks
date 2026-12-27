@@ -130,6 +130,17 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.45.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.45.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-27",
+      "changelog": "- **El end gateway en los modelos de Blockbench.** Las caras de una textura llamada `end_gateway` se dibujan con el end gateway de Minecraft, en NPCs, Carteles, Botines y criaturas de la Forja. Con shaders (Iris y Amethyst) usan el efecto del propio shader; si no tiene, la imagen de la textura.\n- **Las texturas emisivas de esos modelos brillan de noche**, con y sin shaders, como ya hacían los objetos de la Forja. Los modelos ya colocados que tengan texturas emisivas también empiezan a brillar.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "L56dlAam", "name": "Diorama 0.16.0" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.44.3-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.44.3",
       "minecraft": ["1.21.1"],
