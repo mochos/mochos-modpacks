@@ -1,3 +1,10 @@
+## 4.31.0
+
+- Actualizado **Mochos NPCs** a 0.15.0: los NPC con un personaje de mochos.xyz llevan sus **prendas 3D** y sus **proporciones** (estatura real de 1 a 3 bloques, complexión, cabeza, hombros, brazos y piernas). La pestaña **Apariencia** se reorganiza con un desplegable de tipo.
+- **Mochos Esenciales** 0.44.3 y **Mochos Apariencia** 0.8.1 ahora se descargan desde CurseForge.
+- Actualizados **Immersive Aircraft** a 1.8.0 y **Polytone** a 5.3.11.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.30.0
 
 - Actualizado **Mochos Cédula** a 1.9.0: **proporciones del cuerpo**. Los personajes de mochos.xyz pueden tener su propia estatura (de 1 a 3 bloques), complexión y tamaño de cabeza, hombros, brazos y piernas, y todos los ven. La armadura, las prendas, la capa y los emotes siguen el cuerpo, y la estatura es real: cambia por dónde cabe el personaje y desde dónde mira.
