@@ -10,6 +10,7 @@
     "images/71-misiones-arbol-y-detalle.webp",
     "images/166-misiones-buscador.webp",
     "images/72-misiones-mision-completada.webp",
+    "images/403-misiones-bloqueo-siempre.webp",
     "images/73-misiones-recompensas-reclamadas.webp",
     "images/74-misiones-seguimiento-en-pantalla.webp",
     "images/145-misiones-y-diarias-en-pantalla.webp",
@@ -40,6 +41,28 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_misiones-0.10.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.10.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-28",
+      "changelog": "Necesita Mochos Esenciales 0.46.0 o posterior.\n\n- **Los bloqueos de crafteo y de uso distinguen los objetos de la Forja.** Antes solo miraban el tipo de ítem, así que bloquear uno bloqueaba todos los hechos con la misma plantilla. Ahora admiten los datos del objeto (`data`) y un nombre propio (`label`).\n- **Un bloqueo puede funcionar siempre** (`always`), aunque el administrador tenga los bloqueos apagados: para las misiones que no tienen sentido sin él. Se cambia con el botón «Siempre» del editor. Los bloqueos que ya existían siguen dependiendo del interruptor.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.46.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
+      "file": "builds/mochos_misiones-0.10.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.10.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-28",
+      "changelog": "El addon es el mismo que la 0.10.0 de NeoForge. Necesita Mochos Esenciales 0.46.0 o posterior.\n\n- **Los bloqueos de crafteo y de uso distinguen los objetos de la Forja.** Antes solo miraban el tipo de ítem, así que bloquear uno bloqueaba todos los hechos con la misma plantilla. Ahora admiten los datos del objeto (`data`) y un nombre propio (`label`).\n- **Un bloqueo puede funcionar siempre** (`always`), aunque el administrador tenga los bloqueos apagados: para las misiones que no tienen sentido sin él. Se cambia con el botón «Siempre» del editor. Los bloqueos que ya existían siguen dependiendo del interruptor.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.46.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_misiones-0.9.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.9.0",

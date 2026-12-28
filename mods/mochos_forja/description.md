@@ -8,6 +8,8 @@
 - **Atributos:** daño, armadura, velocidad, vida, alcance…, con su operación y la ranura en la que funcionan.
 - **Aspecto:** tinte de armaduras de cuero, adornos de armadura (patrón y material), cabezas de jugador y modelos o imágenes propias.
 - **Luz:** cualquier item puede iluminar de verdad su alrededor mientras se lleva en la mano, está en el suelo (también bajo el agua) o, si es un objeto colocable, puesto en el mundo, con un brillo y partículas del color que elijas.
+- **Barra propia:** una barra de energía, cargas o usos donde va la de durabilidad, del color que quieras. La ponen los scripts o los datos del item.
+- **End gateway:** las caras de una textura llamada `end_gateway` se ven como el portal del End, en la mano, en el inventario y puestas en el mundo.
 - **Libros:** título, autor, generación y páginas con formato.
 - **Comida:** cualquier item puede volverse comestible.
 - **General:** cantidad, tipo de item, rareza, brillo de encantamiento, irrompible, resistente al fuego, tamaño de pila, durabilidad, custom model data y ocultar la descripción.
@@ -89,7 +91,7 @@ Los objetos guardados se guardan, cargan y comparten como JSON desde **Administr
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.42.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.2.2 o posterior para Fabric). Opcional: **Curios** (en Fabric, **Trinkets**) para llevar las prendas cosméticas en sus ranuras y crear ranuras propias.
+Requiere **Mochos Esenciales 0.46.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.2.2 o posterior para Fabric). Opcional: **Curios** (en Fabric, **Trinkets**) para llevar las prendas cosméticas en sus ranuras y crear ranuras propias.
 
 Solo los administradores (op con el modo admin) pueden usar la Forja; el Vestuario y Mis cuadros son para todos los jugadores. Los cuadros de jugadores se guardan en `config/mochos_forja/cuadros-jugadores.json`, las criaturas en `config/mochos_forja/criaturas.json` y las categorías de los guardados en `config/mochos_forja/categorias.json`.
 

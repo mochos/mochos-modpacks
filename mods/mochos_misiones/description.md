@@ -28,7 +28,7 @@ Para quien quiera más: enciende **Administración → Misiones → «Edición a
 
 ### Bloqueos de progresión (opcionales)
 
-Las misiones pueden impedir **craftear** un item, **usar** un item, **entrar a una dimensión** o **alejarse** del punto de aparición hasta completarlas. Vienen **apagados**: la campaña trae algunos sugeridos (el Nether hasta tener armadura de hierro, el End hasta los ojos de ender) y el admin los activa con un interruptor. Los jugadores en creativo no se bloquean.
+Las misiones pueden impedir **craftear** un item, **usar** un item, **entrar a una dimensión** o **alejarse** del punto de aparición hasta completarlas. Vienen **apagados**: la campaña trae algunos sugeridos (el Nether hasta tener armadura de hierro, el End hasta los ojos de ender) y el admin los activa con un interruptor. Un bloqueo puede marcarse como «Siempre» para que funcione aunque el interruptor esté apagado. Los jugadores en creativo no se bloquean.
 
 Las variables `{misiones}` y `{misiones%}` muestran las misiones completadas de cada jugador en el Tablist y en los prefijos del chat.
 
@@ -50,7 +50,7 @@ Si **Mochos Trabajos** 0.2.0 o superior está instalado, las misiones pueden ped
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.42.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.1.4 o posterior para Fabric). Opcional: Mochos Trabajos 0.2.0 o posterior.
+Requiere **Mochos Esenciales 0.46.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.1.4 o posterior para Fabric). Opcional: Mochos Trabajos 0.2.0 o posterior.
 
 ### Otros addons de Mochos Esenciales
 

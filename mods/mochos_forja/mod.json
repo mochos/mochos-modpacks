@@ -14,6 +14,7 @@
     "images/94-forja-luz-en-el-suelo.webp",
     "images/95-forja-luz-en-la-mano.webp",
     "images/97-forja-modelo-en-la-mano.webp",
+    "images/401-forja-end-gateway-objetos.webp",
     "images/88-forja-plantillas.webp",
     "images/98-forja-plantilla-de-luz.webp",
     "images/197-forja-prendas.webp",
@@ -68,6 +69,28 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_forja-0.17.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.17.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-28",
+      "changelog": "Necesita Mochos Esenciales 0.46.0 o posterior.\n\n- **El end gateway en los objetos.** Las caras de una textura llamada `end_gateway` se dibujan con el end gateway de Minecraft, en la mano, en el inventario y en los objetos colocados, como ya hacían los NPCs, Carteles y Botines. Con shaders (Iris y Amethyst) usan el efecto del shader, menos en primera persona, donde se ve la imagen de la textura.\n- **Barra propia en un ítem**, donde va la de durabilidad: para energía, cargas o usos. Se guarda en sus datos (`mochos_forja_barra:{valor:40,max:100,color:10898943}`), sin color es morada y con máximo 0 se quita. Los scripts la ponen con `… con barra 40 de 100`.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.46.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
+      "file": "builds/mochos_forja-0.17.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.17.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-28",
+      "changelog": "El addon es el mismo que la 0.17.0 de NeoForge. Necesita Mochos Esenciales 0.46.0 o posterior.\n\n- **El end gateway en los objetos.** Las caras de una textura llamada `end_gateway` se dibujan con el end gateway de Minecraft, en la mano, en el inventario y en los objetos colocados, como ya hacían los NPCs, Carteles y Botines. Con shaders (Iris y Amethyst) usan el efecto del shader, menos en primera persona, donde se ve la imagen de la textura.\n- **Barra propia en un ítem**, donde va la de durabilidad: para energía, cargas o usos. Se guarda en sus datos (`mochos_forja_barra:{valor:40,max:100,color:10898943}`), sin color es morada y con máximo 0 se quita. Los scripts la ponen con `… con barra 40 de 100`.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.46.0", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_forja-0.16.3-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.16.3",

@@ -130,6 +130,28 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.46.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.46.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-28",
+      "changelog": "- **Un script puede quedarse con los viajes.** Mientras los tiene, la pestaña Viajes, los botones de viajar, `/warp`, `/home` y `/tpa` se apagan y dicen por qué. Siguen los portales puestos por los administradores, los que abren otros scripts y los viajes de los operadores en creativo. Al quitar el script todo vuelve como estaba. Lo usa el paquete Herramientas de la Custodia, donde solo se viaja con el Compás.\n- Para addons: `EsAddons.holdTravels` y `releaseTravels`, viajar pagando de otra forma que no sea dinero (`travelToWarp`, `travelToPlace` y `requestTravel` con `TravelFare`), los lugares guardados (`places`, `sharedPlaces`), la privacidad de los viajes (`travelPolicy`, `setTravelPolicy`, `acceptsTravels`), `visiblePlayers` y `friends`; y dibujar caras propias con el end gateway (`api.client.EndGateway`).",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "L56dlAam", "name": "Diorama 0.16.0" }
+      ]
+    },
+    {
+      "file": "builds/mochos_esenciales-0.46.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.46.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-28",
+      "changelog": "El mod es el mismo que la 0.46.0 de NeoForge.\n\n- **Un script puede quedarse con los viajes.** Mientras los tiene, la pestaña Viajes, los botones de viajar, `/warp`, `/home` y `/tpa` se apagan y dicen por qué. Siguen los portales puestos por los administradores, los que abren otros scripts y los viajes de los operadores en creativo. Al quitar el script todo vuelve como estaba. Lo usa el paquete Herramientas de la Custodia, donde solo se viaja con el Compás.\n- Para addons: `EsAddons.holdTravels` y `releaseTravels`, viajar pagando de otra forma que no sea dinero (`travelToWarp`, `travelToPlace` y `requestTravel` con `TravelFare`), los lugares guardados (`places`, `sharedPlaces`), la privacidad de los viajes (`travelPolicy`, `setTravelPolicy`, `acceptsTravels`), `visiblePlayers` y `friends`; y dibujar caras propias con el end gateway (`api.client.EndGateway`).",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.45.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.45.1",
       "minecraft": ["1.21.1"],
