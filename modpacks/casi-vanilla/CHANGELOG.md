@@ -1,3 +1,12 @@
+## 4.32.0
+
+- Actualizado **Mochos Esenciales** a 0.45.1: en los modelos de Blockbench, las texturas llamadas `end_gateway` se dibujan con el **end gateway** de Minecraft (con shaders, con el efecto del shader) y las **texturas emisivas brillan de noche**. Un modelo puede traer también su propia **caja** (`hitbox`).
+- Actualizado **Mochos NPCs** a 0.16.0: **caja de clic propia** para los NPC con modelo de Blockbench, con ancho y alto en Apariencia, para que las cintas, alas o capas no estorben. El modelo se ve más grande en el diálogo y en la ventana de misiones.
+- **Mochos Cédula**: la estatura de los personajes es real por defecto (`estaturaReal`) y ya aparece en su config.
+- **Immersive Aircraft** con el repostaje automático apagado.
+- Actualizados **ImmediatelyFast** a 1.6.16, **Kotlin for Forge** a 5.14.0 y **MineVegas Casino** a 1.1.51.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.31.0
 
 - Actualizado **Mochos NPCs** a 0.15.0: los NPC con un personaje de mochos.xyz llevan sus **prendas 3D** y sus **proporciones** (estatura real de 1 a 3 bloques, complexión, cabeza, hombros, brazos y piernas). La pestaña **Apariencia** se reorganiza con un desplegable de tipo.
