@@ -7,6 +7,9 @@
   "icon": "icon.png",
   "ogImage": "og-image.jpg",
   "gallery": [
+    "images/400-npcs-end-gateway-shaders.webp",
+    "images/399-npcs-caja-de-clic.webp",
+    "images/398-npcs-caja-de-clic-editor.webp",
     "images/127-npcs-skin-hd-por-url.webp",
     "images/99-npcs-comerciante-en-el-mundo.webp",
     "images/228-npcs-poses.webp",
@@ -68,6 +71,28 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_npcs-0.16.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.16.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-28",
+      "changelog": "Necesita Mochos Esenciales 0.45.1 o posterior.\n\n- **Caja de clic propia para los modelos de Blockbench.** En **Apariencia** se escriben su **ancho** y su **alto**, en bloques, y **Caja automática** vuelve a la del modelo. Un modelo con cintas, alas o capa ya no estorba para llegar a lo que hay detrás.\n- **El modelo puede traer su caja:** un grupo o un cubo llamado `hitbox`, que no se dibuja.\n- **El modelo se ve más grande en el diálogo y en la ventana de misiones**, a cualquier tamaño: se ajusta a lo que se dibuja y no a la caja.\n- La caja va en las plantillas, los paquetes de contenido y los NPCs exportados. Los NPCs ya colocados conservan la suya.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.45.1", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
+      "file": "builds/mochos_npcs-0.16.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.16.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-28",
+      "changelog": "El addon es el mismo que la 0.16.0 de NeoForge. Necesita Mochos Esenciales 0.45.1 o posterior.\n\n- **Caja de clic propia para los modelos de Blockbench.** En **Apariencia** se escriben su **ancho** y su **alto**, en bloques, y **Caja automática** vuelve a la del modelo. Un modelo con cintas, alas o capa ya no estorba para llegar a lo que hay detrás.\n- **El modelo puede traer su caja:** un grupo o un cubo llamado `hitbox`, que no se dibuja.\n- **El modelo se ve más grande en el diálogo y en la ventana de misiones**, a cualquier tamaño: se ajusta a lo que se dibuja y no a la caja.\n- La caja va en las plantillas, los paquetes de contenido y los NPCs exportados. Los NPCs ya colocados conservan la suya.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.45.1", "name": "Mochos Esenciales" }
+      ]
+    },
     {
       "file": "builds/mochos_npcs-0.15.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.15.0",

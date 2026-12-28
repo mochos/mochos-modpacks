@@ -130,6 +130,28 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.45.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.45.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-28",
+      "changelog": "- **Un modelo de Blockbench puede traer su propia caja:** un grupo o un cubo llamado `hitbox`. No se dibuja nunca. La usa Mochos NPCs 0.16.0 como caja para hacer clic.\n- Para los addons: `BbModels.Info.hitbox()`.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "L56dlAam", "name": "Diorama 0.16.0" }
+      ]
+    },
+    {
+      "file": "builds/mochos_esenciales-0.45.1-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.45.1",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-28",
+      "changelog": "El mod es el mismo que la 0.45.1 de NeoForge. Trae también lo de la 0.45.0, que en Fabric no salió aparte.\n\n- **El end gateway en los modelos de Blockbench:** las caras de una textura llamada `end_gateway` se dibujan con el end gateway de Minecraft, en NPCs, Carteles, Botines y criaturas de la Forja. Con shaders (Iris y Amethyst) usan el efecto del propio shader; si no tiene, la imagen de la textura.\n- **Las texturas emisivas de esos modelos brillan de noche**, con y sin shaders.\n- **Un modelo puede traer su propia caja:** un grupo o un cubo llamado `hitbox`. La usa Mochos NPCs 0.16.0 para Fabric.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.45.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.45.0",
       "minecraft": ["1.21.1"],
