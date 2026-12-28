@@ -1,3 +1,11 @@
+## 4.33.0
+
+- Actualizado **Mochos Esenciales** a 0.46.0: un script puede **quedarse con los viajes** (apaga la pestaña Viajes, `/warp`, `/home` y `/tpa`, diciendo por qué) y cobrarlos de otra forma.
+- Actualizado **Mochos Scripts** a 0.10.0: control de los **viajes** de Mochos Esenciales, un **buscador** en los paneles y **barras de energía o de carga** en los ítems.
+- Actualizado **Mochos Forja** a 0.17.0: las texturas `end_gateway` se dibujan con el **end gateway** de Minecraft también en los objetos, y los ítems pueden tener una **barra propia** donde va la de durabilidad.
+- Actualizado **Mochos Misiones** a 0.10.0: los bloqueos de crafteo y de uso **distinguen los objetos de la Forja** y pueden funcionar siempre.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.32.0
 
 - Actualizado **Mochos Esenciales** a 0.45.1: en los modelos de Blockbench, las texturas llamadas `end_gateway` se dibujan con el **end gateway** de Minecraft (con shaders, con el efecto del shader) y las **texturas emisivas brillan de noche**. Un modelo puede traer también su propia **caja** (`hitbox`).
