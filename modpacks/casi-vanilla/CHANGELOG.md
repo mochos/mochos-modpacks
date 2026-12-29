@@ -1,3 +1,12 @@
+## 4.34.0
+
+- Actualizado **Mochos Esenciales** a 0.47.1: corregidas las **criaturas invisibles** que llegaban por su cuenta al otro lado de un portal, como la mascota que salta hasta su dueño. Ahora aparecen al momento.
+- Actualizados **Mochos Cédula** a 1.9.1 y **Mochos NPCs** a 0.16.1: con Fresh Animations, los personajes con las piernas largas o cortas ya no tienen las **piernas separadas del cuerpo**, y los hombros no se despegan de los brazos.
+- Actualizado **Mochos Forja** a 0.17.1: las **ranuras de Curios** nuevas se ven al momento.
+- Actualizado **Mochos Misiones** a 0.10.1: el **árbol de misiones** ya no se pierde de vista al arrastrarlo, y tiene un botón para centrarlo.
+- Actualizado **Mochos Scripts** a 0.11.0: los scripts pueden **compartir y renombrar** lugares guardados.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.33.0
 
 - Actualizado **Mochos Esenciales** a 0.46.0: un script puede **quedarse con los viajes** (apaga la pestaña Viajes, `/warp`, `/home` y `/tpa`, diciendo por qué) y cobrarlos de otra forma.
