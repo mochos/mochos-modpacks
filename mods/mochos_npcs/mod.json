@@ -70,6 +70,48 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_npcs-0.16.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.16.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.265"
+      },
+      "date": "2026-12-29",
+      "changelog": "Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **Corregido: las piernas separadas del cuerpo** en los personajes de mochos.xyz con las piernas largas o cortas, cuando se juega con Fresh Animations y su Player Extension. Los hombros anchos o estrechos tampoco se despegan ya de los brazos, y al agacharse o inclinarse el cuerpo queda unido con cualquier proporción.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
+    {
+      "file": "builds/mochos_npcs-0.16.1-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.16.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2026-12-29",
+      "changelog": "El addon es el mismo que la 0.16.1 de NeoForge. Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **Corregido: las piernas separadas del cuerpo** en los personajes de mochos.xyz con las piernas largas o cortas, cuando se juega con Fresh Animations y su Player Extension. Los hombros anchos o estrechos tampoco se despegan ya de los brazos, y al agacharse o inclinarse el cuerpo queda unido con cualquier proporción.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
+    {
       "file": "builds/mochos_npcs-0.16.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.16.0",
       "minecraft": ["1.21.1"],

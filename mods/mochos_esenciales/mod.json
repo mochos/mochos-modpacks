@@ -130,6 +130,47 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.47.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.47.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.265"
+      },
+      "date": "2026-12-29",
+      "changelog": "- **Corregido: criaturas invisibles al otro lado de un portal.** El arreglo de la 0.43.1 cubría a las que cruzan el portal, pero no a las que llegan por su cuenta: la mascota que salta hasta su dueño cuando este viaja, o lo que teletransporta un comando u otro mod dentro del mismo mundo. El juego las dejaba quietas donde estaban, y no se veían hasta desconectarse y volver a entrar. Ahora aparecen al momento, también las que van montadas. Cada jugador necesita esta versión.",
+      "dependencies": [
+        {
+          "source": "modrinth",
+          "project": "diorama-map",
+          "version": "L56dlAam",
+          "name": "Diorama 0.16.0"
+        }
+      ]
+    },
+    {
+      "file": "builds/mochos_esenciales-0.47.1-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.47.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2026-12-29",
+      "changelog": "El mod es el mismo que la 0.47.1 de NeoForge.\n\n- **Corregido: criaturas invisibles al otro lado de un portal.** El arreglo de la 0.43.1 cubría a las que cruzan el portal, pero no a las que llegan por su cuenta: la mascota que salta hasta su dueño cuando este viaja, o lo que teletransporta un comando u otro mod dentro del mismo mundo. El juego las dejaba quietas donde estaban, y no se veían hasta desconectarse y volver a entrar. Ahora aparecen al momento, también las que van montadas. Cada jugador necesita esta versión.",
+      "dependencies": [
+        {
+          "source": "modrinth",
+          "project": "fabric-api",
+          "name": "Fabric API"
+        }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.47.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.47.0",
       "minecraft": ["1.21.1"],

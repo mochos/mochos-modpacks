@@ -20,6 +20,39 @@
   "links": { "website": "https://mochos.xyz" },
   "builds": [
     {
+      "file": "builds/mochoscedula-1.9.1-MC1.21.1-neoforge21.1.248.jar",
+      "version": "1.9.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.248"
+      },
+      "date": "2026-12-29",
+      "changelog": "- **Corregido: las piernas separadas del cuerpo** en los personajes con las piernas largas o cortas, cuando se juega con Fresh Animations y su Player Extension (Entity Model Features). Los hombros anchos o estrechos tampoco se despegan ya de los brazos, y al agacharse, inclinarse o hacer un emote el cuerpo queda unido con cualquier proporción."
+    },
+    {
+      "file": "builds/mochoscedula-1.9.1-MC1.21.1-fabric0.19.5.jar",
+      "version": "1.9.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2026-12-29",
+      "changelog": "El mod es el mismo que la 1.9.1 de NeoForge.\n\n- **Corregido: las piernas separadas del cuerpo** en los personajes con las piernas largas o cortas, cuando se juega con Fresh Animations y su Player Extension (Entity Model Features). Los hombros anchos o estrechos tampoco se despegan ya de los brazos, y al agacharse, inclinarse o hacer un emote el cuerpo queda unido con cualquier proporción.",
+      "dependencies": [
+        {
+          "source": "modrinth",
+          "project": "fabric-api",
+          "name": "Fabric API"
+        }
+      ]
+    },
+    {
       "file": "builds/mochoscedula-1.9.0-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.9.0",
       "minecraft": ["1.21.1"],
