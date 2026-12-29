@@ -130,6 +130,28 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_esenciales-0.47.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.47.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-29",
+      "changelog": "- Para addons: `EsAddons.sharePlace` y `renamePlace` comparten y renombran los lugares guardados, y `Place` dice si es público y con qué grupos está compartido. Lo usa el Compás del paquete Herramientas de la Custodia.",
+      "dependencies": [
+        { "source": "modrinth", "project": "diorama-map", "version": "L56dlAam", "name": "Diorama 0.16.0" }
+      ]
+    },
+    {
+      "file": "builds/mochos_esenciales-0.47.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.47.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-29",
+      "changelog": "El mod es el mismo que la 0.47.0 de NeoForge.\n\n- Para addons: `EsAddons.sharePlace` y `renamePlace` comparten y renombran los lugares guardados, y `Place` dice si es público y con qué grupos está compartido. Lo usa el Compás del paquete Herramientas de la Custodia.",
+      "dependencies": [
+        { "source": "modrinth", "project": "fabric-api", "name": "Fabric API" }
+      ]
+    },
+    {
       "file": "builds/mochos_esenciales-0.46.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.46.0",
       "minecraft": ["1.21.1"],

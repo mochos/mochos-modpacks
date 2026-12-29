@@ -35,6 +35,28 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_scripts-0.11.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.11.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "neoforge", "minVersion": "21.1.265" },
+      "date": "2026-12-29",
+      "changelog": "Necesita Mochos Esenciales 0.47.0 o posterior.\n\n- **Compartir y renombrar lugares:** `compartir el destino … con …`, `dejar de compartir el destino … con …`, `el destino … está compartido con …` y `renombrar el destino … a …`. Se comparte con `\"todos\"` o con uno de `los grupos para compartir de jugador`; `nombre del grupo …` da su nombre.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.47.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
+      "file": "builds/mochos_scripts-0.11.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.11.0",
+      "minecraft": ["1.21.1"],
+      "loader": { "type": "fabric", "minVersion": "0.19.5" },
+      "date": "2026-12-29",
+      "changelog": "El addon es el mismo que la 0.11.0 de NeoForge. Necesita Mochos Esenciales 0.47.0 o posterior.\n\n- **Compartir y renombrar lugares:** `compartir el destino … con …`, `dejar de compartir el destino … con …`, `el destino … está compartido con …` y `renombrar el destino … a …`. Se comparte con `\"todos\"` o con uno de `los grupos para compartir de jugador`; `nombre del grupo …` da su nombre.",
+      "dependencies": [
+        { "source": "mochos", "project": "mochos_esenciales", "version": "0.47.0", "name": "Mochos Esenciales" }
+      ]
+    },
+    {
       "file": "builds/mochos_scripts-0.10.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.10.0",
       "minecraft": ["1.21.1"],

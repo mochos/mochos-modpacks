@@ -21,7 +21,7 @@ comando /curar [<jugador>]:
 - **Mobs y entidades:** generar, nombrar, equipar, efectos de poción, salud, fuego, empujar y atraer (también objetos del suelo), rayos y explosiones.
 - **Ítems** con nombre y descripción de colores, inventarios, **sonidos** y **partículas**.
 - **Menús de cofre** con botones que ejecutan código al hacer clic, y **paneles** con la interfaz de Mochos (textos, imágenes, ítems, barras, campos, buscador y botones con icono).
-- **Viajes** de Mochos Esenciales: warps y lugares, cobrar un viaje con lo que quieras o dejar que solo se viaje como diga el script.
+- **Viajes** de Mochos Esenciales: warps y lugares, compartirlos o renombrarlos, cobrar un viaje con lo que quieras o dejar que solo se viaje como diga el script.
 - **Mensajes directos** como un personaje y el **progreso de los jugadores en un archivo** `.datos.yml`.
 - **Cambiar ítems:** encantamientos, durabilidad y durabilidad máxima, irrompible, descripción, nbt y cualquier componente como en `/give` (`!componente` lo quita); y leerlos: durabilidad, nivel de un encantamiento, nbt y sus valores.
 - **Romper bloques como una herramienta**, soltando lo que daría con Fortuna o Toque de seda, y comprobar si un jugador **puede romper** en un sitio según los terrenos.
@@ -119,7 +119,7 @@ Trae **doce scripts de ejemplo** (deshabilitados) en `config/mochos_scripts/scri
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** (para la pestaña Scripts, las teclas y los paneles; los jugadores sin el addon ven igual los menús y mensajes) |
 
-Requiere **Mochos Esenciales 0.46.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos, y **Mochos Trabajos 0.7.0 o posterior** para sus niveles y experiencia.
+Requiere **Mochos Esenciales 0.47.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos, y **Mochos Trabajos 0.7.0 o posterior** para sus niveles y experiencia.
 
 - Scripts: `config/mochos_scripts/scripts/**/*.msk` (un `-` delante del nombre lo deshabilita).
 - Editor web: puerto **8124** (`config/mochos_scripts-common.toml`); cada enlace lleva un token que caduca.
