@@ -1,3 +1,11 @@
+## 4.36.0
+
+- Actualizado **Mochos Constructor** a 0.5.1: la **Mesa de arquitectura ya no sirve para encontrar menas**. Al escanear, las menas y los escombros ancestrales salen como la roca que tienen alrededor (se puede apagar en Administración → Constructor).
+- Actualizado **Mochos Apariencia** a 0.8.2: con Mochos Cédula 1.10.0, las skins se ven **con relieve** también en las tarjetas de las skins que subes.
+- Actualizado **Mochos Scripts** a 0.12.0: `ubicación libre hasta … bloques hacia donde mira jugador`, para saltos y teletransportes cortos que no atraviesan paredes.
+- Actualizado **Polytone** a 5.3.12.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.35.0
 
 - Actualizado **Mochos Cédula** a 1.10.0: las skins tienen **relieve**. El pelo, los gorros, las chaquetas, las mangas y los pantalones de la segunda capa ya no son láminas planas, también en las skins **HD**. Se ve en los jugadores a menos de 12 bloques, en primera persona, en el inventario y en la pantalla de título, y se puede apagar en la configuración del mod.
