@@ -8,6 +8,7 @@
   "ogImage": "og-image.jpg",
   "gallery": [
     "images/234-constructor-vista-previa.webp",
+    "images/408-constructor-escaneo-oculta-menas.webp",
     "images/383-constructor-mesa-construir.webp",
     "images/384-constructor-mesa-construyendo.webp",
     "images/385-constructor-mesa-escanear.webp",
@@ -34,6 +35,60 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_constructor-0.5.1-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.5.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.265"
+      },
+      "date": "2026-12-31",
+      "changelog": "Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **La Mesa de arquitectura ya no sirve para encontrar menas.** Al escanear, las menas y los escombros ancestrales salen como la roca que tienen alrededor (piedra, pizarra profunda, granito, netherrack, la roca de otra dimensión…) en el plano, la vista previa en 3D, la lista de bloques y el precio. También los bloques de metal en bruto enterrados en las vetas grandes. Una mena puesta como adorno sale igual como roca.\n- Administración → Constructor: **«Ocultar las menas al escanear»**, encendido de fábrica.\n- Los planos hechos antes no cambian.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        },
+        {
+          "source": "modrinth",
+          "project": "worldedit",
+          "version": "WTAFvuRx",
+          "name": "WorldEdit 7.3.8"
+        }
+      ]
+    },
+    {
+      "file": "builds/mochos_constructor-0.5.1-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.5.1",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2026-12-31",
+      "changelog": "El addon es el mismo que la 0.5.1 de NeoForge. Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **La Mesa de arquitectura ya no sirve para encontrar menas.** Al escanear, las menas y los escombros ancestrales salen como la roca que tienen alrededor (piedra, pizarra profunda, granito, netherrack, la roca de otra dimensión…) en el plano, la vista previa en 3D, la lista de bloques y el precio. También los bloques de metal en bruto enterrados en las vetas grandes. Una mena puesta como adorno sale igual como roca.\n- Administración → Constructor: **«Ocultar las menas al escanear»**, encendido de fábrica.\n- Los planos hechos antes no cambian.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        },
+        {
+          "source": "modrinth",
+          "project": "worldedit",
+          "version": "WTAFvuRx",
+          "name": "WorldEdit 7.3.8"
+        }
+      ]
+    },
     {
       "file": "builds/mochos_constructor-0.5.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.5.0",

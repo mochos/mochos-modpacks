@@ -9,7 +9,7 @@ Es el **sistema de skins y capas del servidor, independiente del launcher**: no 
 - **Brazos clásicos o delgados** para cada skin.
 - **Capas:** sube capas de 64×32, HD hasta 1024×512 o el formato antiguo de 22×17, y elige **Sin capa**, **La de tu cuenta** o una de las tuyas. Se ven en la espalda y en el élitro.
 - **Tu biblioteca:** todas tus skins con su vista previa; un clic para ponerte otra, o volver a tu skin de Minecraft.
-- **Tus skins de Mochos:** con **Mochos Cédula** instalado, las skins de tu cuenta de Mochos vienen precargadas. Se usan pero no se modifican (se gestionan desde el launcher, y Cédula solo deja elegirlas a las cuentas verificadas con Microsoft o Discord). Tus skins adicionales se suben y editan como siempre y tienen prioridad. El botón **recargar** trae al momento las skins nuevas o cambiadas de mochos.xyz. Con **Cédula 1.1.0 o posterior**, tus **capas de Mochos** también salen en la vista Capas y elegir una la cambia también en Cédula.
+- **Tus skins de Mochos:** con **Mochos Cédula** instalado, las skins de tu cuenta de Mochos vienen precargadas. Se usan pero no se modifican (se gestionan desde el launcher, y Cédula solo deja elegirlas a las cuentas verificadas con Microsoft o Discord). Tus skins adicionales se suben y editan como siempre y tienen prioridad. El botón **recargar** trae al momento las skins nuevas o cambiadas de mochos.xyz. Con **Cédula 1.1.0 o posterior**, tus **capas de Mochos** también salen en la vista Capas y elegir una la cambia también en Cédula. Con **Cédula 1.10.0 o posterior**, las skins se ven **con relieve**, también las que subes tú.
 - **También fuera del juego:** tu skin subida se ve en las cabezas de jugador, en las caras de los jugadores desconectados (grupos, rankings…) y, con **Mochos Mapa Web**, en el mapa web.
 - **Cambio rápido:** con **Mochos Acciones Rápidas**, cambia de skin desde la rueda sin abrir ninguna pantalla.
 - Compatible con **Sable Ragdolls**: el jugador conserva su skin en modo ragdoll.
@@ -26,7 +26,7 @@ En **Administración → Apariencia**: cuántas skins (y capas) puede tener cada
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** |
 
-Requiere **Mochos Esenciales 0.42.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.1.2 o posterior para Fabric).
+Requiere **Mochos Esenciales 0.47.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.1.2 o posterior para Fabric).
 
 ### Otros addons de Mochos Esenciales
 

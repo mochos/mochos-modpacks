@@ -37,6 +37,48 @@
   "offer": false,
   "builds": [
     {
+      "file": "builds/mochos_scripts-0.12.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.12.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.265"
+      },
+      "date": "2026-12-31",
+      "changelog": "Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **`ubicación libre hasta 7 bloques hacia donde mira jugador`:** hasta dónde llega un jugador en línea recta hacia donde mira, sin atravesar nada. Se detiene delante de la primera pared, puerta, valla o cristal, resbala por el suelo si mira hacia abajo y sube escalones de un bloque. Sirve para saltos y teletransportes cortos que no dejen colarse en una casa.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
+    {
+      "file": "builds/mochos_scripts-0.12.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.12.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2026-12-31",
+      "changelog": "El addon es el mismo que la 0.12.0 de NeoForge. Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **`ubicación libre hasta 7 bloques hacia donde mira jugador`:** hasta dónde llega un jugador en línea recta hacia donde mira, sin atravesar nada. Se detiene delante de la primera pared, puerta, valla o cristal, resbala por el suelo si mira hacia abajo y sube escalones de un bloque. Sirve para saltos y teletransportes cortos que no dejen colarse en una casa.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
+    {
       "file": "builds/mochos_scripts-0.11.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.11.0",
       "minecraft": ["1.21.1"],

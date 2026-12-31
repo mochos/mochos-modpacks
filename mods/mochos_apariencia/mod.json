@@ -8,6 +8,7 @@
   "ogImage": "og-image.jpg",
   "gallery": [
     "images/351-apariencia-proporciones.webp",
+    "images/409-apariencia-relieve.webp",
     "images/60-apariencia-skins-de-mochos.webp",
     "images/61-apariencia-skin-adicional.webp",
     "images/312-apariencia-vista-capas.webp",
@@ -28,6 +29,48 @@
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_apariencia-0.8.2-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.8.2",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.265"
+      },
+      "date": "2026-12-31",
+      "changelog": "Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **Con Mochos Cédula 1.10.0: las skins se ven con relieve** (la segunda capa con volumen) también en las tarjetas de las skins que subes, como ya pasaba en la vista previa grande y en las de mochos.xyz. Si apagas el relieve en Cédula, aquí también se apaga.\n- Con un Cédula anterior, o sin él, todo sigue como antes.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
+    {
+      "file": "builds/mochos_apariencia-0.8.2-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.8.2",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2026-12-31",
+      "changelog": "El addon es el mismo que la 0.8.2 de NeoForge. Necesita Mochos Esenciales 0.47.1 o posterior.\n\n- **Con Mochos Cédula 1.10.0: las skins se ven con relieve** (la segunda capa con volumen) también en las tarjetas de las skins que subes, como ya pasaba en la vista previa grande y en las de mochos.xyz. Si apagas el relieve en Cédula, aquí también se apaga.\n- Con un Cédula anterior, o sin él, todo sigue como antes.",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.47.1",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
     {
       "file": "builds/mochos_apariencia-0.8.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.8.1",

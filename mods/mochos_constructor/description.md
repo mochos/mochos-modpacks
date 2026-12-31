@@ -28,7 +28,7 @@ Clic derecho al aire con el Selector abre un panel a un lado, sin tapar el mundo
 - La mesa calcula el **presupuesto** (gratis, fijo o por bloque, con un tamaño gratis) y la **lista de materiales**, en verde o en rojo según lo que haya en los **cofres, barriles o cajas de shulker pegados a ella**.
 - Construye **poco a poco** con esos materiales y espera si falta alguno. Lo que estorba se rompe: recogido en los contenedores (pagando cada bloque) o desaparecido.
 - Mientras construye no se puede romper ni mover el plano, y solo su creador la abre. Cancelar avisa de que lo colocado se queda y el dinero no vuelve.
-- **Escanea** una zona con **papel y tinta** y llévate un **Plano** nuevo para dar o vender. Una **vista previa en 3D** (girar, mover y acercar) enseña lo que se copia y una lista permite **ignorar tipos de bloque**. El plano guarda toda la zona con su aire, que no cuenta en el precio; al construirlo con «Pegar también el aire» se paga cada bloque roto para dejar aire. La caja amarilla de la zona se queda a la vista al cerrar la mesa. Los admins crean Planos de los esquemas del servidor.
+- **Escanea** una zona con **papel y tinta** y llévate un **Plano** nuevo para dar o vender. Una **vista previa en 3D** (girar, mover y acercar) enseña lo que se copia y una lista permite **ignorar tipos de bloque**. El plano guarda toda la zona con su aire, que no cuenta en el precio; al construirlo con «Pegar también el aire» se paga cada bloque roto para dejar aire. La caja amarilla de la zona se queda a la vista al cerrar la mesa. Las **menas salen como la roca de alrededor**: la mesa no sirve para buscarlas. Los admins crean Planos de los esquemas del servidor.
 - Si el admin lo permite, **exporta** el plano como `.schem` a tu computador e **importa** tus `.schem` como Planos nuevos, pagando como un escaneo.
 - Se fabrica con papel, tinta, una mesa de trabajo y tablones, y funciona **también sin WorldEdit**.
 
@@ -47,7 +47,7 @@ Los operadores siempre pueden usarlo. En **Administración → Constructor** enc
 | Servidor | **Obligatorio**; **WorldEdit 7.3** para las herramientas (la mesa funciona sin él) |
 | Cliente | **Obligatorio** (WorldEdit solo hace falta para jugar en un mundo propio) |
 
-Requiere **Mochos Esenciales 0.41.0 o posterior** y **WorldEdit 7.3**: al instalar el addon desde el launcher también se instalan, si no los tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.2.1 o posterior para Fabric).
+Requiere **Mochos Esenciales 0.47.1 o posterior** y **WorldEdit 7.3**: al instalar el addon desde el launcher también se instalan, si no los tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.2.1 o posterior para Fabric).
 
 - Esquemas: la carpeta de WorldEdit (`config/worldedit/schematics`).
 - Ajustes: `config/mochos_constructor/ajustes.json`.
