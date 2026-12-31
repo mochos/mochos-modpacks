@@ -1,3 +1,8 @@
+## 4.35.0
+
+- Actualizado **Mochos Cédula** a 1.10.0: las skins tienen **relieve**. El pelo, los gorros, las chaquetas, las mangas y los pantalones de la segunda capa ya no son láminas planas, también en las skins **HD**. Se ve en los jugadores a menos de 12 bloques, en primera persona, en el inventario y en la pantalla de título, y se puede apagar en la configuración del mod.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.34.0
 
 - Actualizado **Mochos Esenciales** a 0.47.1: corregidas las **criaturas invisibles** que llegaban por su cuenta al otro lado de un portal, como la mascota que salta hasta su dueño. Ahora aparecen al momento.
