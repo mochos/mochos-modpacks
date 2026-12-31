@@ -33,6 +33,26 @@
       "changelog": "- **Skins con relieve:** la segunda capa de las skins (pelo, gorros, chaquetas, mangas y pantalones) ya no es una lámina plana: tiene **volumen**, también en las skins **HD**, con todo su detalle. Se ve en ti y en los demás, en primera persona, en el inventario, en el selector y en la pantalla de título, y sigue los emotes, la armadura y las proporciones del cuerpo.\n- Se ve en los jugadores a menos de **12 bloques**; más lejos, la capa es la de siempre. La distancia y el propio relieve se cambian en la configuración del mod (**Mods → Mochos Cédula → Configuración**).\n- Basta con que lo tenga cada jugador: el **servidor** puede seguir con la versión anterior. Con **3D Skin Layers** instalado, el relieve lo pone ese mod."
     },
     {
+      "file": "builds/mochoscedula-1.10.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "1.10.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2026-12-30",
+      "changelog": "El mod es el mismo que la 1.10.0 de NeoForge.\n\n- **Skins con relieve:** la segunda capa de las skins (pelo, gorros, chaquetas, mangas y pantalones) ya no es una lámina plana: tiene **volumen**, también en las skins **HD**, con todo su detalle. Se ve en ti y en los demás, en primera persona, en el inventario, en el selector y en la pantalla de título, y sigue los emotes, la armadura y las proporciones del cuerpo.\n- Se ve en los jugadores a menos de **12 bloques**; más lejos, la capa es la de siempre. La distancia y el propio relieve se cambian en la configuración del mod (**Mods → Mochos Cédula → Configuración**).\n- Basta con que lo tenga cada jugador: el **servidor** puede seguir con la versión anterior. Con **3D Skin Layers** instalado, el relieve lo pone ese mod.",
+      "dependencies": [
+        {
+          "source": "modrinth",
+          "project": "fabric-api",
+          "name": "Fabric API"
+        }
+      ]
+    },
+    {
       "file": "builds/mochoscedula-1.9.1-MC1.21.1-neoforge21.1.248.jar",
       "version": "1.9.1",
       "minecraft": [
