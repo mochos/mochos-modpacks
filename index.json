@@ -247,6 +247,34 @@
       "icon": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/icon.png",
       "builds": [
         {
+          "version": "1.10.1",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.248"
+          },
+          "fileName": "mochoscedula-1.10.1-MC1.21.1-neoforge21.1.248.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.10.1-MC1.21.1-neoforge21.1.248.jar",
+          "sha1": "49b40931280636fb1632adfe58751a7659a37a7d",
+          "size": 1573596
+        },
+        {
+          "version": "1.10.1",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "fabric",
+            "minVersion": "0.19.5"
+          },
+          "fileName": "mochoscedula-1.10.1-MC1.21.1-fabric0.19.5.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.10.1-MC1.21.1-fabric0.19.5.jar",
+          "sha1": "e3f7fffc8714bac24bdc14d5109542d06a7b0ed9",
+          "size": 2268907
+        },
+        {
           "version": "1.10.0",
           "minecraft": [
             "1.21.1"
@@ -3756,8 +3784,47 @@
       },
       "featured": false,
       "dev": false,
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "builds": [
+        {
+          "version": "1.10.1",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "neoforge",
+            "minVersion": "21.1.248"
+          },
+          "fileName": "mochoscedula-1.10.1-MC1.21.1-neoforge21.1.248.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.10.1-MC1.21.1-neoforge21.1.248.jar",
+          "sha1": "49b40931280636fb1632adfe58751a7659a37a7d",
+          "size": 1573596,
+          "date": "2027-01-01",
+          "changelog": "- **Corregido: la manga separada del brazo** en las skins de brazos delgados (3 px). La segunda capa del brazo derecho se dibujaba un píxel hacia fuera, con un hueco entre la manga y el brazo.\n- Basta con que lo tenga cada jugador: el **servidor** puede seguir con la versión anterior."
+        },
+        {
+          "version": "1.10.1",
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loader": {
+            "type": "fabric",
+            "minVersion": "0.19.5"
+          },
+          "fileName": "mochoscedula-1.10.1-MC1.21.1-fabric0.19.5.jar",
+          "url": "https://raw.githubusercontent.com/mochos/mochos-modpacks/main/mods/mochoscedula/builds/mochoscedula-1.10.1-MC1.21.1-fabric0.19.5.jar",
+          "sha1": "e3f7fffc8714bac24bdc14d5109542d06a7b0ed9",
+          "size": 2268907,
+          "date": "2027-01-01",
+          "changelog": "El mod es el mismo que la 1.10.1 de NeoForge.\n\n- **Corregido: la manga separada del brazo** en las skins de brazos delgados (3 px). La segunda capa del brazo derecho se dibujaba un píxel hacia fuera, con un hueco entre la manga y el brazo.\n- Basta con que lo tenga cada jugador: el **servidor** puede seguir con la versión anterior.",
+          "dependencies": [
+            {
+              "source": "modrinth",
+              "project": "fabric-api",
+              "name": "Fabric API"
+            }
+          ]
+        },
         {
           "version": "1.10.0",
           "minecraft": [
