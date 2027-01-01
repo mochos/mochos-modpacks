@@ -1,3 +1,8 @@
+## 4.36.1
+
+- Actualizado **Mochos Cédula** a 1.10.1: en las skins de **brazos delgados** (3 px), la manga con relieve del brazo derecho ya no queda separada del brazo.
+- Siguen siendo 102 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.36.0
 
 - Actualizado **Mochos Constructor** a 0.5.1: la **Mesa de arquitectura ya no sirve para encontrar menas**. Al escanear, las menas y los escombros ancestrales salen como la roca que tienen alrededor (se puede apagar en Administración → Constructor).
