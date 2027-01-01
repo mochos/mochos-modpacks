@@ -1,5 +1,5 @@
 {
-  "version": "4.36.1",
+  "version": "4.37.0",
   "mods": [
     {
       "name": "[EMF] Entity Model Features",
@@ -240,6 +240,9 @@
       "url": "https://modrinth.com/mod/minevegas-casino",
       "icon": "https://cdn.modrinth.com/data/nLJ7MDO8/9e491054756968678805c401f218f1cc51e0d55c_96.webp",
       "platform": "modrinth"
+    },
+    {
+      "name": "Mo-Glass-1.10.1-MC1.21-NeoForge"
     },
     {
       "name": "mochos_acciones-0.4.1-MC1.21.1-neoforge21.1.265"

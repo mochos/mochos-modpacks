@@ -1,3 +1,10 @@
+## 4.37.0
+
+- Añadido **Mo' Glass**: **losas y escaleras de cristal**, también de colores, y cristal sin bordes para ventanas.
+- **Mochos Cédula**: el **relieve** de las skins y su distancia ya aparecen en la configuración del mod.
+- **Roughly Enough Items** sin el panel de favoritos.
+- Ahora son 103 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.36.1
 
 - Actualizado **Mochos Cédula** a 1.10.1: en las skins de **brazos delgados** (3 px), la manga con relieve del brazo derecho ya no queda separada del brazo.
