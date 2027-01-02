@@ -1,3 +1,11 @@
+## 4.38.0
+
+- Actualizado **Mochos Esenciales** a 0.48.0: **antitrampas** (apagado por defecto), en Administración → Jugadores. Compara los mods y paquetes de recursos de cada jugador con una lista de trampas conocidas, puede bloquear la entrada y avisa de indicios como una minería sospechosa. Las warps pueden tener de icono una imagen o un objeto de la Forja.
+- Actualizado **Mochos Scripts** a 0.13.0: los **datos de los scripts se ven y se editan** en la pestaña Scripts y en el editor web.
+- Actualizados **Mochos Mapa Web** a 0.11.0 y **Mochos Acciones** a 0.4.2: los iconos nuevos de las warps se ven en el mapa web y en la rueda.
+- Actualizado **Diorama** a 0.17.0.
+- Siguen siendo 103 mods, 9 paquetes de recursos y 3 shaders.
+
 ## 4.37.0
 
 - Añadido **Mo' Glass**: **losas y escaleras de cristal**, también de colores, y cristal sin bordes para ventanas.
