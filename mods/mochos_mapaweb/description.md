@@ -6,7 +6,7 @@
 - **Jugadores con su skin**: la subida con Mochos Apariencia, la skin de Mochos (la de Mochos Cédula), la de su cuenta o la skin por defecto. Puedes **seguir** a cualquiera para que el mapa lo mantenga en el centro (también con `?seguir=Nombre` en el enlace). Solo salen quienes **comparten su posición en el mapa** (cada jugador lo elige en Configuración); los espectadores nunca.
 - **Waypoints públicos** del mapa de Mochos Esenciales, los de la dimensión que se ve, con buscador y clic para ir. Los waypoints de grupos nunca se publican: con la sesión iniciada, cada jugador ve además **los suyos y los de sus grupos**, solo él.
 - Al **cambiar de dimensión**, si en la vista no hay nada explorado, el mapa se mueve solo al terreno descubierto más cercano.
-- **Warps del servidor** con el icono que tienen en el juego, en 3D como en el inventario, su nombre y su descripción, y una lista para buscarlos y centrar el mapa en ellos.
+- **Warps del servidor** con el icono que tienen en el juego (un ítem en 3D como en el inventario, un objeto de Mochos Forja o una imagen), su nombre y su descripción, y una lista para buscarlos y centrar el mapa en ellos.
 - **Terrenos** con su nombre y dueño (nunca miembros ni permisos).
 - **Niebla de guerra:** los terrenos cuyo dueño la activa en Mochos Esenciales se ven tapados por nubes oscuras, con unos chunks de margen. El servidor nunca envía lo que hay debajo, ni a los jugadores que están dentro.
 - **Chat global** (opcional, solo lectura) con entradas y salidas, y **lista de conectados**. Si el servidor usa el texto enriquecido de Mochos Esenciales, el chat, los terrenos y los waypoints salen limpios, sin etiquetas.
@@ -44,7 +44,7 @@ Todo se configura en **Administración → Mapa web**, sin tocar archivos:
 | Servidor | **Obligatorio** |
 | Cliente | Opcional: solo los admins, para la sección de Administración. Los jugadores no lo necesitan. |
 
-Requiere **Mochos Esenciales 0.42.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior** (con Mochos Esenciales 0.44.2.1 o posterior para Fabric).
+Requiere **Mochos Esenciales 0.48.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior**.
 
 Sustituye a **Diorama Addons: Web Map**: si están los dos instalados, Mochos Mapa Web avisa y no arranca su servidor web. La primera vez descarga de Mojang el jar del cliente de Minecraft (unos 27 MB) para leer las texturas. Abre el puerto del mapa (por defecto **8123**) en el firewall o en el panel de tu hosting.
 

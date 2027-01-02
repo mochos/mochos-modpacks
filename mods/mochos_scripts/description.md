@@ -84,7 +84,7 @@ al pulsar la tecla "Abrir la tienda" por defecto "J, K":
 ### Mensajes de personajes y progreso en un archivo
 
 - `enviar mensaje directo "Te espero junto al faro." a jugador como "Maestra Ilvane" con icono amethyst_shard` escribe en el chat de Mochos Esenciales **como un personaje**: abre su conversación, queda en el historial y llega aunque el jugador esté desconectado.
-- La opción `datos: res` en `opciones:` guarda el progreso de los jugadores en **`<script>.datos.yml`**, junto al script, **agrupado por jugador** con su nombre: para leerlo sin entrar al juego.
+- La opción `datos: res` en `opciones:` guarda el progreso de los jugadores en **`<script>.datos.yml`**, junto al script, **agrupado por jugador** con su nombre: para leerlo sin entrar al juego. También se **ve y se edita** en la pestaña Scripts y en el editor web: solo cambian las líneas que tocas.
 - `al caer un ítem al suelo` (soltado, al morir, de un bloque…) y `al soltar un ítem` pueden **cambiar el ítem que cae**.
 
 ### Pensado para no romperse
@@ -119,7 +119,7 @@ Trae **doce scripts de ejemplo** (deshabilitados) en `config/mochos_scripts/scri
 | Servidor | **Obligatorio** |
 | Cliente | **Obligatorio** (para la pestaña Scripts, las teclas y los paneles; los jugadores sin el addon ven igual los menús y mensajes) |
 
-Requiere **Mochos Esenciales 0.47.1 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos, y **Mochos Trabajos 0.7.0 o posterior** para sus niveles y experiencia.
+Requiere **Mochos Esenciales 0.48.0 o posterior**: al instalar el addon desde el launcher también se instala, si no lo tienes. Minecraft **1.21.1** y **NeoForge 21.1.265 o superior**, o **Fabric Loader 0.19.5 o superior**. Opcional: **Mochos Forja 0.4.0 o posterior** para usar sus objetos guardados y modelos, y **Mochos Trabajos 0.7.0 o posterior** para sus niveles y experiencia.
 
 - Scripts: `config/mochos_scripts/scripts/**/*.msk` (un `-` delante del nombre lo deshabilita).
 - Editor web: puerto **8124** (`config/mochos_scripts-common.toml`); cada enlace lleva un token que caduca.

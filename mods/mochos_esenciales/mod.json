@@ -121,7 +121,13 @@
     "images/49-admin-configuraciones.webp",
     "images/50-admin-configuraciones-advertencia.webp",
     "images/56-configuracion-voice-chat.webp",
-    "images/57-voice-chat-grupos.webp"
+    "images/57-voice-chat-grupos.webp",
+    "images/410-antitrampas-avisos.webp",
+    "images/411-antitrampas-trampas.webp",
+    "images/413-antitrampas-registro.webp",
+    "images/414-antitrampas-no-entra.webp",
+    "images/415-warps-iconos.webp",
+    "images/416-warp-editar.webp"
   ],
   "tags": ["Utilidad", "Economía", "Social", "Servidores"],
   "authors": ["lorspi"],
@@ -129,6 +135,47 @@
   "featured": true,
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_esenciales-0.48.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.48.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.265"
+      },
+      "date": "2027-01-01",
+      "changelog": "- **Antitrampas** (módulo nuevo, apagado por defecto), en Administración → Jugadores → Antitrampas:\n  - El juego de cada jugador dice al entrar **qué mods y paquetes de recursos lleva**, y otra vez si cambia de paquetes. Se comparan con una lista de trampas conocidas (Wurst, Meteor, LiquidBounce, BleachHack, Advanced XRay, paquetes de xray…) a la que puedes añadir las tuyas. Cada una se ignora, avisa o bloquea.\n  - **Bloqueo automático** opcional: quien lleve algo marcado como «Bloquear» no entra hasta quitarlo. Le dice qué es y queda registrado. No es un baneo.\n  - **Avisos** de lo que no está en la lista pero da indicios: un nombre sospechoso, un paquete que deja la piedra invisible o un juego que no responde. Los revisas y decides: está bien, dar permiso, añadir a la lista o banear.\n  - **Minería**: avisa de quien encuentra muchas vetas ocultas de diamante o escombros ancestrales picando muy poca piedra. Las que están a la vista en una cueva no cuentan. Las menas son la etiqueta `mochos_esenciales:antitrampas_menas`.\n  - **Con permiso**: jugadores que pueden usar trampas (moderación, desarrollo). No se les bloquea, pero se ve cuáles llevan. Los administradores tampoco se bloquean.\n  - Es un filtro, no una garantía: la lista la da el juego del jugador, y una trampa hecha para esconderse puede mentir. Los archivos están en `config/mochos_esenciales/antitrampas/`.\n- **Lo que llevas con rienda cruza siempre contigo los portales**, también si las entidades no cruzan solas o no caben.\n- **Warps:** «Mover aquí» las lleva a donde estás, como con los lugares. El icono puede ser cualquier ítem, el que tienes en la mano con su aspecto, un objeto o modelo de Mochos Forja, o una **imagen** de tu equipo o de una dirección web.\n- **Compatible con Diorama 0.17.0.**\n- Para addons: `EsAddons.warpItem` y `warpImage`, y `Warp.image()`.",
+      "dependencies": [
+        {
+          "source": "modrinth",
+          "project": "diorama-map",
+          "version": "9jX6naiW",
+          "name": "Diorama 0.17.0"
+        }
+      ]
+    },
+    {
+      "file": "builds/mochos_esenciales-0.48.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.48.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2027-01-01",
+      "changelog": "El mod es el mismo que la 0.48.0 de NeoForge.\n\n- **Antitrampas** (módulo nuevo, apagado por defecto), en Administración → Jugadores → Antitrampas:\n  - El juego de cada jugador dice al entrar **qué mods y paquetes de recursos lleva**, y otra vez si cambia de paquetes. Se comparan con una lista de trampas conocidas (Wurst, Meteor, LiquidBounce, BleachHack, Advanced XRay, paquetes de xray…) a la que puedes añadir las tuyas. Cada una se ignora, avisa o bloquea.\n  - **Bloqueo automático** opcional: quien lleve algo marcado como «Bloquear» no entra hasta quitarlo. Le dice qué es y queda registrado. No es un baneo.\n  - **Avisos** de lo que no está en la lista pero da indicios: un nombre sospechoso, un paquete que deja la piedra invisible o un juego que no responde. Los revisas y decides: está bien, dar permiso, añadir a la lista o banear.\n  - **Minería**: avisa de quien encuentra muchas vetas ocultas de diamante o escombros ancestrales picando muy poca piedra. Las que están a la vista en una cueva no cuentan. Las menas son la etiqueta `mochos_esenciales:antitrampas_menas`.\n  - **Con permiso**: jugadores que pueden usar trampas (moderación, desarrollo). No se les bloquea, pero se ve cuáles llevan. Los administradores tampoco se bloquean.\n  - Es un filtro, no una garantía: la lista la da el juego del jugador, y una trampa hecha para esconderse puede mentir. Los archivos están en `config/mochos_esenciales/antitrampas/`.\n- **Lo que llevas con rienda cruza siempre contigo los portales**, también si las entidades no cruzan solas o no caben.\n- **Warps:** «Mover aquí» las lleva a donde estás, como con los lugares. El icono puede ser cualquier ítem, el que tienes en la mano con su aspecto, un objeto o modelo de Mochos Forja, o una **imagen** de tu equipo o de una dirección web.\n- **Compatible con Diorama 0.17.0.**\n- Para addons: `EsAddons.warpItem` y `warpImage`, y `Warp.image()`.",
+      "dependencies": [
+        {
+          "source": "modrinth",
+          "project": "fabric-api",
+          "name": "Fabric API"
+        }
+      ]
+    },
     {
       "file": "builds/mochos_esenciales-0.47.1-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.47.1",

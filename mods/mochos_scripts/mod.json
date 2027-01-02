@@ -29,13 +29,57 @@
     "images/271-scripts-panel-resonancia.webp",
     "images/272-scripts-panel-ficha.webp",
     "images/290-scripts-panel-oficios.webp",
-    "images/274-scripts-mensaje-grande-opciones.webp"
+    "images/274-scripts-mensaje-grande-opciones.webp",
+    "images/418-scripts-datos.webp",
+    "images/419-scripts-datos-web.webp"
   ],
   "tags": ["Addon", "Administración", "Servidores"],
   "authors": ["lorspi"],
   "links": { "website": "https://mochos.xyz" },
   "offer": false,
   "builds": [
+    {
+      "file": "builds/mochos_scripts-0.13.0-MC1.21.1-neoforge21.1.265.jar",
+      "version": "0.13.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "neoforge",
+        "minVersion": "21.1.265"
+      },
+      "date": "2027-01-01",
+      "changelog": "Necesita Mochos Esenciales 0.48.0 o posterior.\n\n- **Los datos de los scripts se ven y se editan**, en la pestaña Scripts del juego y en el editor web. Debajo de cada script con la opción `datos:` aparece su archivo `<script>.datos.yml`. Al guardar cambian las variables de verdad, y solo las de las líneas que tocaste: lo que los jugadores ganen mientras editas no se pierde. Borrar una línea borra ese dato. Si un número deja de serlo o falta algo, no se guarda nada y se marca la línea. Los lugares, ítems y demás cosas del juego se pueden borrar, pero no cambiar. Editar el archivo del disco sigue sin cambiar nada: es una copia.\n- **Corregido en el editor web:** la lista de categorías de los bloques tapaba los diálogos y la bienvenida.\n- Los scripts de más de 64 KB se abren y se guardan bien en la pestaña Scripts del juego.\n- `icono del destino` devuelve el ítem con su aspecto (modelos de la Forja).",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.48.0",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
+    {
+      "file": "builds/mochos_scripts-0.13.0-MC1.21.1-fabric0.19.5.jar",
+      "version": "0.13.0",
+      "minecraft": [
+        "1.21.1"
+      ],
+      "loader": {
+        "type": "fabric",
+        "minVersion": "0.19.5"
+      },
+      "date": "2027-01-01",
+      "changelog": "El addon es el mismo que la 0.13.0 de NeoForge. Necesita Mochos Esenciales 0.48.0 o posterior.\n\n- **Los datos de los scripts se ven y se editan**, en la pestaña Scripts del juego y en el editor web. Debajo de cada script con la opción `datos:` aparece su archivo `<script>.datos.yml`. Al guardar cambian las variables de verdad, y solo las de las líneas que tocaste: lo que los jugadores ganen mientras editas no se pierde. Borrar una línea borra ese dato. Si un número deja de serlo o falta algo, no se guarda nada y se marca la línea. Los lugares, ítems y demás cosas del juego se pueden borrar, pero no cambiar. Editar el archivo del disco sigue sin cambiar nada: es una copia.\n- **Corregido en el editor web:** la lista de categorías de los bloques tapaba los diálogos y la bienvenida.\n- Los scripts de más de 64 KB se abren y se guardan bien en la pestaña Scripts del juego.\n- `icono del destino` devuelve el ítem con su aspecto (modelos de la Forja).",
+      "dependencies": [
+        {
+          "source": "mochos",
+          "project": "mochos_esenciales",
+          "version": "0.48.0",
+          "name": "Mochos Esenciales"
+        }
+      ]
+    },
     {
       "file": "builds/mochos_scripts-0.12.0-MC1.21.1-neoforge21.1.265.jar",
       "version": "0.12.0",
